@@ -1,0 +1,793 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<script>/* ENGLISH-ONLY: to bring Arabic back, delete this line and the "English only" block at the end of pro.css */try{localStorage.setItem("shadow_mark_lang_v1","en")}catch(e){}</script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#080808" />
+  <title>Order Confirmation | SHADOW MARK STORE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800;900&family=Barlow+Condensed:wght@700;800;900&family=Cairo:wght@500;600;700;800;900&family=Marhey:wght@600;700&family=Permanent+Marker&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --y: #ffc81e;
+      --bg: #08080a;
+      --panel: rgba(16, 18, 24, 0.86);
+      --soft: rgba(255, 255, 255, 0.04);
+      --border: rgba(255, 255, 255, 0.1);
+      --text: #f5f6f8;
+      --muted: #9aa3b2;
+      --ok: #22c55e;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Cairo', 'Barlow', sans-serif;
+      background:
+        radial-gradient(circle at 14% 12%, rgba(255, 200, 30, 0.08), transparent 40%),
+        radial-gradient(circle at 86% 18%, rgba(255, 200, 30, 0.035), transparent 42%),
+        var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      padding: 20px 16px 96px;
+    }
+    .shell { max-width: 1040px; margin: 0 auto; display: grid; gap: 18px; }
+    .nav {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 12px; padding: 14px 18px; border-radius: 14px;
+      background: var(--panel); border: 1px solid var(--border); backdrop-filter: blur(14px);
+    }
+    .brand {
+      text-decoration: none; color: #fff; font: 900 22px 'Barlow Condensed', sans-serif;
+      letter-spacing: 1.5px;
+    }
+    .brand b { color: var(--y); }
+    .nav-links { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+    .nav-links a, .nav-links button, .btn-y, .btn-d {
+      font-family: inherit; font-weight: 700; font-size: 13px;
+      padding: 8px 14px; border-radius: 9px; text-decoration: none; cursor: pointer;
+      border: 1px solid var(--border); background: var(--soft); color: var(--text);
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+    .nav-links a:hover, .nav-links button:hover, .btn-y:hover, .btn-d:hover {
+      transform: translateY(-1px); border-color: rgba(255, 200, 30, 0.5);
+    }
+    .btn-y { background: var(--y); color: #08080a; border-color: var(--y); font-weight: 800; }
+    .info-panel, .hero-card, .thanks-card {
+      background: var(--panel); border: 1px solid var(--border);
+      border-radius: 16px; padding: 20px; backdrop-filter: blur(14px);
+    }
+    .hero-card {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 16px; border-color: rgba(255, 200, 30, 0.35);
+    }
+    .status-pill {
+      display: inline-flex; align-items: center; gap: 8px; padding: 5px 12px;
+      border-radius: 999px; background: rgba(34, 197, 94, 0.14);
+      border: 1px solid rgba(34, 197, 94, 0.35); color: #86efac;
+      font-size: 12px; font-weight: 700; margin-bottom: 10px;
+    }
+    .status-pill .dot {
+      width: 8px; height: 8px; border-radius: 50%; background: var(--ok);
+      box-shadow: 0 0 10px var(--ok);
+    }
+    .hero-card h1 { font-size: 1.45rem; font-weight: 800; margin-bottom: 6px; }
+    .hero-card h1 span { color: var(--y); }
+    .hero-card p { color: var(--muted); font-size: 0.94rem; }
+    .total-box {
+      background: rgba(255, 200, 30, 0.08); border: 1px solid rgba(255, 200, 30, 0.32);
+      border-radius: 14px; padding: 14px 18px; min-width: 210px; text-align: center;
+      display: flex; flex-direction: column;
+    }
+    .total-box small { color: var(--muted); font-size: 12px; }
+    .total-box strong { color: var(--y); font-size: 1.55rem; font-weight: 900; margin: 2px 0; }
+    .sec-title {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      font-size: 1.05rem; font-weight: 800; margin-bottom: 14px;
+    }
+    .steps-4 {
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px;
+    }
+    @media (max-width: 780px) { .steps-4 { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 480px) { .steps-4 { grid-template-columns: 1fr; } }
+    .step-item {
+      background: var(--soft); border: 1px solid var(--border); border-radius: 12px;
+      padding: 14px; display: flex; flex-direction: column; gap: 5px;
+    }
+    .step-item.done { border-color: rgba(34, 197, 94, 0.4); background: rgba(34, 197, 94, 0.07); }
+    .step-item.active { border-color: rgba(255, 200, 30, 0.55); background: rgba(255, 200, 30, 0.09); }
+    .step-badge {
+      width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center;
+      font-size: 12px; font-weight: 800; background: rgba(255,255,255,0.08); color: #fff;
+    }
+    .step-item.done .step-badge { background: var(--ok); color: #051b0d; }
+    .step-item.active .step-badge { background: var(--y); color: #08080a; }
+    .step-item strong { font-size: 0.92rem; }
+    .step-item small { color: var(--muted); font-size: 0.8rem; line-height: 1.45; }
+    .store-grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 14px;
+    }
+    .store-card, .ordered-card {
+      background: var(--soft); border: 1px solid var(--border); border-radius: 12px;
+      overflow: hidden; display: flex; flex-direction: column;
+    }
+    .store-card img, .ordered-card img {
+      width: 100%; height: 125px; object-fit: cover; background: #111;
+    }
+    .store-card-body, .ordered-card-body { padding: 12px; display: grid; gap: 6px; }
+    .meta-grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 10px;
+    }
+    .meta-cell {
+      background: var(--soft); border: 1px solid var(--border); border-radius: 11px;
+      padding: 11px 13px; display: flex; flex-direction: column; gap: 3px;
+    }
+    .meta-cell span { font-size: 11.5px; color: var(--muted); }
+    .meta-cell strong { font-size: 0.94rem; color: var(--text); word-break: break-word; }
+    .thanks-card { text-align: center; display: grid; gap: 10px; justify-items: center; }
+    .thanks-script { font-size: 1.3rem; font-weight: 800; color: var(--y); }
+    .thanks-card p { color: var(--muted); max-width: 620px; font-size: 0.93rem; }
+    .actions-bar { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 6px; }
+
+    /* Match the main storefront header logo and game-card visual language */
+    .logo {
+      display: inline-block;
+      color: #fff;
+      text-decoration: none;
+      font: 400 24px/0.85 "Permanent Marker", cursive;
+      letter-spacing: 0;
+      transform: rotate(-4deg);
+      margin-right: auto;
+    }
+    .logo b {
+      display: block;
+      color: var(--y);
+      font-weight: 400;
+      margin-left: 12px;
+    }
+    /* Ordered game cards reuse the exact storefront card proportions and typography. */
+    .ordered-game-card {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      width: 100%;
+      min-width: 0;
+      height: 100%;
+      background: linear-gradient(165deg, #161616, #0e0e0e);
+      border: 1.5px solid #2a2a2a;
+      border-radius: 8px;
+      overflow: hidden;
+      transition: transform .25s cubic-bezier(.2,.8,.2,1), border-color .25s ease, box-shadow .25s ease;
+    }
+    .ordered-game-card:hover {
+      transform: translateY(-6px);
+      border-color: var(--y);
+      box-shadow: 0 14px 30px rgba(0,0,0,.8), 5px 5px 0 var(--y);
+    }
+    .ordered-game-art {
+      position: relative;
+      display: block;
+      width: 100%;
+      aspect-ratio: 460 / 215;
+      flex: 0 0 auto;
+      overflow: hidden;
+      background: #0b0b0b;
+      border-bottom: 1px solid #242424;
+    }
+    .ordered-game-art img {
+      position: absolute;
+      inset: 0;
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      transition: transform .55s cubic-bezier(.2,.7,.2,1), filter .35s ease;
+    }
+    .ordered-game-card:hover .ordered-game-art img {
+      transform: scale(1.06);
+      filter: brightness(1.08);
+    }
+    .ordered-game-art.art-missing::after { content: none !important; display: none !important; }
+    .ordered-game-art .sale {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      z-index: 3;
+      background: var(--y);
+      color: #080808;
+      padding: 3px 9px;
+      border-radius: 4px;
+      font: 800 15px 'Barlow', sans-serif;
+      letter-spacing: .5px;
+      box-shadow: 0 4px 12px rgba(0,0,0,.65);
+    }
+    .ordered-qty-pill {
+      position: absolute;
+      z-index: 3;
+      top: 10px;
+      right: 10px;
+      padding: 4px 9px;
+      border-radius: 4px;
+      color: #fff;
+      background: rgba(0,0,0,.78);
+      border: 1px solid rgba(255,255,255,.2);
+      font-size: 11px;
+      font-weight: 800;
+    }
+    .ordered-game-info {
+      display: flex;
+      flex-direction: column;
+      flex: 1 1 auto;
+      padding: 14px 14px 15px;
+    }
+    .ordered-game-info .game-title {
+      margin: 0 0 8px;
+      color: #fff;
+      font: 400 19px/1.2 'Permanent Marker', cursive;
+      display: -webkit-box;
+      -webkit-box-orient: vertical;
+      -webkit-line-clamp: 2;
+      overflow: hidden;
+      min-height: 2.4em;
+      height: auto;
+    }
+    .ordered-game-info .card-genres {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 5px;
+      min-height: 24px;
+      margin: 0 0 12px;
+    }
+    .ordered-game-info .card-genre-pill {
+      font: 700 11px 'Barlow Condensed', sans-serif;
+      letter-spacing: .5px;
+      text-transform: uppercase;
+      color: #d4d4d4;
+      background: #1d1d1d;
+      border: 1px solid #333;
+      padding: 2px 7px;
+      border-radius: 4px;
+      white-space: nowrap;
+    }
+    .ordered-game-bottom {
+      margin-top: auto;
+      padding-top: 11px;
+      border-top: 1px solid #242424;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+    .ordered-game-bottom .card-offer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      height: 28px;
+    }
+    .ordered-game-bottom .price {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 7px;
+      color: var(--y);
+      font: 700 23px/1 'Barlow Condensed', sans-serif;
+    }
+    .ordered-game-bottom .price s {
+      color: #7e7e7e;
+      font-size: 13.5px;
+      font-weight: 500;
+    }
+    .ordered-game-bottom .card-discount {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 3px 8px;
+      background: rgba(255,200,30,.14);
+      color: var(--y);
+      border: 1px solid rgba(255,200,30,.45);
+      border-radius: 4px;
+      font: 800 12px 'Barlow Condensed', sans-serif;
+      letter-spacing: .5px;
+    }
+    .ordered-game-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      color: var(--muted);
+      font-size: 11px;
+    }
+    .ordered-game-meta strong { color: #8df0a3; font-size: 11px; }
+    @media (max-width: 520px) {
+      .logo { font-size: 21px; }
+      .store-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+      .ordered-game-info { padding: 10px; }
+      .ordered-game-info .game-title { font-size: 16px; }
+      .ordered-game-bottom .price { font-size: 19px; }
+    }
+
+
+/* SHADOW MARK unified receipt design — graphite, gold and restrained status colors */
+:root{--y:#ffc928;--bg:#080909;--panel:rgba(18,19,19,.96);--soft:rgba(255,255,255,.035);--border:rgba(255,255,255,.105);--text:#f4f4f1;--muted:#a2a4a1;--ok:#62d995}
+body{font-family:Barlow,Arial,sans-serif;background:radial-gradient(circle at 12% 8%,rgba(255,201,40,.105),transparent 38%),radial-gradient(circle at 90% 80%,rgba(255,201,40,.035),transparent 34%),#080909;color:var(--text)}
+.shell{max-width:1080px;gap:16px}
+.nav,.info-panel,.hero-card,.thanks-card{background:linear-gradient(145deg,#171918,#101111 72%);border:1px solid #30322e;border-radius:13px;backdrop-filter:none;box-shadow:0 16px 42px #0006}
+.nav{padding:14px 18px}.logo{font:400 26px/1 "Permanent Marker",cursive;letter-spacing:0;transform:rotate(-3deg)}.logo b{display:inline;color:var(--y);margin-left:3px}
+.nav-links a,.nav-links a:visited,.nav-links button,.btn-y,.btn-d,.btn-d:visited{border:1px solid #3a3b36;background:#151615;color:#f3f3ef;border-radius:7px;padding:10px 15px;text-decoration:none;transition:.2s ease}
+.nav-links a:hover,.nav-links button:hover,.btn-d:hover{border-color:var(--y);background:#211d10;color:var(--y);transform:translateY(-1px)}
+.btn-y,.btn-y:visited{background:linear-gradient(180deg,#ffdc59,#ffc21b);border-color:var(--y);color:#111}.btn-y:hover{filter:brightness(1.06);transform:translateY(-2px)}
+.hero-card{border-color:#65521d;padding:23px 25px}.status-pill{background:rgba(98,217,149,.1);border-color:rgba(98,217,149,.32);color:#8be6ae}
+.hero-card h1{font-size:clamp(1.3rem,2.5vw,1.7rem);line-height:1.4}.hero-card h1 span{color:var(--y)}.hero-card p{color:var(--muted);line-height:1.65}
+.total-box{background:rgba(255,201,40,.075);border:1px solid rgba(255,201,40,.32);border-radius:10px}.total-box strong{color:var(--y)}
+.info-panel,.thanks-card{padding:22px}.sec-title{font-size:1.08rem;color:#f4f4f1}.steps-4{gap:10px}.step-item{background:#111313;border:1px solid #30322e;border-radius:10px}.step-item.done{border-color:rgba(98,217,149,.38);background:rgba(98,217,149,.065)}.step-item.active{border-color:rgba(255,201,40,.55);background:rgba(255,201,40,.075)}
+.step-item strong{color:#f2f2ed}.step-item small{color:#a2a4a1}.step-item.done .step-badge{background:var(--ok);color:#07170d}.step-item.active .step-badge{background:var(--y);color:#111}
+.store-grid{gap:14px}.store-card,.ordered-card,.ordered-game-card{background:linear-gradient(165deg,#171918,#101111);border:1px solid #30322e;border-radius:10px}.ordered-game-card:hover{border-color:var(--y);box-shadow:0 12px 26px #0008,3px 3px 0 var(--y)}
+.ordered-game-art{border-bottom:1px solid #30322e}.ordered-game-info .game-title{color:#f5f5f0}.ordered-game-info .card-genre-pill{background:#20221e;border-color:#3a3c36;color:#d4d5cf;border-radius:5px}.ordered-game-bottom{border-top:1px solid #30322e}.ordered-game-bottom .price{color:var(--y)}
+.meta-grid{gap:10px}.meta-cell{background:#151716;border:1px solid #30322e;border-radius:9px;padding:13px 14px}.meta-cell span{color:#a2a49e}.meta-cell strong{color:#f2f2ed}
+.thanks-card{gap:12px}.thanks-script{color:var(--y);font-size:1.4rem}.thanks-card p{color:var(--muted);line-height:1.7}.actions-bar{gap:10px}
+[dir=rtl] body{font-family:Cairo,Barlow,sans-serif}[dir=rtl] .logo{transform:rotate(3deg)}
+@media(max-width:600px){body{padding:12px 10px 60px}.shell{gap:12px}.hero-card,.info-panel,.thanks-card{padding:16px}.nav{padding:12px}.logo{font-size:22px}.nav-links a,.nav-links button{padding:9px 11px;font-size:12px}}
+
+  </style>
+  <link rel="stylesheet" href="/theme.css?v=2">
+  <link rel="stylesheet" href="/pro.css?v=13">
+</head>
+<body>
+<div class="announce">Hand-delivered by our team<span>•</span>Vodafone Cash &amp; InstaPay accepted</div>
+<div class="shell">
+  <header class="nav">
+    <a class="logo m" href="/" aria-label="Shadow Mark Store">SHADOW <b>MARK</b></a>
+    <div class="nav-links">
+      
+      <a href="index.html" id="navHome">&#8592; Back to Store</a>
+      <a href="cart.html" id="navCart">Cart</a>
+      <button type="button" id="copyBtn">Copy Order Summary</button>
+    </div>
+  </header>
+
+  <section class="hero-card">
+    <div>
+      <div class="status-pill"><span class="dot"></span><span id="statusBadge">Your order has been received</span></div>
+      <h1 id="heroHeading">Order <span id="orderNum">#102401</span> Is Being Processed</h1>
+      <p id="deliveryLine">Estimated delivery time: <strong id="expectedTime" style="color:var(--y)">UP TO 4 HOURS</strong></p>
+    </div>
+    <div class="total-box">
+      <small id="totalCaption">Final Total (EGP)</small>
+      <strong id="totalEgp">0 EGP</strong>
+      <small id="totalSub" style="margin-top:4px"></small>
+    </div>
+  </section>
+
+
+  <!-- 3. Aligned Amazon-Style Order Tracking -->
+  <section class="info-panel">
+    <h2 class="sec-title"><span id="trackTitle">Order Tracking</span><span id="trackCode" style="font-size:12.5px;color:#8df0a3"></span></h2>
+    <div class="tracker-box">
+      <div class="steps-4" id="stepsGrid"></div>
+    </div>
+  </section>
+
+
+  <!-- Ordered Games: storefront-style cards with game artwork banners -->
+  <section class="info-panel">
+    <h2 class="sec-title"><span id="gamesTitle">Ordered Games in Store</span><span id="gamesCountBadge" style="font-size:13px;color:#ccc"></span></h2>
+    <div class="store-grid" id="itemsGrid"></div>
+  </section>
+
+  <!-- Order & Billing Details: preserved unchanged -->
+  <section class="info-panel">
+    <h2 class="sec-title"><span id="metaTitle">Order & Billing Details</span></h2>
+    <div class="meta-grid" id="metaGrid"></div>
+  </section>
+
+  <!-- 4. Closing Thank You Message with Smooth Animation & Calligraphy Font -->
+  <section class="thanks-card">
+    <h3 class="thanks-script" id="thanksMain">Thank you for buying from our store &#8212; have a great day!</h3>
+    <p id="thanksSub">Shadow Mark team has received your order and is preparing your digital games within the estimated window.</p>
+    <div class="actions-bar">
+      <button type="button" class="btn-y" id="copyBottomBtn">Copy Order Details</button>
+      <a class="btn-d" href="/order-history.html" id="historyBtn">Order History</a><a class="btn-d" href="index.html" id="backStoreBtn">Back to Store</a>
+    </div>
+  </section>
+</div>
+
+<script>
+const LAST_ORDER_KEY = "shadow_mark_last_order_v1";
+const ORDERS_KEY = "shadow_mark_orders_v1";
+const LANG_KEY = "shadow_mark_lang_v1";
+const $ = id => document.getElementById(id);
+let activeOrder = null;
+
+function esc(v){return String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function fmtEgp(usd){return Math.round(Number(usd||0)*49.5).toLocaleString("en-US")+" EGP"}
+function fmtUsd(usd){return "$"+Number(usd||0).toFixed(2)}
+
+function handleOrderedImageError(img){
+  const current = String(img.currentSrc || img.src || "");
+  const match = current.match(/\/apps\/(\d+)\//i);
+  const appId = img.dataset.appId || (match ? match[1] : "");
+  const step = Number(img.dataset.fallbackStep || 0);
+  if (appId && step === 0) {
+    img.dataset.appId = appId;
+    img.dataset.fallbackStep = "1";
+    img.src = `https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/${encodeURIComponent(appId)}/header.jpg`;
+    return;
+  }
+  if (appId && step === 1) {
+    img.dataset.fallbackStep = "2";
+    img.src = `https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/${encodeURIComponent(appId)}/library_hero.jpg`;
+    return;
+  }
+  img.onerror = null;
+  img.style.display = "none";
+  img.parentElement?.classList.add("art-missing");
+}
+
+const I18N = {
+  ar: {
+    dir: "rtl",
+    toggle: "English",
+    home: "\u2190 \u0627\u0644\u0645\u062a\u062c\u0631 \u0627\u0644\u0631\u0626\u064a\u0633\u064a",
+    cart: "\u0639\u0631\u0628\u0629 \u0627\u0644\u062a\u0633\u0648\u0642",
+    copy: "\u0646\u0633\u062e \u0645\u0644\u062e\u0635 \u0627\u0644\u0637\u0644\u0628",
+    badge: "\u062a\u0645 \u062a\u0623\u0643\u064a\u062f \u0637\u0644\u0628\u0643 \u0648\u062c\u0627\u0631\u064a \u062a\u0646\u0641\u064a\u0630\u0647",
+    heroPrefix: "\u0637\u0644\u0628\u0643 \u0631\u0642\u0645 ",
+    heroSuffix: " \u0642\u064a\u062f \u0627\u0644\u062a\u0646\u0641\u064a\u0630 \u0627\u0644\u0622\u0646",
+    deliveryPrefix: "\u0627\u0644\u0645\u062f\u0629 \u0627\u0644\u0645\u062a\u0648\u0642\u0639\u0629 \u0644\u0644\u062a\u0646\u0641\u064a\u0630: ",
+    defaultTime: "\u062d\u062a\u0649 4 \u0633\u0627\u0639\u0627\u062a",
+    totalCaption: "\u0625\u062c\u0645\u0627\u0644\u064a \u0627\u0644\u0645\u0628\u0644\u063a \u0627\u0644\u0646\u0647\u0627\u0626\u064a (\u0628\u0627\u0644\u062c\u0646\u064a\u0647 \u0627\u0644\u0645\u0635\u0631\u064a)",
+    metaTitle: "\u0645\u0639\u0644\u0648\u0645\u0627\u062a \u0627\u0644\u0637\u0644\u0628 \u0648\u0627\u0644\u0641\u0648\u062a\u0631\u0629",
+    gamesTitle: "\u0627\u0644\u0623\u0644\u0639\u0627\u0628 \u0627\u0644\u0645\u0637\u0644\u0648\u0628\u0629 \u0641\u064a \u0627\u0644\u0645\u062a\u062c\u0631",
+    trackTitle: "\u062a\u062a\u0628\u0639 \u0645\u0633\u0627\u0631 \u0627\u0644\u0637\u0644\u0628",
+    thanksMain: "\u0634\u0643\u0631\u064b\u0627 \u0644\u0634\u0631\u0627\u0626\u0643 \u0645\u0646 \u0645\u062a\u062c\u0631\u0646\u0627 \u2014 \u0628\u0646\u062a\u0645\u0646\u0627\u0644\u0643 \u064a\u0648\u0645 \u0633\u0639\u064a\u062f!",
+    thanksSub: "\u0641\u0631\u064a\u0642 Shadow Mark \u0627\u0633\u062a\u0644\u0645 \u0637\u0644\u0628\u0643 \u0648\u062c\u0627\u0631\u064a \u062a\u062c\u0647\u064a\u0632 \u0623\u0644\u0639\u0627\u0628\u0643 \u0648\u062a\u0633\u0644\u064a\u0645\u0647\u0627 \u0641\u064a \u0623\u0633\u0631\u0639 \u0648\u0642\u062a.",
+    backStore: "\u0627\u0644\u0639\u0648\u062f\u0629 \u0625\u0644\u0649 \u0627\u0644\u0645\u062a\u062c\u0631",
+    qtyWord: "\u0627\u0644\u0643\u0645\u064a\u0629",
+    regionWord: "\u0627\u0644\u062f\u0648\u0644\u0629",
+    processingWord: "\u0642\u064a\u062f \u0627\u0644\u062a\u0646\u0641\u064a\u0630",
+    steps: [
+      { title: "\u062a\u0645 \u0627\u0633\u062a\u0644\u0627\u0645 \u0648\u062a\u0623\u0643\u064a\u062f \u0627\u0644\u0637\u0644\u0628", desc: "\u0633\u062c\u0644\u0646\u0627 \u0637\u0644\u0628\u0643 \u0648\u0628\u064a\u0627\u0646\u0627\u062a \u0627\u0644\u0641\u0648\u062a\u0631\u0629 \u0628\u0646\u062c\u0627\u062d." },
+      { title: "\u0645\u0631\u0627\u062c\u0639\u0629 \u0627\u0644\u062f\u0641\u0639 \u0648\u0627\u0644\u0631\u064a\u062c\u0648\u0646", desc: "\u062c\u0627\u0631\u064a \u0627\u0644\u062a\u062d\u0642\u0642 \u0645\u0646 \u0628\u064a\u0627\u0646\u0627\u062a \u0627\u0644\u062f\u0641\u0639 \u0648\u0627\u0644\u0645\u0646\u0637\u0642\u0629 \u0627\u0644\u0645\u062e\u062a\u0627\u0631\u0629." },
+      { title: "\u062c\u0627\u0631\u064a \u062a\u062c\u0647\u064a\u0632 \u0648\u062a\u0641\u0639\u064a\u0644 \u0627\u0644\u0644\u0639\u0628\u0629", desc: "\u0641\u0631\u064a\u0642 \u0627\u0644\u062a\u0646\u0641\u064a\u0630 \u064a\u062c\u0647\u0632 \u0646\u0633\u062e\u062a\u0643 \u0627\u0644\u0631\u0642\u0645\u064a\u0629 \u0627\u0644\u0622\u0646." },
+      { title: "\u062a\u0645 \u0627\u0644\u062a\u0633\u0644\u064a\u0645 \u0628\u0646\u062c\u0627\u062d", desc: "\u062c\u0627\u0647\u0632 \u0644\u0644\u0639\u0628 \u0648\u062a\u062c\u0631\u0628\u0629 \u0645\u0645\u062a\u0639\u0629." }
+    ],
+    labels: {
+      orderId: "\u0631\u0642\u0645 \u0627\u0644\u0637\u0644\u0628",
+      status: "\u062d\u0627\u0644\u0629 \u0627\u0644\u0637\u0644\u0628",
+      statusVal: "\u062a\u0645 \u062a\u0623\u0643\u064a\u062f \u0627\u0644\u0637\u0644\u0628 \u0648\u062c\u0627\u0631\u064a \u062a\u0646\u0641\u064a\u0630\u0647",
+      eta: "\u0627\u0644\u0645\u062f\u0629 \u0627\u0644\u0645\u062a\u0648\u0642\u0639\u0629",
+      country: "\u0627\u0644\u062f\u0648\u0644\u0629 / \u0627\u0644\u0631\u064a\u062c\u0648\u0646",
+      customer: "\u0627\u0633\u0645 \u0627\u0644\u0639\u0645\u064a\u0644",
+      contact: "\u0648\u0633\u064a\u0644\u0629 \u0627\u0644\u062a\u0648\u0627\u0635\u0644 / \u0627\u0644\u0628\u0631\u064a\u062f",
+      notes: "\u0645\u0644\u0627\u062d\u0638\u0627\u062a \u0627\u0644\u0641\u0648\u062a\u0631\u0629",
+      account: "\u0646\u0648\u0639 \u0627\u0644\u062d\u0633\u0627\u0628",
+      payment: "\u0637\u0631\u064a\u0642\u0629 \u0627\u0644\u062f\u0641\u0639",
+      day: "\u0627\u0644\u064a\u0648\u0645",
+      date: "\u0627\u0644\u062a\u0627\u0631\u064a\u062e",
+      time: "\u0627\u0644\u0648\u0642\u062a",
+      total: "\u0625\u062c\u0645\u0627\u0644\u064a \u0627\u0644\u0645\u0628\u0644\u063a"
+    }
+  },
+  en: {
+    dir: "ltr",
+    toggle: "\u0639\u0631\u0628\u064a",
+    home: "\u2190 Back to Store",
+    cart: "Cart",
+    copy: "Copy Order Summary",
+    badge: "Your order has been received",
+    heroPrefix: "Order ",
+    heroSuffix: " Is Being Processed",
+    deliveryPrefix: "Estimated delivery time: ",
+    defaultTime: "UP TO 4 HOURS",
+    totalCaption: "Final Total (EGP)",
+    metaTitle: "Order & Billing Details",
+    gamesTitle: "Ordered Games in Store",
+    trackTitle: "Order Tracking",
+    thanksMain: "Thank you for buying from our store \u2014 have a great day!",
+    thanksSub: "Shadow Mark team has received your order and is preparing your digital games within the estimated window.",
+    backStore: "Back to Store",
+    qtyWord: "Qty",
+    regionWord: "Region",
+    processingWord: "Processing",
+    steps: [
+      { title: "Order Placed & Confirmed", desc: "Your order details have been saved." },
+      { title: "Payment & Region Check", desc: "Verifying payment method and selected region." },
+      { title: "Preparing & Activating", desc: "We are preparing your digital order." },
+      { title: "Delivered", desc: "Your order is ready. Enjoy!" }
+    ],
+    labels: {
+      orderId: "Order Number",
+      status: "Order Status",
+      statusVal: "Confirmed & In Progress",
+      eta: "Estimated Time",
+      country: "Country / Region",
+      customer: "Customer Name",
+      contact: "Contact / Email",
+      notes: "Billing Notes",
+      account: "Account Type",
+      payment: "Payment Method",
+      day: "Day",
+      date: "Date",
+      time: "Time",
+      total: "Total Amount"
+    }
+  }
+};
+
+function buildSampleOrder(currentLang){
+  const now = new Date();
+  const daysAr = ["\u0627\u0644\u0623\u062d\u062f","\u0627\u0644\u0627\u062b\u0646\u064a\u0646","\u0627\u0644\u062b\u0644\u0627\u062b\u0627\u0621","\u0627\u0644\u0623\u0631\u0628\u0639\u0627\u0621","\u0627\u0644\u062e\u0645\u064a\u0633","\u0627\u0644\u062c\u0645\u0639\u0629","\u0627\u0644\u0633\u0628\u062a"];
+  const daysEn = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+  return {
+    order: "1001",
+    total: 19.00,
+    totalEgp: 19.00,
+    country: "EG",
+    countryLabel: currentLang === "ar" ? "\u0645\u0635\u0631 \ud83c\uddea\ud83c\uddec (EG)" : "Egypt \ud83c\uddea\ud83c\uddec (EG)",
+    accountType: "primary_account",
+    accountLabel: currentLang === "ar" ? "\u062d\u0633\u0627\u0628\u0643 \u0627\u0644\u0634\u062e\u0635\u064a" : "Your Account",
+    paymentMethod: "vodafone_cash",
+    paymentLabel: currentLang === "ar" ? "\u0641\u0648\u062f\u0627\u0641\u0648\u0646 \u0643\u0627\u0634 / \u0645\u062d\u0641\u0638\u0629 \u0625\u0644\u0643\u062a\u0631\u0648\u0646\u064a\u0629" : "Vodafone Cash / E-Wallet",
+    deliveryWindow: currentLang === "ar" ? "\u062d\u062a\u0649 4 \u0633\u0627\u0639\u0627\u062a" : "UP TO 4 HOURS",
+    billing: {
+      fullName: currentLang === "ar" ? "\u0639\u0645\u064a\u0644 \u0627\u0644\u0645\u062a\u062c\u0631" : "Store Customer",
+      contact: "store@shadowmark.local",
+      notes: currentLang === "ar" ? "\u062a\u0633\u0644\u064a\u0645 \u0631\u0642\u0645\u064a \u0633\u0631\u064a\u0639" : "Fast digital delivery"
+    },
+    items: [
+      {
+        id: 1,
+        name: "Red Dead Redemption 2",
+        image: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg",
+        genres: ["Action", "Adventure", "PC Game"],
+        qty: 1,
+        unitUsd: 19.00,
+        oldUsd: 59.99
+      }
+    ],
+    dayName: currentLang === "ar" ? daysAr[now.getDay()] : daysEn[now.getDay()],
+    dateStr: now.toLocaleDateString(currentLang === "ar" ? "ar-EG" : "en-GB"),
+    timeStr: now.toLocaleTimeString(currentLang === "ar" ? "ar-EG" : "en-US", { hour: "2-digit", minute: "2-digit" })
+  };
+}
+
+async function loadOrder(currentLang){
+  const requestedOrder = new URLSearchParams(window.location.search).get("order");
+  if (requestedOrder) {
+    try {
+      const response = await fetch(`/api/account/orders/${encodeURIComponent(requestedOrder)}`, {credentials:"same-origin"});
+      if (!response.ok) throw new Error("Order not available");
+      const saved = await response.json();
+      if (saved && saved.order) {
+        if (saved.createdAt && /^\d+$/.test(String(saved.createdAt))) saved.createdAt = Number(saved.createdAt) * 1000;
+        // Merge richer same-browser receipt data into older reduced server snapshots.
+        try {
+          const localList = JSON.parse(localStorage.getItem(ORDERS_KEY) || "[]");
+          const localLast = JSON.parse(localStorage.getItem(LAST_ORDER_KEY) || "null");
+          const local = (Array.isArray(localList) ? localList : []).find(x => String(x.order) === String(requestedOrder))
+            || (localLast && String(localLast.order) === String(requestedOrder) ? localLast : null);
+          if (local) {
+            const localItems = Array.isArray(local.items) ? local.items : [];
+            const savedItems = Array.isArray(saved.items) ? saved.items : [];
+            saved.items = savedItems.map((item, index) => {
+              const match = localItems.find(x => (x.id != null && String(x.id) === String(item.id)) || (x.name && x.name === item.name)) || localItems[index];
+              if (!match) return item;
+              return {
+                ...match, ...item,
+                image: item.image || match.image || "",
+                appId: item.appId || match.appId || match.steamAppId || "",
+                genres: Array.isArray(item.genres) && item.genres.length ? item.genres : (match.genres || []),
+                unitUsd: Number(item.unitUsd) > 0 ? Number(item.unitUsd) : Number(match.unitUsd || 0),
+                oldUsd: Number(item.oldUsd) > 0 ? Number(item.oldUsd) : Number(match.oldUsd || 0),
+                qty: Number(item.qty || match.qty || 1)
+              };
+            });
+            if (!saved.items.length && localItems.length) saved.items = localItems;
+            const hasBilling = saved.billing && (saved.billing.fullName || saved.billing.contact);
+            if (!hasBilling && local.billing) saved.billing = local.billing;
+            for (const key of ["total", "country", "paymentMethod", "accountType", "createdAt"]) {
+              if ((saved[key] == null || saved[key] === "") && local[key] != null) saved[key] = local[key];
+            }
+          }
+        } catch (_) {}
+        return saved;
+      }
+    } catch (_) {
+      document.getElementById("thanksSub").textContent = currentLang === "ar" ? "تعذر تحميل هذا الطلب. سجّل الدخول إلى الحساب الذي أنشأ الطلب." : "This order could not be loaded. Sign in with the account used to place it.";
+      try { const localList=JSON.parse(localStorage.getItem(ORDERS_KEY)||"[]"); const localMatch=Array.isArray(localList)?localList.find(x=>String(x.order)===String(requestedOrder)):null; if(localMatch)return localMatch; } catch (_) {}
+      return {order:requestedOrder,total:0,country:"EG",items:[],billing:{},status:"Unavailable"};
+    }
+  }
+  try{
+    const raw = JSON.parse(localStorage.getItem(LAST_ORDER_KEY) || "null");
+    if(raw && raw.order) return raw;
+    const list = JSON.parse(localStorage.getItem(ORDERS_KEY) || "[]");
+    if(Array.isArray(list) && list.length) return list[0];
+  }catch{}
+  return buildSampleOrder(currentLang);
+}
+
+const urlLang = new URLSearchParams(window.location.search).get("lang");
+let lang = (urlLang === "ar" || urlLang === "en")
+  ? urlLang
+  : (localStorage.getItem(LANG_KEY) || "en");
+
+async function renderPage(){
+  const t = I18N[lang] || I18N.en;
+  const ord = await loadOrder(lang);
+  activeOrder = ord;
+  document.documentElement.lang = lang;
+  document.documentElement.dir = t.dir;
+  document.title = (lang === "ar" ? "\u062a\u0623\u0643\u064a\u062f \u0627\u0644\u0637\u0644\u0628 | SHADOW MARK STORE" : "Order Confirmation | SHADOW MARK STORE");
+
+  $("navHome").textContent = t.home;
+  if($("historyBtn")) $("historyBtn").textContent = lang === "ar" ? "سجل الطلبات" : "Order History";
+  $("navCart").textContent = t.cart;
+  $("copyBtn").textContent = t.copy;
+  $("copyBottomBtn").textContent = t.copy;
+  $("statusBadge").textContent = t.badge;
+  $("totalCaption").textContent = t.totalCaption;
+  $("metaTitle").textContent = t.metaTitle;
+  $("gamesTitle").textContent = t.gamesTitle;
+  $("trackTitle").textContent = t.trackTitle;
+  $("thanksMain").textContent = t.thanksMain;
+  $("thanksSub").textContent = t.thanksSub;
+  $("backStoreBtn").textContent = t.backStore;
+
+  const etaTxt = t.defaultTime;
+  $("deliveryLine").innerHTML = `${esc(t.deliveryPrefix)}<strong id="expectedTime" style="color:var(--y)">${esc(etaTxt)}</strong>`;
+  $("heroHeading").innerHTML = `${esc(t.heroPrefix)}<span id="orderNum">#${esc(ord.order)}</span>${esc(t.heroSuffix)}`;
+  $("totalEgp").textContent = fmtEgp(ord.total);
+  $("totalSub").textContent = (lang === "ar"
+    ? `\u0645\u0627 \u064a\u0639\u0627\u062f\u0644 ${fmtUsd(ord.total)} \u00b7 \u0627\u0644\u062f\u0648\u0644\u0629: ${ord.country || "EG"}`
+    : `Equivalent to ${fmtUsd(ord.total)} \u00b7 Region: ${ord.country || "EG"}`);
+  $("trackCode").textContent = `#${ord.order}`;
+
+  const items = Array.isArray(ord.items) ? ord.items : [];
+  $("gamesCountBadge").textContent = lang === "ar" ? `${items.length} \u0644\u0639\u0628\u0629` : `${items.length} game(s)`;
+  $("itemsGrid").innerHTML = items.map(it=>{
+    const qty = Number(it.qty || 1);
+    const unitUsd = Number(it.unitUsd || 0);
+    const oldUsd = Number(it.oldUsd || 0);
+    const disc = (oldUsd > unitUsd && oldUsd > 0) ? Math.round(((oldUsd - unitUsd) / oldUsd) * 100) : 0;
+    const lineUsd = unitUsd * qty;
+    const tags = Array.isArray(it.genres) && it.genres.length ? it.genres.slice(0, 3) : ["PC Game"];
+    return `
+      <article class="card ordered-game-card">
+        <div class="art ordered-game-art" data-game-title="${esc(it.name||"")}">
+          ${disc > 0 ? `<span class="sale c">-${disc}%</span>` : ""}
+          <span class="ordered-qty-pill">${esc(t.qtyWord)} ×${qty}</span>
+          <img src="${esc(it.image || (it.appId ? `https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/${encodeURIComponent(it.appId)}/header.jpg` : ""))}" alt="${esc(it.name||"")}" data-app-id="${esc(it.appId||"")}" onerror="handleOrderedImageError(this)">
+        </div>
+        <div class="info ordered-game-info">
+          <h3 class="game-title">${esc(it.name||"")}</h3>
+          <div class="card-genres">${tags.map(tag=>`<span class="card-genre-pill">${esc(tag)}</span>`).join("")}</div>
+          <div class="card-bottom ordered-game-bottom">
+            <div class="card-offer">
+              <div class="price c">
+                ${oldUsd > unitUsd ? `<s>${fmtUsd(oldUsd * qty)}</s>` : ""}
+                <span class="current-price">${fmtUsd(lineUsd)}</span>
+              </div>
+              ${disc > 0 ? `<span class="card-discount">-${disc}%</span>` : ""}
+            </div>
+            <div class="ordered-game-meta">
+              <span>${fmtUsd(lineUsd)} · ${esc(t.regionWord)}: ${esc(ord.country||"EG")}</span>
+              <strong>${esc(t.processingWord)}</strong>
+            </div>
+          </div>
+        </div>
+      </article>`;
+  }).join("");
+
+  const REG_MAP = {
+    EG: lang === "ar" ? "\u0645\u0635\u0631 \ud83c\uddea\ud83c\uddec (EG)" : "Egypt \ud83c\uddea\ud83c\uddec (EG)",
+    IN: lang === "ar" ? "\u0627\u0644\u0647\u0646\u062f \ud83c\uddee\ud83c\uddf3 (IN)" : "India \ud83c\uddee\ud83c\uddf3 (IN)",
+    UA: lang === "ar" ? "\u0623\u0648\u0643\u0631\u0627\u0646\u064a\u0627 \ud83c\uddfa\ud83c\udde6 (UA)" : "Ukraine \ud83c\uddfa\ud83c\udde6 (UA)"
+  };
+  const ACC_MAP = {
+    primary_account: lang === "ar" ? "\u062d\u0633\u0627\u0628\u0643 \u0627\u0644\u0634\u062e\u0635\u064a" : "Your Account",
+    shared_account: lang === "ar" ? "\u062d\u0633\u0627\u0628 \u0645\u0634\u062a\u0631\u0643" : "Shared Account",
+    region_activation: lang === "ar" ? "\u062a\u0641\u0639\u064a\u0644 \u062d\u0633\u0628 \u0627\u0644\u0631\u064a\u062c\u0648\u0646" : "Region Activation"
+  };
+  const PAY_MAP = {
+    vodafone_cash: lang === "ar" ? "\u0641\u0648\u062f\u0627\u0641\u0648\u0646 \u0643\u0627\u0634 / \u0645\u062d\u0641\u0638\u0629 \u0625\u0644\u0643\u062a\u0631\u0648\u0646\u064a\u0629" : "Vodafone Cash / E-Wallet",
+    instapay: lang === "ar" ? "\u0625\u0646\u0633\u062a\u0627 \u0628\u0627\u064a" : "InstaPay",
+    card: lang === "ar" ? "\u0641\u064a\u0632\u0627 / \u0645\u0627\u0633\u062a\u0631\u0643\u0627\u0631\u062f" : "Visa / Mastercard",
+    wallet_balance: lang === "ar" ? "\u0631\u0635\u064a\u062f \u0627\u0644\u0645\u062d\u0641\u0638\u0629" : "Wallet Balance"
+  };
+  const rawCreated = ord.createdAt ? Number(ord.createdAt) : NaN;
+  const dt = ord.createdAt ? new Date(Number.isFinite(rawCreated) && rawCreated < 100000000000 ? rawCreated * 1000 : ord.createdAt) : new Date();
+  const DAYS_LOC = lang === "ar"
+    ? ["\u0627\u0644\u0623\u062d\u062f","\u0627\u0644\u0627\u062b\u0646\u064a\u0646","\u0627\u0644\u062b\u0644\u0627\u062b\u0627\u0621","\u0627\u0644\u0623\u0631\u0628\u0639\u0627\u0621","\u0627\u0644\u062e\u0645\u064a\u0633","\u0627\u0644\u062c\u0645\u0639\u0629","\u0627\u0644\u0633\u0628\u062a"]
+    : ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+  const locCountry = REG_MAP[String(ord.country || "EG").toUpperCase()] || (ord.country || "EG");
+  const locAccount = ACC_MAP[ord.accountType] || (ord.accountType || "\u2014");
+  const locPayment = PAY_MAP[ord.paymentMethod] || (ord.paymentMethod || "\u2014");
+  const locDay = DAYS_LOC[dt.getDay()] || ord.dayName || "\u2014";
+  const locDate = lang === "ar"
+    ? dt.toLocaleDateString("ar-EG-u-nu-latn")
+    : dt.toLocaleDateString("en-GB");
+  const locTime = lang === "ar"
+    ? dt.toLocaleTimeString("ar-EG-u-nu-latn", { hour: "2-digit", minute: "2-digit", second: "2-digit" })
+    : dt.toLocaleTimeString("en-US", { hour: "2-digit", minute: "2-digit", second: "2-digit" });
+
+  const L = t.labels;
+  const metaItems = [
+    [L.orderId, `#${esc(ord.order)}`],
+    [L.status, esc(L.statusVal)],
+    [L.eta, esc(t.defaultTime)],
+    [L.country, esc(locCountry)],
+    [L.customer, esc(ord.billing?.fullName || "\u2014")],
+    [L.contact, esc(ord.billing?.contact || "\u2014")],
+    [L.notes, esc(ord.billing?.notes || "\u2014")],
+    [L.account, esc(locAccount)],
+    [L.payment, esc(locPayment)],
+    [L.day, esc(locDay)],
+    [L.date, esc(locDate)],
+    [L.time, esc(locTime)],
+    [L.total, `${fmtEgp(ord.total)} (${fmtUsd(ord.total)})`]
+  ];
+  $("metaGrid").innerHTML = metaItems.map(([k,v])=>`<div class="meta-cell"><span>${k}</span><strong>${v}</strong></div>`).join("");
+
+  // Step 1 & 2 done, Step 3 active, Step 4 upcoming \u2014 aligned directly inside the 4-column grid
+  const stepStates = ["done", "done", "active", ""];
+  $("stepsGrid").innerHTML = t.steps.map((st, idx)=>`
+    <div class="step-item ${stepStates[idx]}">
+      <div class="step-badge">${stepStates[idx]==="done"?"\u2713":(idx+1)}</div>
+      <strong>${esc(st.title)}</strong>
+      <small>${esc(st.desc)}</small>
+    </div>`).join("");
+}
+
+function copySummary(){
+  const ord = activeOrder || buildSampleOrder(lang);
+  const gamesTxt = (ord.items||[]).map(it=>`${it.name} (x${it.qty})`).join(", ");
+  const txt = lang === "ar"
+    ? [
+        `\u0637\u0644\u0628 \u0631\u0642\u0645 #${ord.order} \u2014 \u062a\u0645 \u062a\u0623\u0643\u064a\u062f \u0627\u0644\u0637\u0644\u0628 \u0648\u062c\u0627\u0631\u064a \u062a\u0646\u0641\u064a\u0630\u0647`,
+        `\u0627\u0644\u0645\u062f\u0629 \u0627\u0644\u0645\u062a\u0648\u0642\u0639\u0629: ${ord.deliveryWindow || "\u062d\u062a\u0649 4 \u0633\u0627\u0639\u0627\u062a"}`,
+        `\u0627\u0644\u062f\u0648\u0644\u0629: ${ord.country || "EG"}`,
+        `\u0627\u0644\u0623\u0644\u0639\u0627\u0628: ${gamesTxt}`,
+        `\u0627\u0644\u0639\u0645\u064a\u0644: ${ord.billing?.fullName || "\u2014"} (${ord.billing?.contact || "\u2014"})`,
+        `\u0627\u0644\u064a\u0648\u0645 \u0648\u0627\u0644\u062a\u0627\u0631\u064a\u062e \u0648\u0627\u0644\u0648\u0642\u062a: ${ord.dayName || ""} ${ord.dateStr || ""} \u2014 ${ord.timeStr || ""}`,
+        `\u0627\u0644\u0625\u062c\u0645\u0627\u0644\u064a \u0627\u0644\u0646\u0647\u0627\u0626\u064a: ${fmtEgp(ord.total)} (${fmtUsd(ord.total)})`,
+        `\u0634\u0643\u0631\u064b\u0627 \u0644\u0634\u0631\u0627\u0626\u0643 \u0645\u0646 \u0645\u062a\u062c\u0631\u0646\u0627 \u2014 \u0628\u0646\u062a\u0645\u0646\u0627\u0644\u0643 \u064a\u0648\u0645 \u0633\u0639\u064a\u062f!`
+      ].join("\\n")
+    : [
+        `Order #${ord.order} \u2014 Confirmed & In Progress`,
+        `Estimated time: ${ord.deliveryWindow || "UP TO 4 HOURS"}`,
+        `Region: ${ord.country || "EG"}`,
+        `Games: ${gamesTxt}`,
+        `Customer: ${ord.billing?.fullName || "\u2014"} (${ord.billing?.contact || "\u2014"})`,
+        `Day, Date & Time: ${ord.dayName || ""} ${ord.dateStr || ""} \u2014 ${ord.timeStr || ""}`,
+        `Final Total: ${fmtEgp(ord.total)} (${fmtUsd(ord.total)})`,
+        `Thank you for buying from our store \u2014 have a great day!`
+      ].join("\\n");
+  navigator.clipboard?.writeText(txt).then(()=>alert(lang==="ar"?"\u062a\u0645 \u0646\u0633\u062e \u062a\u0641\u0627\u0635\u064a\u0644 \u0627\u0644\u0637\u0644\u0628":"Order details copied")).catch(()=>alert(txt));
+}
+
+$("copyBtn").addEventListener("click", copySummary);
+$("copyBottomBtn").addEventListener("click", copySummary);
+renderPage();
+</script>
+  <script src="/theme.js?v=3" defer></script>
+<footer>
+    <div class="ft-inner">
+      <div class="ft-brand">
+        <a class="ft-logo" href="/">SHADOW <b>MARK</b></a>
+        <p>Digital game keys and Steam gift cards, handled and delivered personally by our team.</p>
+        <div class="ft-pay" aria-label="Payment methods"><span>Vodafone Cash</span><span>InstaPay</span><span>Steam Gift Cards</span></div>
+        <a class="ft-cta" href="/support.html">Suggestions &amp; Support</a>
+      </div>
+      <nav class="ft-links" aria-label="Store"><b>STORE</b><a href="/#games">Games</a><a href="/gift-cards.html">Gift Cards</a><a href="/account.html">My Account</a><a href="/order-history.html">My Orders</a></nav>
+      <nav class="ft-links" aria-label="Help"><b>HELP</b><a href="/support.html">Support</a><a href="/#how">How it works</a><a href="/refund.html">Refund Policy</a></nav>
+      <nav class="ft-links" aria-label="Legal"><b>LEGAL</b><a href="/terms.html">Terms of Service</a><a href="/privacy.html">Privacy Policy</a><a class="ft-top" href="#">↑ Back to top</a></nav>
+      <div class="ft-legal">
+        <div class="ft-note"><span id="footerCopy">© 2026 Shadow Mark. All rights reserved.</span><br>Shadow Mark is an independent retailer and is not affiliated with Valve, Steam, Epic Games, Microsoft, or any game publisher. All trademarks and artwork belong to their respective owners.</div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

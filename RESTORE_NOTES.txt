@@ -1,0 +1,20 @@
+RESTORE NOTES
+=============
+The uploaded index(6).html, script.js, style(7).css and games.json form a small,
+separate storefront implementation. They do not match app(1).js, the advanced
+admin/cart/order pages, or the products database. They are retained under
+_backup_original_mixed_files and are intentionally NOT served.
+
+The active storefront was restored from the saved SHADOW_MARK_FIXED_FILES
+snapshot (2026-11-26 11:51) and paired with the uploaded app(1).js, style(6).css,
+products(3).json, server(3).cpp, admin/cart/order pages, and json(2).hpp.
+server(2).cpp and server(3).cpp were byte-identical.
+
+The two uploaded product JSON files are different schemas:
+- games.json: simple list with title/platform/basePrice
+- products(3).json: object with categories/products and full Steam metadata
+The active server expects the second schema at public/products.json.
+
+Admin password authentication is currently disabled in the uploaded server
+(requireAdminAuth returns true). Keep the server bound to localhost/private
+network until authentication is implemented.

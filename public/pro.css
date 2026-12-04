@@ -1,0 +1,365 @@
+/* SHADOW MARK STORE — polish layer (loads last). Theme-aware: uses --sm-* tokens from theme.css */
+/* Clean headings; the marker font stays only on the logo + hero title */
+h2.m,h3.m,article h1.m,.ft-brand .m{font-family:"Barlow Condensed",system-ui,sans-serif!important;font-weight:800!important;letter-spacing:.04em;text-transform:uppercase}
+body::after{display:none!important}
+
+/* ---------- Header: readable in both themes ---------- */
+html[data-sm-theme="light"] header{background:rgba(255,255,255,.94)!important;border-bottom:1px solid var(--sm-line)!important}
+html[data-sm-theme="light"] .logo{color:var(--sm-ink)!important}
+html[data-sm-theme="light"] .logo b{color:#b07d00!important}
+html[data-sm-theme="light"] .header-icon,html[data-sm-theme="light"] .pill{background:var(--sm-surface)!important;color:var(--sm-ink)!important;border-color:var(--sm-line)!important}
+html[data-sm-theme="light"] .header-icon svg{stroke:var(--sm-ink)}
+
+/* ---------- Hero: always a dark "stage" so the flashlight works in both themes ---------- */
+html[data-sm-theme="dark"] #heroSection,#heroSection{
+  background-color:#07080b!important;
+  background-image:
+    radial-gradient(ellipse 70% 90% at 50% 0%,rgba(255,200,30,.13),transparent 70%),
+    radial-gradient(ellipse at 50% 120%,rgba(255,200,30,.07),transparent 60%)!important;
+  border-bottom:1px solid #1c1c1c;color:#f5f5f5!important}
+#heroSection::before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;
+  background:radial-gradient(ellipse at center,transparent 55%,rgba(0,0,0,.55) 100%)}
+#heroSection .layer{z-index:1}
+#heroSection .dark h1 .a{text-shadow:0 0 40px rgba(255,255,255,.08)}
+#heroSection .tagline{letter-spacing:.02em}
+
+/* deceptive rolling countdown stays hidden */
+#flashTimer,.flash-timer{display:none!important}
+
+/* ---------- Trust bar ---------- */
+.trust{background:var(--sm-surface);border-block:1px solid var(--sm-line)}
+.trust ul{list-style:none;margin:0 auto;padding:14px 22px;max-width:1280px;display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px 24px}
+.trust li{font:700 13px/1.3 "Barlow",sans-serif;letter-spacing:.04em;color:var(--sm-muted);display:flex;align-items:center;gap:8px}
+.trust li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--sm-accent);flex:none}
+
+/* ---------- Policy pages ---------- */
+.note{background:var(--sm-surface);border:1px solid var(--sm-line);border-left:3px solid var(--sm-accent)}
+article p,article li{color:var(--sm-muted)}
+@media(prefers-reduced-motion:reduce){#heroSection.ambient{animation:none!important}}
+
+/* ---------- Light mode: image-backed cards keep light text ---------- */
+html[data-sm-theme="light"] .spotlight-box,html[data-sm-theme="light"] .spotlight-box *:not(.spotlight-tag):not(.flash-timer){color:#f5f5f5}
+html[data-sm-theme="light"] .spotlight-box .spotlight-desc{color:#d6d9de}
+html[data-sm-theme="light"] .spotlight-tag{color:var(--y)}
+html[data-sm-theme="light"] .spotlight-box a.cta,html[data-sm-theme="light"] .spotlight-box .spotlight-actions button{color:revert-layer}
+
+/* ---------- Light mode: prices, filters ---------- */
+html[data-sm-theme="light"] .card .price,html[data-sm-theme="light"] .card-price{color:var(--sm-ink)!important}
+html[data-sm-theme="light"] .card .price strong{color:#8a5a00!important}
+html[data-sm-theme="light"] .card .price s{color:var(--sm-muted)!important}
+html[data-sm-theme="light"] .spotlight-box .price strong{color:var(--y)!important}
+html[data-sm-theme="light"] .quick-filters{background:var(--sm-surface-3)!important;border-color:var(--sm-line)!important}
+html[data-sm-theme="light"] .qf-label{color:var(--sm-muted)!important}
+.ft-legal span{display:inline-block;margin-bottom:4px}
+
+html[data-sm-theme="light"] .qf-pill.on{color:#5a3d00!important;background:#ffe48a!important;border-color:#d4a000!important}
+
+/* =====================================================================
+   LIGHT MODE — all pages (header, panels, buttons, pills). Dark mode untouched.
+   ===================================================================== */
+html[data-sm-theme="light"] header,
+html[data-sm-theme="light"] header.nav{background:rgba(255,255,255,.95)!important;background-image:none!important;border-bottom:1px solid var(--sm-line)!important;box-shadow:0 2px 14px rgba(25,40,60,.06)!important}
+html[data-sm-theme="light"] header .main-nav-link,
+html[data-sm-theme="light"] header .main-nav-link span{color:var(--sm-ink)!important}
+html[data-sm-theme="light"] header .main-nav-link.active{background:#fff4cc!important;border-color:#e0b53a!important;color:#5a3d00!important}
+html[data-sm-theme="light"] header .main-nav-link svg,
+html[data-sm-theme="light"] header .header-icon svg{stroke:var(--sm-ink)}
+html[data-sm-theme="light"] header .header-icon,
+html[data-sm-theme="light"] header .account-icon,
+html[data-sm-theme="light"] header .lang-toggle-btn{background:var(--sm-surface)!important;color:var(--sm-ink)!important;border-color:var(--sm-line)!important}
+html[data-sm-theme="light"] header .lang-toggle-btn{color:#8a5a00!important}
+
+/* surfaces */
+html[data-sm-theme="light"] :is(.support-panel,.panel,.box,.summary,.info-panel,.hero-card,.thanks-card,.step-item,.meta-cell,.delivery,.suggest,.free-shipping,.support-faq details,.support-info,.order-card,.welcome){
+  background:var(--sm-surface)!important;background-image:none!important;border-color:var(--sm-line)!important;color:var(--sm-ink)!important;box-shadow:var(--sm-shadow)}
+html[data-sm-theme="light"] :is(.support-panel,.panel,.box,.summary,.info-panel,.hero-card,.thanks-card,.step-item,.meta-cell,.delivery,.suggest,.free-shipping,.welcome) :is(h1,h2,h3,h4,strong,b,summary,.support-title){color:var(--sm-ink)!important}
+html[data-sm-theme="light"] :is(.support-panel,.panel,.box,.summary,.info-panel,.hero-card,.thanks-card,.step-item,.meta-cell,.delivery,.suggest,.free-shipping,.welcome) :is(p,small,span,label,li,div){color:var(--sm-muted)}
+html[data-sm-theme="light"] .support-faq details summary{color:var(--sm-ink)!important}
+html[data-sm-theme="light"] .panel-head{background:var(--sm-surface-2)!important;border-color:var(--sm-line)!important}
+html[data-sm-theme="light"] .meta-cell,html[data-sm-theme="light"] .step-item{background:var(--sm-surface-2)!important}
+html[data-sm-theme="light"] .step-item.active{background:#fff4cc!important;border-color:#e0b53a!important}
+html[data-sm-theme="light"] :is(.total-box,.tracker-box){background:#fff8de!important;border-color:#e0b53a!important}
+
+/* secondary buttons / links */
+html[data-sm-theme="light"] :is(.nav a,.nav button,.top-actions a,.top-actions button,.nav-links a,.nav-links button,.actions a,.btn-d,.receipt-actions button,#backLink,#accountLink,#storeLink,#navHome,#navCart,#copyBtn,.nav select){
+  background:var(--sm-surface)!important;color:var(--sm-ink)!important;border-color:var(--sm-line)!important}
+html[data-sm-theme="light"] :is(.nav a,.nav button,.top-actions a,.nav-links a,.nav-links button,.actions a,.btn-d):hover{background:#fff4cc!important;color:#5a3d00!important;border-color:#e0b53a!important}
+html[data-sm-theme="light"] :is(.btn-y,.primary,.checkout,.receipt-actions button.primary,.promo button,.qty button:hover){color:#111!important}
+html[data-sm-theme="light"] .qty button{background:var(--sm-surface-3)!important;color:var(--sm-ink)!important}
+
+/* pills / badges */
+html[data-sm-theme="light"] :is(.tag,.card-genre-pill){background:var(--sm-surface-3)!important;color:var(--sm-ink)!important;border-color:var(--sm-line)!important}
+html[data-sm-theme="light"] :is(.count,.status){background:#fff4cc!important;color:#6b4a00!important;border-color:#e0b53a!important}
+html[data-sm-theme="light"] .benefit-icon{background:#fff4cc!important;color:#8a5a00!important;border-color:#e0b53a!important}
+html[data-sm-theme="light"] .tab{background:var(--sm-surface-3)!important;color:var(--sm-muted)!important;border-color:var(--sm-line)!important}
+html[data-sm-theme="light"] .tab.active{background:linear-gradient(180deg,#ffdc59,#ffc21b)!important;color:#111!important;border-color:#e0b53a!important}
+html[data-sm-theme="light"] .logout{background:#fdecec!important;color:#b42318!important;border-color:#f2b8b5!important}
+html[data-sm-theme="light"] .cover,html[data-sm-theme="light"] .store-card img,html[data-sm-theme="light"] .ordered-card img{background:var(--sm-surface-3)}
+
+/* inputs on every page */
+html[data-sm-theme="light"] :is(.edit-row input,.promo input,.store-search input,.field input,.field select,.support-field input,.support-field select,.support-field textarea,.gc-tools select){
+  background:var(--sm-field)!important;color:var(--sm-ink)!important;border-color:var(--sm-line)!important}
+
+/* spotlight: softer shadow in light mode */
+html[data-sm-theme="light"] .spotlight-box{box-shadow:0 10px 30px rgba(25,40,60,.16)!important}
+
+/* light mode: contrast + small details on every page */
+html[data-sm-theme="light"] :is(.eyebrow,.support-eyebrow,.gc-eyebrow,.kicker){color:#8a5a00!important}
+html[data-sm-theme="light"] :is(.logo,.brand,h1,h2,h3,.support-title,.welcome h2){text-shadow:none!important}
+html[data-sm-theme="light"] :is(.brand b,.logo b){color:#b07d00!important}
+html[data-sm-theme="light"] .brand{color:var(--sm-ink)!important}
+html[data-sm-theme="light"] :is(.benefit,.profile-line,.order,.top){border-color:var(--sm-line)!important}
+html[data-sm-theme="light"] .empty{border-color:var(--sm-line)!important;color:var(--sm-muted)!important}
+html[data-sm-theme="light"] .empty a{color:#111!important}
+html[data-sm-theme="light"] :is(.order-top span,.welcome small){color:#8a5a00!important}
+html[data-sm-theme="light"] .welcome{background:#fff8de!important;border-color:#e0b53a!important}
+
+/* light mode: some pages paint the <html> element itself dark */
+html[data-sm-theme="light"]{background-color:var(--sm-page)!important;background-image:none!important}
+html[data-sm-theme="light"] .gc-kicker{color:#8a5a00!important}
+html[data-sm-theme="light"] .gc-hero{border-color:var(--sm-line)!important}
+
+/* =====================================================================
+   LIGHT MODE — game details popup (follows the theme)
+   ===================================================================== */
+html[data-sm-theme="light"] .game-modal-backdrop{background:#d9cfbd!important}
+html[data-sm-theme="light"] .modal-ambient-vignette{background:radial-gradient(circle at 50% 45%,rgba(255,255,255,.30),rgba(222,210,188,.9) 88%)!important}
+html[data-sm-theme="light"] .game-modal-panel{background:#fff!important;border-color:var(--sm-line)!important;box-shadow:0 24px 70px rgba(25,40,60,.30)!important;color:var(--sm-ink)}
+html[data-sm-theme="light"] .modal-hero{background:#f1ebdf!important}
+html[data-sm-theme="light"] .modal-hero-art::after{background:linear-gradient(transparent,#fff)!important}
+html[data-sm-theme="light"] .modal-close{background:#fff!important;color:#8a5a00!important;border-color:#d4a000!important}
+html[data-sm-theme="light"] .modal-close:hover{background:var(--y)!important;color:#000!important}
+html[data-sm-theme="light"] .modal-kicker{color:#8a5a00!important}
+html[data-sm-theme="light"] .modal-content h2{color:var(--sm-ink)!important;text-shadow:none!important}
+html[data-sm-theme="light"] .modal-description{color:#3a4656!important}
+html[data-sm-theme="light"] .modal-genres :is(span,a,button){background:#fff4cc!important;color:#6b4a00!important;border-color:#e0b53a!important}
+html[data-sm-theme="light"] .steam-meta-grid{background:var(--sm-surface-2)!important;border-color:var(--sm-line)!important}
+html[data-sm-theme="light"] .meta-k{color:var(--sm-muted)!important}
+html[data-sm-theme="light"] .meta-v{color:var(--sm-ink)!important}
+html[data-sm-theme="light"] .description-toggle{color:#8a5a00!important;border-color:#d4a000!important}
+html[data-sm-theme="light"] .trailer-toggle-btn{background:#fff4cc!important;color:#6b4a00!important;border-color:#d4a000!important}
+html[data-sm-theme="light"] .trailer-toggle-btn:hover,html[data-sm-theme="light"] .trailer-toggle-btn.playing{background:var(--y)!important;color:#111!important}
+html[data-sm-theme="light"] .store-gallery{background:var(--sm-surface-2)!important;border-color:var(--sm-line)!important;border-left-color:var(--y)!important}
+html[data-sm-theme="light"] .gallery-topline{color:#8a5a00!important}
+html[data-sm-theme="light"] .gallery-topline span:last-child,html[data-sm-theme="light"] :is(.gallery-empty,.gallery-missing-txt){color:var(--sm-muted)!important}
+html[data-sm-theme="light"] .gallery-tile{background:#fff!important;border-color:var(--sm-line)!important}
+html[data-sm-theme="light"] .gallery-tile-inner{background:#f1ebdf!important}
+html[data-sm-theme="light"] .modal-purchase{background:#fff8de!important;border-color:#e0b53a!important}
+html[data-sm-theme="light"] .modal-purchase :is(h3,h4,strong,b,span,small,div,p){color:var(--sm-ink)}
+html[data-sm-theme="light"] .modal-purchase :is(.price,.price strong,[class*="now"],[class*="final"],[class*="total"]) {color:#8a5a00!important}
+html[data-sm-theme="light"] .modal-purchase :is(s,del,[class*="old"],[class*="was"],[class*="orig"]){color:var(--sm-muted)!important}
+html[data-sm-theme="light"] .modal-purchase :is(button,a):not([class*="cart"]):not(.cta){color:inherit}
+html[data-sm-theme="light"] .dlc-section{border-color:var(--sm-line)!important}
+html[data-sm-theme="light"] .dlc-row{background:var(--sm-surface-2)!important;border-color:var(--sm-line)!important}
+html[data-sm-theme="light"] .dlc-name{color:var(--sm-ink)!important}
+html[data-sm-theme="light"] .dlc-price{color:#8a5a00!important}
+html[data-sm-theme="light"] .game-modal-panel :is(h3,h4,.section-title){color:var(--sm-ink)!important}
+
+/* light popup: system requirements, similar games, rating pills, dividers */
+html[data-sm-theme="light"] .spec-card{background:var(--sm-surface-2)!important;border-color:var(--sm-line)!important;border-left-color:var(--y)!important}
+html[data-sm-theme="light"] .spec-card h4{color:#8a5a00!important}
+html[data-sm-theme="light"] .spec-card li{color:#3a4656!important}
+html[data-sm-theme="light"] :is(.spec-section,.related-section,.dlc-section){border-color:var(--sm-line)!important}
+html[data-sm-theme="light"] .related-card{background:var(--sm-surface-2)!important;border-color:var(--sm-line)!important}
+html[data-sm-theme="light"] .related-card-title{color:var(--sm-ink)!important}
+html[data-sm-theme="light"] .related-card-price{color:#8a5a00!important}
+html[data-sm-theme="light"] .related-card-badge{background:#fff4cc!important;color:#6b4a00!important}
+html[data-sm-theme="light"] :is(.modal-ratings,.steam-live-pills) :is(span,a,div){background:var(--sm-surface-3)!important;color:var(--sm-ink)!important;border-color:var(--sm-line)!important}
+html[data-sm-theme="light"] .gallery-tile-number,html[data-sm-theme="light"] .gallery-tile-zoom{background:rgba(255,255,255,.92)!important;color:#8a5a00!important;border-color:#d4a000!important}
+
+/* =====================================================================
+   Simple · modern · eye-catching polish
+   ===================================================================== */
+html{scroll-behavior:smooth}
+:root{--sm-glow:0 10px 30px rgba(255,200,30,.18)}
+/* smoother, livelier interactions */
+.card,.cta,button,.main-nav-link,.header-icon{transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease,background .25s ease}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(0,0,0,.28),0 0 0 1px rgba(255,200,30,.35)}
+html[data-sm-theme="light"] .card:hover{box-shadow:0 18px 38px rgba(25,40,60,.16),0 0 0 1px rgba(224,181,58,.6)}
+.cta:hover{transform:translateY(-2px);box-shadow:var(--sm-glow)}
+:focus-visible{outline:2px solid var(--y);outline-offset:3px}
+/* collection title gets a clean accent line */
+.sec-head h2,#games h2{position:relative;padding-bottom:10px}
+#games h2::after{content:"";position:absolute;left:0;bottom:0;width:56px;height:4px;border-radius:4px;background:var(--y)}
+html[dir="rtl"] #games h2::after{left:auto;right:0}
+
+/* How it works */
+.how{padding:56px 22px 8px;text-align:center}
+.how h2{font-size:clamp(28px,5vw,40px);margin:0 0 6px}
+.how-sub{color:var(--sm-muted);margin:0 auto 28px;max-width:520px}
+.how-steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;counter-reset:s}
+.how-steps li{position:relative;text-align:start;background:var(--sm-surface);border:1px solid var(--sm-line);border-radius:16px;padding:26px 22px 22px;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;overflow:hidden}
+.how-steps li:hover{transform:translateY(-5px);border-color:var(--y);box-shadow:var(--sm-glow)}
+.how-steps li b{display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:var(--y);color:#111;font:800 20px "Barlow Condensed",sans-serif;margin-bottom:14px;box-shadow:0 6px 16px rgba(255,200,30,.35)}
+.how-steps h3{margin:0 0 6px;font:800 20px "Barlow Condensed",sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--sm-ink)}
+.how-steps p{margin:0;color:var(--sm-muted);font-size:14.5px;line-height:1.6}
+html[lang="ar"] .how-steps h3,html[lang="ar"] .how h2{font-family:Cairo,system-ui,sans-serif;letter-spacing:0;text-transform:none}
+.how-help{margin:22px 0 0;color:var(--sm-muted)}.how-help a{color:var(--sm-accent);text-decoration:underline}
+html[data-sm-theme="light"] .how-help a{color:#8a5a00}
+.how .ar,html[lang="ar"] .how .en{display:none}html[lang="ar"] .how .ar{display:inline}
+.how-reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.how-reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.how-reveal{opacity:1;transform:none;transition:none}.card:hover,.how-steps li:hover{transform:none}}
+
+/* ===== English only (hides every Arabic switch; Arabic text stays in the files) ===== */
+#langToggleBtn,.lang-toggle-btn,#langBtn{display:none!important}
+.doc.ar{display:none!important}
+
+/* =====================================================================
+   FOOTER — always dark, branded, same look in light and dark themes
+   ===================================================================== */
+footer{position:relative;margin-top:72px;padding:0;color:#d6d9de;background:#07080b!important;border:0!important;overflow:hidden;isolation:isolate}
+footer::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:linear-gradient(90deg,transparent,#ffc81e 20%,#ffe27a 50%,#ffc81e 80%,transparent)}
+footer::after{content:"";position:absolute;z-index:-1;width:520px;height:520px;left:-140px;top:-260px;border-radius:50%;background:radial-gradient(circle,rgba(255,200,30,.16),transparent 65%)}
+footer .ft-inner{max-width:1280px;margin:0 auto;padding:54px 22px 26px;display:grid;grid-template-columns:1.7fr 1fr 1fr 1fr;gap:34px 40px}
+.ft-logo{display:inline-block;font:800 34px/1 "Barlow Condensed",system-ui,sans-serif;letter-spacing:.05em;color:#fff!important;text-decoration:none;text-transform:uppercase}
+.ft-logo b{color:#ffc81e}
+.ft-brand p{color:#8b94a3;font-size:14px;line-height:1.7;margin:12px 0 16px;max-width:340px}
+.ft-pay{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.ft-pay span{font:700 12px "Barlow",system-ui,sans-serif;letter-spacing:.05em;color:#e9ecf1;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.04);border-radius:999px;padding:6px 12px}
+.ft-cta{display:inline-flex;align-items:center;gap:8px;font:700 14px "Barlow",system-ui,sans-serif;color:#111!important;background:#ffc81e;border-radius:999px;padding:9px 18px;text-decoration:none;transition:transform .2s,box-shadow .2s}
+.ft-cta:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(255,200,30,.35)}
+.ft-links{display:flex;flex-direction:column;gap:11px;font-size:14.5px}
+.ft-links b{font:800 13px "Barlow Condensed",system-ui,sans-serif;letter-spacing:.14em;color:#ffc81e;margin-bottom:4px}
+.ft-links a{color:#c3c9d3!important;text-decoration:none;transition:color .2s,transform .2s;width:fit-content}
+.ft-links a:hover{color:#fff!important;transform:translateX(3px)}
+.ft-legal{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:14px 28px;border-top:1px solid rgba(255,255,255,.09);padding-top:20px;margin-top:8px;color:#7d8696;font-size:12.5px;line-height:1.7}
+.ft-legal .ft-note{max-width:820px}
+.ft-top{font:700 12px "Barlow",system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#ffc81e!important;text-decoration:none;border:1px solid rgba(255,200,30,.45);border-radius:999px;padding:8px 16px;white-space:nowrap;transition:background .2s,color .2s}
+.ft-top:hover{background:#ffc81e;color:#111!important}
+@media(max-width:900px){footer .ft-inner{grid-template-columns:1fr 1fr}.ft-brand{grid-column:1/-1}}
+@media(max-width:520px){footer .ft-inner{grid-template-columns:1fr;padding-top:42px}}
+
+.ft-links a.ft-top{color:#ffc81e!important;margin-top:12px;transform:none}
+.ft-links a.ft-top:hover{background:#ffc81e;color:#111!important;transform:none}
+.ft-legal{justify-content:flex-start}
+
+/* ===== Footer follows the theme: dark in dark mode, light in light mode ===== */
+html[data-sm-theme="light"] footer{background:#fff!important;color:var(--sm-ink);border-top:1px solid var(--sm-line)!important}
+html[data-sm-theme="light"] footer::after{background:radial-gradient(circle,rgba(255,200,30,.24),transparent 65%)}
+html[data-sm-theme="light"] .ft-logo{color:var(--sm-ink)!important}
+html[data-sm-theme="light"] .ft-logo b{color:#b07d00}
+html[data-sm-theme="light"] .ft-brand p{color:var(--sm-muted)}
+html[data-sm-theme="light"] .ft-pay span{color:var(--sm-ink);border-color:var(--sm-line);background:var(--sm-surface-2)}
+html[data-sm-theme="light"] .ft-links b{color:#8a5a00}
+html[data-sm-theme="light"] .ft-links a{color:var(--sm-muted)!important}
+html[data-sm-theme="light"] .ft-links a:hover{color:var(--sm-ink)!important}
+html[data-sm-theme="light"] .ft-links a.ft-top{color:#8a5a00!important;border-color:#d4a000}
+html[data-sm-theme="light"] .ft-links a.ft-top:hover{background:#ffc81e;color:#111!important}
+html[data-sm-theme="light"] .ft-legal{border-color:var(--sm-line);color:var(--sm-muted)}
+
+/* ===== Hero follows the theme: light stage in light mode (same flashlight idea) ===== */
+html[data-sm-theme="light"] #heroSection{
+  background-color:#f1ebdf!important;
+  background-image:
+    radial-gradient(ellipse 70% 90% at 50% 0%,rgba(255,200,30,.26),transparent 70%),
+    radial-gradient(ellipse at 50% 120%,rgba(255,200,30,.12),transparent 60%)!important;
+  border-bottom:1px solid var(--sm-line)!important;color:var(--sm-ink)!important}
+html[data-sm-theme="light"] #heroSection::before{background:radial-gradient(ellipse at center,transparent 55%,rgba(190,172,140,.32) 100%)}
+/* base layer (what you see before the light reaches it) */
+html[data-sm-theme="light"] #heroSection .dark h1 .a{color:#26231e!important;text-shadow:none!important}
+html[data-sm-theme="light"] #heroSection .dark h1 .b{color:#d8cdb8!important}
+html[data-sm-theme="light"] #heroSection .dark .tagline{color:#6f685b!important}
+html[data-sm-theme="light"] #heroSection .dark .hint{color:#9a917f!important}
+html[data-sm-theme="light"] #heroSection .dark .cta{background:var(--y)!important;color:#111!important;box-shadow:0 8px 22px rgba(255,200,30,.4)}
+/* lit layer (inside the yellow circle) */
+html[data-sm-theme="light"] #heroSection .lit h1 .a{color:#000!important}
+html[data-sm-theme="light"] #heroSection .lit h1 .b{color:#fff!important}
+html[data-sm-theme="light"] #heroSection .lit .tagline{color:#000!important}
+html[data-sm-theme="light"] #heroSection .lit .hint{color:#000!important}
+html[data-sm-theme="light"] #heroSection .lit .cta{background:#000!important;color:var(--y)!important}
+
+
+/* =====================================================================
+   REDESIGN v2 — palette: warm off-white (light) / graphite gray (dark)
+   ===================================================================== */
+html[data-sm-theme="light"]{--sm-page:#f7f3ec;--sm-surface:#fffdf9;--sm-surface-2:#faf6ee;--sm-surface-3:#f1ebdf;--sm-line:#e6ddcc;--sm-ink:#26231e;--sm-muted:#6f685b;--sm-field:#fffdf9}
+html[data-sm-theme="light"],html[data-sm-theme="light"] body{background-color:#f7f3ec!important}
+html[data-sm-theme="dark"],html[data-sm-theme="dark"] body{background-color:#1b1d21!important;background-image:none!important}
+html[data-sm-theme="dark"] body::before,html[data-sm-theme="dark"] body::after{opacity:.35}
+html[data-sm-theme="dark"] header{background:rgba(27,29,33,.94)!important;background-image:none!important;border-bottom:1px solid #3a3f47!important}
+html[data-sm-theme="dark"] :is(.card,.support-panel,.panel,.box,.summary,.info-panel,.hero-card,.thanks-card,.step-item,.meta-cell,.delivery,.suggest,.welcome,.support-faq details,.how-steps li,.trust){background:#2a2d33!important;background-image:none!important;border-color:#3a3f47!important}
+html[data-sm-theme="dark"] :is(.panel-head,.spec-card,.store-gallery,.related-card,.dlc-row,.steam-meta-grid,.meta-cell,.step-item){background:#30343a!important;background-image:none!important;border-color:#3f444c!important}
+html[data-sm-theme="dark"] .game-modal-panel{background:#25282d!important;background-image:none!important}
+html[data-sm-theme="dark"] footer{background:#16181b!important}
+html[data-sm-theme="dark"] #heroSection{background-color:#17191d!important}
+html[data-sm-theme="dark"] .card .art{background:#1f2227}
+
+/* ===== Announcement bar ===== */
+.announce{background:#ffd23f;color:#17140a;text-align:center;font:700 12.5px/1.2 "Barlow",system-ui,sans-serif;letter-spacing:.09em;text-transform:uppercase;padding:9px 14px}
+.announce span{opacity:.55;margin:0 10px}
+
+/* ===== Header: logo centered, search left, icons right, menu on its own row ===== */
+header .bar{display:grid!important;grid-template-columns:1fr auto 1fr;grid-template-areas:"s logo a" "nav nav nav";align-items:center;gap:8px 20px;padding-block:14px 6px!important;height:auto!important}
+header .bar .logo{grid-area:logo;justify-self:center;margin:0!important;font-size:30px}
+header .bar .search{grid-area:s;justify-self:start;width:100%;max-width:330px;margin:0!important}
+header .bar .header-actions{grid-area:a;justify-self:end;margin:0!important}
+header .bar .main-nav{grid-area:nav;justify-self:center;display:flex;gap:4px;margin:0!important;padding-bottom:6px}
+header .main-nav .nav-item-icon{display:none}
+header .main-nav-link{padding:8px 16px;font-size:15px;letter-spacing:.04em}
+@media(max-width:820px){
+  header .bar{grid-template-columns:1fr auto;grid-template-areas:"logo a" "s s" "nav nav";gap:8px 12px}
+  header .bar .logo{justify-self:start;font-size:26px}
+  header .bar .search{max-width:none}
+  header .bar .main-nav{justify-self:stretch;overflow-x:auto;white-space:nowrap;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  header .bar .main-nav::-webkit-scrollbar{display:none}
+}
+
+
+
+/* ---- v2 cleanup ---- */
+header .search::before,header .search::after,header .header-actions::before,header .header-actions::after{display:none!important}
+html[data-sm-theme="light"] header,html[data-sm-theme="light"] header.nav{background:rgba(255,253,249,.96)!important}
+html[data-sm-theme="dark"] :is(input,select,textarea,option){background:#202327!important;border-color:#3f444c!important;color:#eceff3!important}
+html[data-sm-theme="dark"] :is(.support-info,.quick-filters,.compare-dock,.count,.header-icon.account-icon){background:#30343a!important;background-image:none!important;border-color:#3f444c!important}
+html[data-sm-theme="dark"] :is(.qf-pill,button.mark){background:#30343a!important;border-color:#3f444c!important}
+html[data-sm-theme="dark"] .qf-pill.on{background:#ffc81e!important;color:#111!important}
+
+/* ===== Home sections ===== */
+.home-sec{padding-top:56px}
+.home-sec[hidden]{display:none}
+.home-sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;margin-bottom:20px}
+.home-sec-head h2{position:relative;margin:0;padding-bottom:10px;font-size:clamp(26px,4vw,38px)}
+.home-sec-head h2::after{content:"";position:absolute;left:0;bottom:0;width:56px;height:4px;border-radius:4px;background:var(--y)}
+.home-sec-head a{font:700 14px "Barlow",system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--sm-accent);text-decoration:none;white-space:nowrap}
+.home-sec-head a:hover{text-decoration:underline}
+html[data-sm-theme="light"] .home-sec-head a{color:#8a5a00}
+
+/* ===== Promo banner: big, tilted glass card built from site tokens (dark & light) ===== */
+.promo-sec{position:relative;isolation:isolate;padding-block:clamp(48px,7vw,96px)}
+.promo-sec::before{content:"";position:absolute;inset:6% 3%;z-index:-1;background:radial-gradient(40% 55% at 82% 30%,rgba(255,200,30,.55),transparent 70%),radial-gradient(38% 50% at 12% 85%,rgba(85,193,224,.4),transparent 70%);filter:blur(30px);opacity:.75}
+.promo{position:relative;display:grid;grid-template-columns:1.1fr .9fr;min-height:clamp(380px,36vw,500px);overflow:hidden;border:1px solid rgba(255,255,255,.2);border-radius:22px;background:rgba(20,23,29,.55);-webkit-backdrop-filter:blur(22px) saturate(1.5);backdrop-filter:blur(22px) saturate(1.5);box-shadow:0 30px 70px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.25);transform:rotate(-1.6deg);transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s}
+html[data-sm-theme="light"] .promo{background:rgba(255,255,255,.6);border-color:rgba(255,255,255,.85);box-shadow:0 30px 70px rgba(80,60,10,.22),inset 0 1px 0 #fff}
+.promo:hover{transform:rotate(0) translateY(-6px);box-shadow:0 40px 90px rgba(0,0,0,.4),inset 0 1px 0 rgba(255,255,255,.3)}
+.promo-copy{position:relative;z-index:1;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:16px;padding:clamp(28px,4.5vw,64px);text-align:left}
+.promo h2{margin:0;font:800 clamp(40px,5.6vw,78px)/.98 "Barlow Condensed","Barlow",system-ui,sans-serif;letter-spacing:.02em;text-transform:uppercase;color:var(--sm-ink)}
+.promo p{margin:0;max-width:42ch;font-size:clamp(16px,1.7vw,20px);color:var(--sm-muted)}
+.promo .promo-cta:not(.button):not(.btn){display:inline-block;margin-top:8px;padding:16px 40px;border-radius:10px;background:var(--sm-accent);color:#17130a;font:800 17px "Barlow",system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;transition:transform .2s,box-shadow .2s}
+.promo .promo-cta:not(.button):not(.btn):hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(255,200,30,.4)}
+.promo-brands{display:flex;flex-wrap:wrap;align-items:center;gap:14px 32px;width:100%;margin-top:20px;padding-top:20px;border-top:1px solid var(--sm-line)}
+.promo-brands img{width:auto;opacity:.55;transition:opacity .2s}
+.promo-brands img:hover{opacity:1}
+html[data-sm-theme="light"] .promo-brands img{filter:brightness(0);opacity:.6}
+html[data-sm-theme="light"] .promo-brands img:hover{opacity:1}
+.promo-art{position:relative;display:grid;place-items:center;padding:32px 32px 32px 14%;background:linear-gradient(135deg,rgba(255,206,40,.96),rgba(255,166,0,.88));clip-path:polygon(16% 0,100% 0,100% 100%,0 100%)}
+.promo-art::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,rgba(255,255,255,.38),transparent 45%);pointer-events:none}
+.promo-logo{position:relative;z-index:1;display:block;width:min(100%,520px);height:auto;filter:brightness(0) drop-shadow(4px 4px 0 #55c1e0)}
+.promo-flag{position:absolute;right:16px;bottom:12px;width:104px;height:auto;filter:brightness(0);opacity:.14}
+@media(max-width:820px){.promo{grid-template-columns:1fr;min-height:0;transform:rotate(-1deg)}.promo-art{order:-1;min-height:170px;padding:26px;clip-path:none}.promo-logo{width:min(80%,360px)}}
+@media(prefers-reduced-motion:reduce){.promo{transform:none;transition:none}.promo:hover{transform:none}.promo .promo-cta,.promo-brands img{transition:none}}
+
+/* ===== Collection area: one aligned toolbar, one pill style, dark & light ===== */
+.home-sec-head a{padding-bottom:10px}
+#games .collection-head{margin:56px 0 18px;align-items:flex-end}
+html[data-sm-theme] .view-toggle,html[data-sm-theme] .sort-wrap{height:42px;display:inline-flex;align-items:center;background:var(--sm-surface)!important;border:1px solid var(--sm-line)!important;border-radius:999px!important;color:var(--sm-ink)!important}
+html[data-sm-theme] .sort-label{color:var(--sm-muted)!important}
+html[data-sm-theme] .sort-wrap select{background:transparent!important;color:var(--sm-ink)!important;border:0!important}
+html[data-sm-theme] .sort-wrap select option{background:var(--sm-surface);color:var(--sm-ink)}
+.collection-toolbar{position:relative;z-index:5;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px 24px;margin:0 0 28px;padding:12px 16px;border:1px solid var(--sm-line);border-radius:18px;background:rgba(20,23,29,.5);-webkit-backdrop-filter:blur(16px) saturate(1.3);backdrop-filter:blur(16px) saturate(1.3)}
+html[data-sm-theme="light"] .collection-toolbar{background:rgba(255,255,255,.65)}
+.collection-toolbar #chips{margin:0;flex:1 1 auto}
+html[data-sm-theme] .collection-toolbar .quick-filters{margin:0!important;padding:0 0 0 22px!important;background:none!important;border:0!important;border-left:1px solid var(--sm-line)!important;border-radius:0!important;box-shadow:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+html[data-sm-theme] .collection-toolbar #chips .chip,html[data-sm-theme] .collection-toolbar #chips .category-more-option,html[data-sm-theme] .collection-toolbar .qf-pill{display:inline-flex;align-items:center;height:36px;padding:0 16px;border-radius:999px;background:transparent!important;border:1px solid var(--sm-line)!important;color:var(--sm-ink)!important;transform:none}
+html[data-sm-theme] .collection-toolbar #chips .chip:hover,html[data-sm-theme] .collection-toolbar #chips .chip.on,html[data-sm-theme] .collection-toolbar #chips .category-more-option:hover,html[data-sm-theme] .collection-toolbar #chips .category-more-option.on,html[data-sm-theme] .collection-toolbar .qf-pill:hover,html[data-sm-theme] .collection-toolbar .qf-pill.on{background:var(--sm-accent)!important;border-color:var(--sm-accent)!important;color:#17130a!important;transform:translateY(-1px)}
+html[data-sm-theme] .collection-toolbar .qf-label{color:var(--sm-muted)!important}
+@media(max-width:900px){html[data-sm-theme] .collection-toolbar .quick-filters{padding:12px 0 0!important;border-left:0!important;border-top:1px solid var(--sm-line)!important;width:100%}}

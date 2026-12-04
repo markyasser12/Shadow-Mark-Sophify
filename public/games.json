@@ -1,0 +1,8 @@
+[
+  { "id": 1, "title": "Grand Theft Auto V", "platform": "Steam", "basePrice": 450 },
+  { "id": 2, "title": "Forza Horizon 5", "platform": "Xbox", "basePrice": 650 },
+  { "id": 3, "title": "Cyberpunk 2077", "platform": "Steam", "basePrice": 700 },
+  { "id": 4, "title": "Detroit: Become Human", "platform": "Steam", "basePrice": 350 },
+  { "id": 5, "title": "ARC Raiders", "platform": "Epic Games", "basePrice": 800 },
+  { "id": 6, "title": "The Last of Us Part I", "platform": "Steam", "basePrice": 850 }
+]

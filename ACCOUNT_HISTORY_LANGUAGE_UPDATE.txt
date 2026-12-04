@@ -1,0 +1,20 @@
+SHADOW MARK STORE - ACCOUNT / ORDER HISTORY / LANGUAGE UPDATE
+
+Changes:
+- Language preference uses the shared key shadow_mark_lang_v1.
+- The language switch is on the main storefront homepage only.
+- Account, cart, confirmation, order history, support, and gift-card pages read the saved language.
+- Account page no longer contains an inline order list; it links to /order-history.html.
+- Added /order-history.html with the customer's saved orders.
+- Each order opens /order-confirmed.html?order=ORDER_ID and retrieves the full saved receipt from the authenticated account API.
+- Added GET /api/account/orders/{orderId}; it only returns orders owned by the signed-in account.
+- Checkout now stores billing details, region, account type, payment method, promo code, and item snapshots for signed-in customers.
+
+Important:
+- Order history is available for orders created while the customer is signed in.
+- Existing older order records may not contain all receipt fields; newly created orders store the expanded snapshot.
+- Checkout remains demo-only and does not collect real payments.
+
+Run from the project root:
+1) .\build.bat
+2) .\shadow_mark_server.exe

@@ -1,0 +1,10 @@
+build:
+  system: docker
+  min_cpu: 0.5
+  max_cpu: 2
+  min_memory: 512
+  max_memory: 2048
+
+dockerfile_path: ./Dockerfile
+working_directory: /
+start_command: ./shadow-mark-server

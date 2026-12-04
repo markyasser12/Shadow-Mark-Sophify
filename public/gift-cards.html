@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en" dir="ltr"><head>
+<script>/* ENGLISH-ONLY: to bring Arabic back, delete this line and the "English only" block at the end of pro.css */try{localStorage.setItem("shadow_mark_lang_v1","en")}catch(e){}</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#080808"><title>Steam Gift Cards | SHADOW MARK STORE</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700;800;900&family=Barlow+Condensed:wght@700;800;900&family=Permanent+Marker&family=Cairo:wght@500;700;800;900&display=swap" rel="stylesheet"><link rel="stylesheet" href="/style.css?v=43"><style>
+.gc-wrap{max-width:1180px;margin:auto;padding:34px 22px 80px}.gc-hero{text-align:center;padding:45px 15px 30px;border-bottom:1px solid #302b20}.gc-kicker{color:#ffc81e;font:800 12px 'Barlow Condensed';letter-spacing:3px}.gc-hero h1{font:clamp(38px,7vw,68px) 'Permanent Marker';margin:12px 0}.gc-hero p{color:#aaa}.gc-tools{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:25px 0}.gc-tools select{min-width:220px;background:#111;color:#fff;border:1px solid #6b5418;padding:12px;border-radius:5px}.gc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}.gc-card{background:linear-gradient(145deg,#191919,#090909);border:1px solid #3a321c;border-radius:8px;padding:20px;position:relative;overflow:hidden}.gc-card:before{content:'STEAM WALLET';display:block;color:#ffc81e;font:900 11px 'Barlow Condensed';letter-spacing:2px}.gc-card h3{font:800 21px 'Barlow Condensed';margin:12px 0 5px}.gc-region{color:#999;font-size:12px}.gc-value{font:900 30px 'Barlow Condensed';color:#ffc81e;margin:18px 0}.gc-price{color:#ddd;margin-bottom:15px}.gc-add{width:100%;background:#ffc81e;color:#000;padding:11px;border:1px solid #ffc81e;border-radius:4px;font-weight:900}.gc-empty{text-align:center;color:#aaa;padding:50px}.gc-nav{display:flex;justify-content:space-between;align-items:center;gap:15px;padding:15px 22px;border-bottom:1px solid #302b20}.gc-brand{font:25px 'Permanent Marker'}.gc-brand b{color:#ffc81e;font-weight:400}.gc-nav a{border:1px solid #6b5418;padding:9px 13px;border-radius:5px}.gc-status{text-align:center;color:#aaa;margin:15px}
+
+/* Shared store music controls */
+
+    /* SHADOW MARK STORE — homepage-only music control */
+    #shadowMusicControls {
+      position: fixed;
+      right: max(18px, env(safe-area-inset-right));
+      bottom: max(18px, env(safe-area-inset-bottom));
+      z-index: 110;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    #shadowMusicToggle,
+    #shadowMusicMute {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      min-width: 104px;
+      height: 42px;
+      padding: 0 16px;
+      border: 1px solid rgba(255, 200, 30, .72);
+      border-radius: 7px;
+      background: rgba(12, 12, 12, .94);
+      color: #ffc81e;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, .42), 0 0 16px rgba(255, 200, 30, .10);
+      font: 800 13px "Barlow Condensed", sans-serif;
+      letter-spacing: 1.5px;
+      cursor: pointer;
+      isolation: isolate;
+      transition: background .2s ease, color .2s ease, border-color .2s ease,
+                  transform .2s ease, box-shadow .2s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+    /* Music controls: black when OFF, yellow when active */
+    #shadowMusicToggle.is-playing,
+    #shadowMusicMute.is-muted {
+      background: #ffc81e;
+      color: #080808;
+      border-color: #ffe17a;
+      box-shadow: 0 0 18px rgba(255, 200, 30, .28);
+    }
+    #shadowMusicToggle:not(.is-playing),
+    #shadowMusicMute:not(.is-muted) {
+      background: rgba(12, 12, 12, .96);
+      color: #ffc81e;
+    }
+    #shadowMusicToggle:hover,
+    #shadowMusicMute:hover {
+      transform: translateY(-2px);
+      border-color: #ffe17a;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, .5), 0 0 20px rgba(255, 200, 30, .22);
+    }
+    #shadowMusicToggle.is-playing:hover,
+    #shadowMusicMute.is-muted:hover {
+      background: #ffe17a;
+      color: #080808;
+    }
+    #shadowMusicMute {
+      min-width: 62px;
+      height: 42px;
+      padding: 0 11px;
+      border: 1px solid rgba(255, 200, 30, .55);
+      border-radius: 7px;
+      background: rgba(12, 12, 12, .94);
+      color: #ffc81e;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, .42);
+      font: 800 12px "Cairo", sans-serif;
+      cursor: pointer;
+      transition: background .2s ease, color .2s ease, transform .2s ease;
+    }
+    #shadowMusicToggle .music-symbol {
+      display: inline-block;
+      font-size: 17px;
+      line-height: 1;
+      transform-origin: center;
+    }
+    #shadowMusicToggle.is-playing .music-symbol {
+      animation: shadowMusicPulse 1.25s ease-in-out infinite;
+    }
+    #shadowMusicToggle.is-muted .music-symbol,
+    #shadowMusicToggle.is-blocked .music-symbol {
+      animation: none;
+      opacity: .72;
+    }
+    @keyframes shadowMusicPulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.18); }
+    }
+    @media (max-width: 520px) {
+      #shadowMusicControls {
+        right: max(12px, env(safe-area-inset-right));
+        bottom: max(12px, env(safe-area-inset-bottom));
+        gap: 6px;
+      }
+      #shadowMusicToggle {
+        min-width: 94px;
+        height: 39px;
+        padding: 0 13px;
+      }
+      #shadowMusicMute { min-width: 56px; height: 39px; padding: 0 8px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      #shadowMusicToggle,
+      #shadowMusicMute,
+      #shadowMusicToggle .music-symbol {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  
+</style>
+  <link rel="stylesheet" href="/theme.css?v=2">
+  <link rel="stylesheet" href="/pro.css?v=13">
+</head><body>
+<div class="announce">Hand-delivered by our team<span>•</span>Vodafone Cash &amp; InstaPay accepted</div><header>
+  <div class="wrap bar">
+    <a class="logo m" href="/" aria-label="Shadow Mark Store">SHADOW <b>MARK</b></a>
+    <nav class="main-nav" aria-label="Main navigation"><a class="main-nav-link" href="/"><span>Home</span></a><a class="main-nav-link" href="/#games"><span>Games</span></a><a class="main-nav-link active" href="/gift-cards.html"><span>Gift Cards</span></a><a class="main-nav-link" href="/#sale"><span>Sale</span></a><a class="main-nav-link" href="/support.html"><span>Support</span></a></nav>
+    <label class="search" aria-label="Search gift cards">
+      <input id="gcSearch" type="search" placeholder="Search gift cards..." autocomplete="off">
+    </label>
+    <div class="header-actions">
+      <a class="header-icon marked-icon" href="/#games" aria-label="Favorites" title="Favorites">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 8.8c0 5.2-8.8 11-8.8 11s-8.8-5.8-8.8-11A4.8 4.8 0 0 1 12 6.1a4.8 4.8 0 0 1 8.8 2.7Z"/></svg>
+        <span class="icon-count" aria-hidden="true">0</span>
+        <span class="sr-only">Favorites</span>
+      </a>
+      <a class="header-icon cart-icon" id="cartBtn" href="/cart.html" aria-label="Cart" title="Cart">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.2 11.1a2 2 0 0 0 2 1.6h8.9a2 2 0 0 0 1.9-1.4L22 8H6"/><circle cx="10" cy="20" r="1.2"/><circle cx="18" cy="20" r="1.2"/></svg>
+        <span class="icon-count cart-count" id="cartCount" aria-hidden="true">0</span>
+        <span class="sr-only">Cart</span>
+      </a>
+      <a class="header-icon account-icon" href="/account.html" aria-label="Account" title="Account">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"></circle><path d="M4.8 20c.7-3.5 3.2-5.2 7.2-5.2s6.5 1.7 7.2 5.2"></path></svg>
+      </a>
+    </div>
+  </div>
+</header><main class="gc-wrap"><section class="gc-hero"><div class="gc-kicker">STEAM WALLET / DIGITAL CODES</div><h1>GIFT CARDS</h1><p>Choose your Steam Wallet region and denomination.</p></section><div class="gc-tools"><label for="gcRegion">REGION&nbsp; <select id="gcRegion"><option value="EG">Egypt 🇪🇬</option><option value="UA">Ukraine 🇺🇦</option><option value="IN">India 🇮🇳</option></select></label></div><div id="gcStatus" class="gc-status">Loading gift cards...</div><section id="gcGrid" class="gc-grid"></section></main><script>
+"use strict";
+const CART_KEY="shadow_mark_cart_v1",grid=document.getElementById("gcGrid"),region=document.getElementById("gcRegion"),search=document.getElementById("gcSearch");
+let catalog=[];
+function esc(v){return String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+const isArabic=localStorage.getItem("shadow_mark_lang_v1")==="ar";if(isArabic){document.documentElement.lang="ar";document.documentElement.dir="rtl";document.querySelector('.gc-kicker').textContent='محفظة Steam / أكواد رقمية';document.querySelector('.gc-hero h1').textContent='بطاقات الهدايا';document.querySelector('.gc-hero p').textContent='اختر منطقة محفظة Steam والفئة المطلوبة.';document.querySelector('.gc-tools label').firstChild.textContent='المنطقة ';search.placeholder='ابحث عن بطاقات الهدايا...';document.querySelectorAll('.main-nav-link span')[0].textContent='الألعاب';document.querySelectorAll('.main-nav-link span')[1].textContent='بطاقات الهدايا';document.querySelectorAll('.main-nav-link span')[2].textContent='الدعم';}
+function render(){const r=region.value,q=String(search.value||"").trim().toLowerCase(),items=catalog.filter(x=>x.giftRegion===r&&(!q||String(x.n||"").toLowerCase().includes(q)||String(x.giftValue||"").includes(q)));document.getElementById("gcStatus").textContent=items.length?(isArabic?"اختر الفئة وأضفها إلى عربة التسوق.":"Select a denomination and add it to your cart."):(isArabic?"لا توجد بطاقات هدايا مضافة لهذه المنطقة حاليًا.":"No gift cards configured for this region yet.");grid.innerHTML=items.map(x=>`<article class="gc-card"><h3>${esc(x.n)}</h3><div class="gc-region">${isArabic?'محفظة Steam':'Steam Wallet'} · ${esc(r)}</div><div class="gc-value">${Number(x.giftValue).toLocaleString()} ${esc(x.giftCurrency)}</div><div class="gc-price">${isArabic?'السعر':'Price'}: $${Number(x.p).toFixed(2)}</div><button class="gc-add" data-add="${x.id}">${isArabic?'أضف إلى السلة':'ADD TO CART'}</button></article>`).join("")}
+async function init(){
+  const status=document.getElementById("gcStatus");
+  const controller=new AbortController();
+  const timeout=setTimeout(()=>controller.abort(),8000);
+  try{
+    const response=await fetch("/api/games",{signal:controller.signal,cache:"no-store"});
+    if(!response.ok) throw Error(`Gift cards could not load (${response.status}).`);
+    const games=await response.json();
+    catalog=Array.isArray(games)?games.filter(x=>x.productType==="giftcard"):[];
+    render();
+  }catch(e){status.textContent=e.name==="AbortError"?"Server took too long. Please refresh.":e.message;}
+  finally{clearTimeout(timeout);}
+}
+region.addEventListener("change",render);search.addEventListener("input",render);
+grid.addEventListener("click",e=>{const b=e.target.closest("[data-add]");if(!b)return;let cart=[];try{cart=JSON.parse(localStorage.getItem(CART_KEY)||"[]")}catch{}if(!Array.isArray(cart))cart=[];cart.push(Number(b.dataset.add));localStorage.setItem(CART_KEY,JSON.stringify(cart));document.getElementById("cartCount").textContent=cart.length;b.textContent=isArabic?"تمت الإضافة ✓":"ADDED ✓";setTimeout(()=>b.textContent=isArabic?"أضف إلى السلة":"ADD TO CART",1200)});
+try{const c=JSON.parse(localStorage.getItem(CART_KEY)||"[]");document.getElementById("cartCount").textContent=Array.isArray(c)?c.length:0}catch{}init();
+</script>
+  <!-- SHADOW MARK STORE background music controls -->
+  <audio id="shadowStoreMusic" src="/music.mp3" loop="loop" preload="none"></audio>
+  <div id="shadowMusicControls">
+    <button id="shadowMusicToggle" type="button" aria-label="Play or pause music">
+      <span class="music-symbol" aria-hidden="true">♫</span>
+      <span>MUSIC</span>
+    </button>
+    <button id="shadowMusicMute" type="button" aria-label="Mute music" aria-pressed="false">كتم</button>
+  </div>
+
+  <script>
+    (() => {
+      const audio = document.getElementById("shadowStoreMusic");
+      const playButton = document.getElementById("shadowMusicToggle");
+      const muteButton = document.getElementById("shadowMusicMute");
+      if (!audio || !playButton || !muteButton) return;
+
+      const MUTE_KEY = "shadow_mark_music_muted_v1";
+      const LANG_KEY = "shadow_mark_lang_v1";
+      let mutedByUser = localStorage.getItem(MUTE_KEY) === "1";
+      audio.muted = mutedByUser;
+
+      const paintLanguage = () => {
+        const lang = localStorage.getItem(LANG_KEY) || document.documentElement.lang || "en";
+        const isArabic = lang.toLowerCase().startsWith("ar");
+        const nextLang = isArabic ? "ar" : "en";
+        const nextDir = isArabic ? "rtl" : "ltr";
+        if (document.documentElement.lang !== nextLang) document.documentElement.lang = nextLang;
+        if (document.documentElement.dir !== nextDir) document.documentElement.dir = nextDir;
+        playButton.querySelector("span:last-child").textContent = isArabic ? "موسيقى" : "MUSIC";
+        muteButton.textContent = isArabic ? "كتم" : "MUTE";
+        muteButton.setAttribute("aria-label", isArabic ? "كتم الموسيقى" : "Mute music");
+        playButton.setAttribute("aria-label", isArabic ? "تشغيل أو إيقاف الموسيقى" : "Play or pause music");
+      };
+
+      const paint = () => {
+        playButton.classList.toggle("is-playing", !audio.paused);
+        playButton.classList.toggle("is-muted", audio.muted);
+        muteButton.classList.toggle("is-muted", audio.muted);
+        muteButton.setAttribute("aria-pressed", String(audio.muted));
+        playButton.setAttribute("aria-pressed", String(!audio.paused));
+        paintLanguage();
+      };
+      // Paint the saved language once. Do not observe lang here: this function writes lang.
+      paintLanguage();
+
+      // Music starts only when the visitor presses the MUSIC button.
+
+      playButton.addEventListener("click", async () => {
+        if (audio.paused) {
+          try { await audio.play(); } catch (_) { /* autoplay may still be restricted */ }
+        } else {
+          audio.pause();
+        }
+        paint();
+      });
+
+      muteButton.addEventListener("click", () => {
+        audio.muted = !audio.muted;
+        mutedByUser = audio.muted;
+        localStorage.setItem(MUTE_KEY, mutedByUser ? "1" : "0");
+        paint();
+      });
+
+      audio.addEventListener("play", paint);
+      audio.addEventListener("pause", paint);
+      audio.addEventListener("volumechange", paint);
+      audio.addEventListener("error", () => {
+        playButton.title = "Music file not found: /music.mp3";
+        paint();
+      });
+      paint();
+    })();
+  </script>
+  <script src="/theme.js?v=3" defer></script>
+<footer>
+    <div class="ft-inner">
+      <div class="ft-brand">
+        <a class="ft-logo" href="/">SHADOW <b>MARK</b></a>
+        <p>Digital game keys and Steam gift cards, handled and delivered personally by our team.</p>
+        <div class="ft-pay" aria-label="Payment methods"><span>Vodafone Cash</span><span>InstaPay</span><span>Steam Gift Cards</span></div>
+        <a class="ft-cta" href="/support.html">Suggestions &amp; Support</a>
+      </div>
+      <nav class="ft-links" aria-label="Store"><b>STORE</b><a href="/#games">Games</a><a href="/gift-cards.html">Gift Cards</a><a href="/account.html">My Account</a><a href="/order-history.html">My Orders</a></nav>
+      <nav class="ft-links" aria-label="Help"><b>HELP</b><a href="/support.html">Support</a><a href="/#how">How it works</a><a href="/refund.html">Refund Policy</a></nav>
+      <nav class="ft-links" aria-label="Legal"><b>LEGAL</b><a href="/terms.html">Terms of Service</a><a href="/privacy.html">Privacy Policy</a><a class="ft-top" href="#">↑ Back to top</a></nav>
+      <div class="ft-legal">
+        <div class="ft-note"><span id="footerCopy">© 2026 Shadow Mark. All rights reserved.</span><br>Shadow Mark is an independent retailer and is not affiliated with Valve, Steam, Epic Games, Microsoft, or any game publisher. All trademarks and artwork belong to their respective owners.</div>
+      </div>
+    </div>
+  </footer>
+</body></html>

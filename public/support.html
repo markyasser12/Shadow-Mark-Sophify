@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<script>/* ENGLISH-ONLY: to bring Arabic back, delete this line and the "English only" block at the end of pro.css */try{localStorage.setItem("shadow_mark_lang_v1","en")}catch(e){}</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <meta name="description" content="SHADOW MARK STORE customer support.">
+  <title>Support | SHADOW MARK STORE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800;900&family=Barlow+Condensed:wght@700;800;900&family=Cairo:wght@500;600;700;800;900&family=Permanent+Marker&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css?v=43">
+  <style id="shadow-music-styles">
+    /* SHADOW MARK STORE — homepage-only music control */
+    #shadowMusicControls {
+      position: fixed;
+      right: max(18px, env(safe-area-inset-right));
+      bottom: max(18px, env(safe-area-inset-bottom));
+      z-index: 110;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    #shadowMusicToggle,
+    #shadowMusicMute {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      min-width: 104px;
+      height: 42px;
+      padding: 0 16px;
+      border: 1px solid rgba(255, 200, 30, .72);
+      border-radius: 7px;
+      background: rgba(12, 12, 12, .94);
+      color: #ffc81e;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, .42), 0 0 16px rgba(255, 200, 30, .10);
+      font: 800 13px "Barlow Condensed", sans-serif;
+      letter-spacing: 1.5px;
+      cursor: pointer;
+      isolation: isolate;
+      transition: background .2s ease, color .2s ease, border-color .2s ease,
+                  transform .2s ease, box-shadow .2s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+    /* Music controls: black when OFF, yellow when active */
+    #shadowMusicToggle.is-playing,
+    #shadowMusicMute.is-muted {
+      background: #ffc81e;
+      color: #080808;
+      border-color: #ffe17a;
+      box-shadow: 0 0 18px rgba(255, 200, 30, .28);
+    }
+    #shadowMusicToggle:not(.is-playing),
+    #shadowMusicMute:not(.is-muted) {
+      background: rgba(12, 12, 12, .96);
+      color: #ffc81e;
+    }
+    #shadowMusicToggle:hover,
+    #shadowMusicMute:hover {
+      transform: translateY(-2px);
+      border-color: #ffe17a;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, .5), 0 0 20px rgba(255, 200, 30, .22);
+    }
+    #shadowMusicToggle.is-playing:hover,
+    #shadowMusicMute.is-muted:hover {
+      background: #ffe17a;
+      color: #080808;
+    }
+    #shadowMusicMute {
+      min-width: 62px;
+      height: 42px;
+      padding: 0 11px;
+      border: 1px solid rgba(255, 200, 30, .55);
+      border-radius: 7px;
+      background: rgba(12, 12, 12, .94);
+      color: #ffc81e;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, .42);
+      font: 800 12px "Cairo", sans-serif;
+      cursor: pointer;
+      transition: background .2s ease, color .2s ease, transform .2s ease;
+    }
+    #shadowMusicToggle .music-symbol {
+      display: inline-block;
+      font-size: 17px;
+      line-height: 1;
+      transform-origin: center;
+    }
+    #shadowMusicToggle.is-playing .music-symbol {
+      animation: shadowMusicPulse 1.25s ease-in-out infinite;
+    }
+    #shadowMusicToggle.is-muted .music-symbol,
+    #shadowMusicToggle.is-blocked .music-symbol {
+      animation: none;
+      opacity: .72;
+    }
+    @keyframes shadowMusicPulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.18); }
+    }
+    @media (max-width: 520px) {
+      #shadowMusicControls {
+        right: max(12px, env(safe-area-inset-right));
+        bottom: max(12px, env(safe-area-inset-bottom));
+        gap: 6px;
+      }
+      #shadowMusicToggle {
+        min-width: 94px;
+        height: 39px;
+        padding: 0 13px;
+      }
+      #shadowMusicMute { min-width: 56px; height: 39px; padding: 0 8px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      #shadowMusicToggle,
+      #shadowMusicMute,
+      #shadowMusicToggle .music-symbol {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+  <style>
+    :root { --support-y:#ffc81e; }
+    body.support-page { min-height:100vh; background:radial-gradient(ellipse at 12% 15%,#ffc81e12,transparent 34%),#050505; }
+    .support-main { width:min(1120px,calc(100% - 44px)); margin:0 auto; padding:64px 0 90px; }
+    .support-hero { text-align:center; padding:24px 0 42px; }
+    .support-eyebrow { color:var(--support-y); font:900 12px "Barlow Condensed",sans-serif; letter-spacing:3px; }
+    .support-title { margin:14px 0 12px; color:#f7f7f7; font:clamp(44px,8vw,82px)/.98 "Permanent Marker",cursive; transform:rotate(-2deg); }
+    .support-subtitle { color:#999; font:15px "Barlow",sans-serif; }
+    .support-grid { display:grid; grid-template-columns:minmax(0,1.1fr) minmax(280px,.75fr); gap:20px; align-items:start; }
+    .support-panel { background:linear-gradient(145deg,#151515,#0d0d0d); border:1px solid #342d1c; border-radius:9px; padding:24px; box-shadow:0 16px 42px #0008; }
+    .support-panel h2 { margin:0 0 18px; color:var(--support-y); font:900 22px "Barlow Condensed",sans-serif; letter-spacing:1px; }
+    .support-intro { margin:-6px 0 20px; color:#999; font-size:13px; line-height:1.7; }
+    .support-form { display:grid; gap:14px; }
+    .support-field { display:grid; gap:7px; }
+    .support-field label { color:#aaa; font:800 11px "Barlow Condensed",sans-serif; letter-spacing:1px; }
+    .support-field input,.support-field select,.support-field textarea { width:100%; border:1px solid #383838; border-radius:5px; background:#090909; color:#f5f5f5; padding:12px 13px; font:14px "Barlow",sans-serif; outline:none; }
+    .support-field input:focus,.support-field select:focus,.support-field textarea:focus { border-color:var(--support-y); box-shadow:0 0 0 3px #ffc81e1c; }
+    .support-field textarea { min-height:145px; resize:vertical; line-height:1.55; }
+    .support-submit { min-height:46px; border:1px solid #ffe17a; border-radius:5px; background:var(--support-y); color:#080808; font:900 15px "Barlow Condensed",sans-serif; letter-spacing:1px; cursor:pointer; transition:.2s; }
+    .support-submit:hover { transform:translateY(-2px); box-shadow:0 8px 22px #ffc81e30; }
+    .support-notice { color:#999; font-size:11px; line-height:1.6; margin:0; }
+    .support-status { min-height:18px; color:var(--support-y); font-size:12px; }
+    .support-side { display:grid; gap:16px; }
+    .support-info { padding:16px; border:1px solid #302b20; border-radius:7px; background:#101010; }
+    .support-info strong { display:block; margin-bottom:7px; color:#f2f2f2; font:800 15px "Barlow Condensed",sans-serif; letter-spacing:.6px; }
+    .support-info p { margin:0; color:#999; font-size:12px; line-height:1.7; }
+    .support-faq { display:grid; gap:9px; }
+    .support-faq details { padding:13px 14px; border:1px solid #2d2d2d; border-radius:6px; background:#101010; }
+    .support-faq summary { color:#eee; font:700 13px "Barlow",sans-serif; cursor:pointer; }
+    .support-faq details p { margin:10px 0 0; color:#999; font-size:12px; line-height:1.7; }
+    @media(max-width:760px) { .support-main { padding:38px 0 65px; } .support-grid { grid-template-columns:1fr; } .support-panel { padding:18px; } }
+    @media(prefers-reduced-motion:reduce) { .support-submit { transition:none; } }
+  </style>
+  <link rel="stylesheet" href="/theme.css?v=2">
+  <link rel="stylesheet" href="/pro.css?v=13">
+</head>
+<body class="support-page">
+<div class="announce">Hand-delivered by our team<span>•</span>Vodafone Cash &amp; InstaPay accepted</div>
+<header>
+    <div class="wrap bar">
+      <a class="logo m" href="/" aria-label="Shadow Mark Store">SHADOW <b>MARK</b></a>
+
+      <nav class="main-nav" aria-label="Main navigation"><a class="main-nav-link" href="/"><span>Home</span></a><a class="main-nav-link" href="/#games"><span>Games</span></a><a class="main-nav-link" href="/gift-cards.html"><span>Gift Cards</span></a><a class="main-nav-link" href="/#sale"><span>Sale</span></a><a class="main-nav-link active" href="/support.html"><span>Support</span></a></nav>
+
+      <label class="search" aria-label="Search games">
+        <input id="q" type="search" placeholder="Search games..." autocomplete="off">
+      </label>
+
+      <div class="header-actions">
+        <button class="header-icon marked-icon" id="markedBtn" type="button" aria-label="Favorites" title="Favorites">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 8.8c0 5.2-8.8 11-8.8 11s-8.8-5.8-8.8-11A4.8 4.8 0 0 1 12 6.1a4.8 4.8 0 0 1 8.8 2.7Z"/></svg>
+          <span class="icon-count" id="markedCount" aria-hidden="true">0</span>
+          <span class="sr-only">Marked (0)</span>
+        </button>
+        <a class="header-icon cart-icon" id="cartBtn" href="/cart.html" aria-label="Cart" title="Cart">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.2 11.1a2 2 0 0 0 2 1.6h8.9a2 2 0 0 0 1.9-1.4L22 8H6"/><circle cx="10" cy="20" r="1.2"/><circle cx="18" cy="20" r="1.2"/></svg>
+          <span class="icon-count cart-count" id="cartCount" aria-hidden="true">0</span>
+          <span class="sr-only">Cart (0)</span>
+        </a>
+        <a class="header-icon account-icon" href="/account.html" aria-label="Account" title="Account">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"></circle><path d="M4.8 20c.7-3.5 3.2-5.2 7.2-5.2s6.5 1.7 7.2 5.2"></path></svg>
+        </a>
+      </div>
+    </div>
+  </header>
+<main class="support-main">
+  <section class="support-hero">
+    <div class="support-eyebrow">WE'RE HERE TO HELP</div>
+    <h1 class="support-title">SUPPORT CENTER</h1>
+    <p class="support-subtitle">Need help with a game, gift card, or order? Tell us what happened.</p>
+  </section>
+
+  <div class="support-grid">
+    <section class="support-panel">
+      <h2>SEND A SUPPORT REQUEST</h2>
+      <p class="support-intro">Share the details of your issue and include your order number if you have one.</p>
+      <form class="support-form" id="supportForm">
+        <div class="support-field">
+          <label for="supportName">YOUR NAME</label>
+          <input id="supportName" name="name" type="text" placeholder="Enter your name" required>
+        </div>
+        <div class="support-field">
+          <label for="supportEmail">EMAIL ADDRESS</label>
+          <input id="supportEmail" name="email" type="email" placeholder="you@example.com" required>
+        </div>
+        <div class="support-field">
+          <label for="supportOrder">ORDER NUMBER (OPTIONAL)</label>
+          <input id="supportOrder" name="order" type="text" placeholder="#1001">
+        </div>
+        <div class="support-field">
+          <label for="supportTopic">WHAT DO YOU NEED HELP WITH?</label>
+          <select id="supportTopic" name="topic" required>
+            <option value="">Choose a topic</option>
+            <option>Game purchase</option>
+            <option>Steam Gift Card</option>
+            <option>Payment</option>
+            <option>Order status</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="support-field">
+          <label for="supportMessage">MESSAGE</label>
+          <textarea id="supportMessage" name="message" placeholder="Describe your issue..." required></textarea>
+        </div>
+        <button class="support-submit" type="submit">SEND REQUEST</button>
+        <p class="support-notice">Our support team will review your request. Keep your ticket number for follow-up.</p>
+        <div class="support-status" id="supportStatus" role="status" aria-live="polite"></div>
+      </form>
+    </section>
+
+    <aside class="support-side">
+      <section class="support-panel">
+        <h2>HOW CAN WE HELP?</h2>
+        <div class="support-info">
+          <strong>ORDER &amp; DELIVERY</strong>
+          <p>Questions about an order, delivery status, or a product you purchased.</p>
+        </div>
+        <div class="support-info">
+          <strong>STEAM GIFT CARDS</strong>
+          <p>Help with gift card region, value, or an issue related to your card order.</p>
+        </div>
+        <div class="support-info">
+          <strong>PAYMENT</strong>
+          <p>Need help with a payment or want to clarify a transaction? Include your order number in your request.</p>
+        </div>
+      </section>
+      <section class="support-panel">
+        <h2>QUICK ANSWERS</h2>
+        <div class="support-faq">
+          <details>
+            <summary>Where can I find my order number?</summary>
+            <p>Your order number is shown on the order confirmation page after checkout.</p>
+          </details>
+          <details>
+            <summary>Can I ask about a Steam Gift Card region?</summary>
+            <p>Yes. Choose “Steam Gift Card” in the request topic and mention the region and card value.</p>
+          </details>
+          <details>
+            <summary>What should I include in a support request?</summary>
+            <p>Include the order number when available, the product name, and a clear description of the issue.</p>
+          </details>
+        </div>
+      </section>
+    </aside>
+  </div>
+</main>
+
+<audio id="shadowStoreMusic" src="/music.mp3" loop="loop" preload="none"></audio>
+<div id="shadowMusicControls">
+    <button id="shadowMusicToggle" type="button" aria-label="Play or pause music">
+      <span class="music-symbol" aria-hidden="true">♫</span>
+      <span>MUSIC</span>
+    </button>
+    <button id="shadowMusicMute" type="button" aria-label="Mute music" aria-pressed="false">كتم</button>
+  </div>
+<script>
+(() => {
+  const form = document.getElementById("supportForm");
+  const status = document.getElementById("supportStatus");
+  form.addEventListener("submit", async (event) => {
+    event.preventDefault();
+    if (!form.reportValidity()) return;
+    const button=form.querySelector('button[type="submit"]');
+    const payload={name:form.elements.namedItem("name").value.trim(),email:form.elements.namedItem("email").value.trim(),order:form.elements.namedItem("order").value.trim(),topic:form.elements.namedItem("topic").value,message:form.elements.namedItem("message").value.trim()};
+    button.disabled=true; status.textContent="Sending your request…";
+    const controller=new AbortController(); const timeout=setTimeout(()=>controller.abort(),10000);
+    try {
+      const response=await fetch("/api/support/tickets",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(payload),signal:controller.signal});
+      const result=await response.json().catch(()=>({}));
+      if(!response.ok) throw new Error(result.error||`Request failed (${response.status})`);
+      status.textContent=`Request received. Your ticket number is #${result.ticketId}.`;
+      form.reset();
+    } catch(error) { status.textContent=error.name==="AbortError"?"The server did not respond in time. Please try again.":error.message; }
+    finally { clearTimeout(timeout); button.disabled=false; }
+  });
+  try {
+    const cart = JSON.parse(localStorage.getItem("shadow_mark_cart_v1") || "[]");
+    const cartCount = document.getElementById("cartCount");
+    if (cartCount) cartCount.textContent = Array.isArray(cart) ? cart.length : 0;
+    const marked = JSON.parse(localStorage.getItem("shadow_mark_marked_v1") || "[]");
+    const markedCount = document.getElementById("markedCount");
+    if (markedCount) markedCount.textContent = Array.isArray(marked) ? marked.length : 0;
+  } catch (_) {}
+})();
+</script>
+  <script>
+    (() => {
+      const audio = document.getElementById("shadowStoreMusic");
+      const playButton = document.getElementById("shadowMusicToggle");
+      const muteButton = document.getElementById("shadowMusicMute");
+      if (!audio || !playButton || !muteButton) return;
+
+      const MUTE_KEY = "shadow_mark_music_muted_v1";
+      const LANG_KEY = "shadow_mark_lang_v1";
+      let mutedByUser = localStorage.getItem(MUTE_KEY) === "1";
+      audio.muted = mutedByUser;
+
+      const paintLanguage = () => {
+        const lang = localStorage.getItem(LANG_KEY) || document.documentElement.lang || "en";
+        const isArabic = lang.toLowerCase().startsWith("ar");
+        const nextLang = isArabic ? "ar" : "en";
+        const nextDir = isArabic ? "rtl" : "ltr";
+        if (document.documentElement.lang !== nextLang) document.documentElement.lang = nextLang;
+        if (document.documentElement.dir !== nextDir) document.documentElement.dir = nextDir;
+        playButton.querySelector("span:last-child").textContent = isArabic ? "موسيقى" : "MUSIC";
+        muteButton.textContent = isArabic ? "كتم" : "MUTE";
+        muteButton.setAttribute("aria-label", isArabic ? "كتم الموسيقى" : "Mute music");
+        playButton.setAttribute("aria-label", isArabic ? "تشغيل أو إيقاف الموسيقى" : "Play or pause music");
+      };
+
+      const paint = () => {
+        playButton.classList.toggle("is-playing", !audio.paused);
+        playButton.classList.toggle("is-muted", audio.muted);
+        muteButton.classList.toggle("is-muted", audio.muted);
+        muteButton.setAttribute("aria-pressed", String(audio.muted));
+        playButton.setAttribute("aria-pressed", String(!audio.paused));
+        paintLanguage();
+      };
+      // Paint the saved language once. Do not observe lang here: this function writes lang.
+      paintLanguage();
+
+      // Music starts only when the visitor presses the MUSIC button.
+
+      playButton.addEventListener("click", async () => {
+        if (audio.paused) {
+          try { await audio.play(); } catch (_) { /* autoplay may still be restricted */ }
+        } else {
+          audio.pause();
+        }
+        paint();
+      });
+
+      muteButton.addEventListener("click", () => {
+        audio.muted = !audio.muted;
+        mutedByUser = audio.muted;
+        localStorage.setItem(MUTE_KEY, mutedByUser ? "1" : "0");
+        paint();
+      });
+
+      audio.addEventListener("play", paint);
+      audio.addEventListener("pause", paint);
+      audio.addEventListener("volumechange", paint);
+      audio.addEventListener("error", () => {
+        playButton.title = "Music file not found: /music.mp3";
+        paint();
+      });
+      paint();
+    })();
+  </script>
+<script>
+(()=>{const ar=localStorage.getItem("shadow_mark_lang_v1")==="ar";if(!ar)return;document.documentElement.lang="ar";document.documentElement.dir="rtl";const set=(sel,txt)=>{const e=document.querySelector(sel);if(e)e.textContent=txt};const nav=document.querySelectorAll('.main-nav-link span');if(nav[0])nav[0].textContent='الألعاب';if(nav[1])nav[1].textContent='بطاقات الهدايا';if(nav[2])nav[2].textContent='الدعم';const pairs={'.support-eyebrow':'نحن هنا لمساعدتك','.support-title':'مركز الدعم','.support-subtitle':'هل تحتاج مساعدة بخصوص لعبة أو بطاقة هدايا أو طلب؟ أخبرنا بما حدث.','.support-panel h2':'إرسال طلب دعم'};Object.entries(pairs).forEach(([k,v])=>set(k,v));const heads=[...document.querySelectorAll('.support-panel h2')];if(heads[0])heads[0].textContent='إرسال طلب دعم';if(heads[1])heads[1].textContent='كيف يمكننا مساعدتك؟';if(heads[2])heads[2].textContent='إجابات سريعة';const labels=['اسمك','البريد الإلكتروني','رقم الطلب (اختياري)','ما نوع المساعدة التي تحتاجها؟','الرسالة'];document.querySelectorAll('.support-field label').forEach((e,i)=>{if(labels[i])e.textContent=labels[i]});const inputs=[['#supportName','أدخل اسمك'],['#supportEmail','you@example.com'],['#supportOrder','#1001'],['#supportMessage','اشرح المشكلة...']];inputs.forEach(([q,v])=>{const e=document.querySelector(q);if(e)e.placeholder=v});const topic=document.querySelector('#supportTopic');if(topic){const vals=['اختر موضوعًا','شراء لعبة','بطاقة Steam','الدفع','حالة الطلب','أخرى'];[...topic.options].forEach((o,i)=>{if(vals[i])o.textContent=vals[i]})}set('.support-submit','إرسال الطلب');set('.support-intro','اشرح تفاصيل المشكلة وأضف رقم الطلب إذا كان متاحًا.');set('.support-notice','نموذج الدعم للمعاينة حاليًا. لن تُرسل الرسائل أو تُحفظ حتى يتم ربطه بالسيرفر.');const info=[['الطلبات والتسليم','أسئلة حول الطلب أو حالة التسليم أو منتج اشتريته.'],['بطاقات Steam','المساعدة في منطقة البطاقة أو قيمتها أو أي مشكلة متعلقة بطلب البطاقة.'],['الدفع','هل تحتاج مساعدة في الدفع أو توضيح معاملة؟ أضف رقم الطلب إلى رسالتك.']];document.querySelectorAll('.support-info').forEach((e,i)=>{if(info[i]){const st=e.querySelector('strong'),p=e.querySelector('p');if(st)st.textContent=info[i][0];if(p)p.textContent=info[i][1]}});const faq=[['أين أجد رقم الطلب؟','يظهر رقم الطلب في صفحة تأكيد الطلب بعد إتمام الشراء.'],['هل يمكنني الاستفسار عن منطقة بطاقة Steam؟','نعم. اختر بطاقة Steam في موضوع الطلب واذكر المنطقة وقيمة البطاقة.'],['ما المعلومات التي أضيفها لطلب الدعم؟','أضف رقم الطلب عند توفره واسم المنتج ووصفًا واضحًا للمشكلة.']];document.querySelectorAll('.support-faq details').forEach((e,i)=>{if(faq[i]){e.querySelector('summary').textContent=faq[i][0];e.querySelector('p').textContent=faq[i][1]}});})();
+</script>
+  <script src="/theme.js?v=3" defer></script>
+<footer>
+    <div class="ft-inner">
+      <div class="ft-brand">
+        <a class="ft-logo" href="/">SHADOW <b>MARK</b></a>
+        <p>Digital game keys and Steam gift cards, handled and delivered personally by our team.</p>
+        <div class="ft-pay" aria-label="Payment methods"><span>Vodafone Cash</span><span>InstaPay</span><span>Steam Gift Cards</span></div>
+        <a class="ft-cta" href="/support.html">Suggestions &amp; Support</a>
+      </div>
+      <nav class="ft-links" aria-label="Store"><b>STORE</b><a href="/#games">Games</a><a href="/gift-cards.html">Gift Cards</a><a href="/account.html">My Account</a><a href="/order-history.html">My Orders</a></nav>
+      <nav class="ft-links" aria-label="Help"><b>HELP</b><a href="/support.html">Support</a><a href="/#how">How it works</a><a href="/refund.html">Refund Policy</a></nav>
+      <nav class="ft-links" aria-label="Legal"><b>LEGAL</b><a href="/terms.html">Terms of Service</a><a href="/privacy.html">Privacy Policy</a><a class="ft-top" href="#">↑ Back to top</a></nav>
+      <div class="ft-legal">
+        <div class="ft-note"><span id="footerCopy">© 2026 Shadow Mark. All rights reserved.</span><br>Shadow Mark is an independent retailer and is not affiliated with Valve, Steam, Epic Games, Microsoft, or any game publisher. All trademarks and artwork belong to their respective owners.</div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

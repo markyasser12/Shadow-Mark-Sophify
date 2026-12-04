@@ -1,0 +1,12 @@
+SHADOW MARK STORE - CHECKOUT / RECEIPT FIX
+
+Changes:
+1. Homepage cart drawer checkout now routes to cart.html instead of creating a reduced order directly.
+2. cart.html is the single checkout flow and requires billing name + contact, then sends full receiptItems (artwork URL, Steam App ID, genres, quantity, unit price and old price) and billing details to /api/checkout.
+3. order-confirmed.html merges richer same-browser local receipt data with older server snapshots for item artwork and line pricing when available.
+4. Existing account, order-history, server, and product data structures are preserved.
+
+Important:
+- Orders created before this fix may not have customer billing information if it was never collected. Missing historical billing data cannot be reconstructed.
+- New orders must be placed through cart.html to capture complete billing and receipt details.
+- Checkout is still demo checkout; no real payment is collected.

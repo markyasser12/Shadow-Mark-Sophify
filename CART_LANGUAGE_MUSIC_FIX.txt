@@ -1,0 +1,4 @@
+Cart page fixes:
+- Language toggle is bound once and refreshes all cart labels, option text, order history and music-widget labels.
+- Background music pauses during same-site page transitions and resumes once the next page is ready, using the single persistent player to avoid duplicate audio.
+- Music state and playback position remain saved for reload/navigation fallback.

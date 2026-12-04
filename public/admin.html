@@ -1,0 +1,856 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Shadow Mark · Admin</title>
+<script>try{document.documentElement.dataset.smTheme=localStorage.getItem("shadow_mark_theme_v2")==="light"?"light":"dark"}catch(e){document.documentElement.dataset.smTheme="dark"}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&family=Barlow+Condensed:wght@700;800&family=Permanent+Marker&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b0c0f;--surface:#14161b;--surface2:#1b1e25;--line:#272b33;--ink:#f3f4f6;--muted:#9aa3b2;--accent:#ffc81e;--accent-ink:#17130a;--ok:#4ade80;--warn:#fbbf24;--bad:#f87171;--info:#60a5fa;--shadow:0 12px 32px rgba(0,0,0,.4);--yellow:var(--accent);--white:var(--ink)}
+html[data-sm-theme="light"]{color-scheme:light;--bg:#f3f4f7;--surface:#fff;--surface2:#f0f2f6;--line:#e1e4ea;--ink:#151922;--muted:#5d6676;--accent:#e5a800;--ok:#15803d;--warn:#b45309;--bad:#b91c1c;--info:#1d4ed8;--shadow:0 12px 32px rgba(20,30,60,.1)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:14.5px/1.45 Barlow,system-ui,sans-serif}
+[hidden]{display:none!important}a{color:var(--accent);text-decoration:none}
+h1,h2,h3{margin:0;font-family:"Barlow Condensed",Barlow,sans-serif;letter-spacing:.02em}
+.muted{color:var(--muted)}.r{text-align:right}
+.app{display:flex;min-height:100vh}
+.side{position:fixed;inset:0 auto 0 0;width:240px;display:flex;flex-direction:column;padding:20px 14px;background:var(--surface);border-right:1px solid var(--line);z-index:40;transition:transform .25s}
+.brand{font:24px "Permanent Marker",cursive;transform:rotate(-3deg);line-height:.9;margin:4px 8px 24px}
+.brand b{display:block;color:var(--accent);font-weight:400;margin-left:12px}
+.brand small{font:700 10px "Barlow Condensed";letter-spacing:2px;color:var(--muted);margin-left:8px}
+.side nav{display:flex;flex-direction:column;gap:4px}
+.side nav a{display:flex;align-items:center;gap:11px;padding:10px 12px;border-radius:10px;color:var(--muted);font-weight:600}
+.side nav a svg{width:18px;height:18px;flex:none}
+.side nav a:hover{background:var(--surface2);color:var(--ink)}
+.side nav a.on{background:var(--surface2);color:var(--accent);box-shadow:inset 3px 0 0 var(--accent)}
+.pill{margin-left:auto;min-width:22px;padding:1px 7px;border-radius:99px;background:var(--accent);color:var(--accent-ink);font-size:11.5px;font-weight:800;text-align:center}.pill:empty{display:none}
+.side-foot{margin-top:auto;display:flex;flex-direction:column;gap:8px}
+.side-foot a{padding:9px 12px;color:var(--muted);font-weight:600}
+.main{margin-left:240px;flex:1;min-width:0}
+.topbar{position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:14px;padding:14px 28px;background:var(--bg);border-bottom:1px solid var(--line)}
+.topbar h1{font-size:28px;font-weight:800;text-transform:uppercase}
+.top-actions{margin-left:auto;display:flex;gap:10px}
+.menu-btn{display:none}
+main{padding:26px 28px 60px;max-width:1400px}
+button{font:inherit;cursor:pointer}
+button{display:inline-flex;align-items:center;justify-content:center;gap:7px;border:1px solid var(--accent);border-radius:9px;padding:9px 15px;background:var(--accent);color:var(--accent-ink);font:800 13.5px Barlow,sans-serif;letter-spacing:.03em;transition:transform .15s,filter .15s,border-color .15s}
+button:hover{filter:brightness(1.08);transform:translateY(-1px)}button:disabled{opacity:.6;cursor:not-allowed;transform:none}
+button.secondary{background:transparent;color:var(--ink);border-color:var(--line)}button.secondary:hover{border-color:var(--accent);color:var(--accent);filter:none}
+button.danger{background:transparent;color:var(--bad);border-color:var(--line)}button.danger:hover{border-color:var(--bad);filter:none}
+button.sm{padding:5px 10px;font-size:12px;border-radius:8px}
+button.chip{padding:7px 14px;border-radius:99px;background:transparent;color:var(--ink);border-color:var(--line);font-weight:700}
+button.chip.on{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}button.chip em{font-style:normal;opacity:.65;margin-left:6px}
+button.switch{position:relative;width:42px;height:24px;padding:0;border-radius:99px;background:var(--line);border:0}
+button.switch::after{content:"";position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:#fff;transition:transform .2s}
+button.switch.on{background:var(--ok)}button.switch.on::after{transform:translateX(18px)}
+label{display:block;margin:13px 0 6px;font:700 13px "Barlow Condensed";letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+input,textarea,select{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:9px;background:var(--surface2);color:var(--ink);font:14px Barlow,sans-serif}
+input:focus,textarea:focus,select:focus{outline:0;border-color:var(--accent);box-shadow:0 0 0 3px rgba(255,200,30,.2)}
+input[type=checkbox]{width:auto}textarea{min-height:85px;resize:vertical}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}.keybox{display:flex;gap:8px}.keybox input{flex:1}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.status{padding:11px 13px;border-radius:9px;background:var(--surface2);border-left:3px solid var(--accent);margin:12px 0;font-size:13px}
+.status.error{border-left-color:var(--bad);color:var(--bad)}.status.ok{border-left-color:var(--ok);color:var(--ok)}
+.card{border:1px solid var(--line);border-radius:16px;background:var(--surface);padding:20px;margin-bottom:18px}.card.flush{padding:0;overflow:hidden}
+.card-h{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px}.card-h h3{font-size:19px;text-transform:uppercase}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px;margin-bottom:18px}
+.kpi{padding:18px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}
+.kpi .l{font:800 12px "Barlow Condensed";letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.kpi .v{font:800 34px/1.1 "Barlow Condensed";margin:6px 0 2px}.kpi .s{font-size:12.5px;color:var(--muted)}
+.grid2{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:18px;align-items:start}.stack{display:flex;flex-direction:column}
+.chart{width:100%;height:auto;display:block}.chart .bar{fill:var(--accent)}.chart .bar.zero{fill:var(--line)}.chart .ax{fill:var(--muted);font:11px Barlow}
+.segbar{display:flex;height:10px;border-radius:99px;overflow:hidden;background:var(--line);margin-bottom:14px}.seg{display:block;height:100%}
+.seg.ok,.dot.ok{background:var(--ok)}.seg.warn,.dot.warn{background:var(--warn)}.seg.bad,.dot.bad{background:var(--bad)}.seg.info,.dot.info{background:var(--info)}.seg.neutral,.dot.neutral{background:var(--muted)}
+.lg{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid var(--line)}.lg:last-child{border:0}.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:9px}
+.att{display:flex;align-items:center;gap:10px;padding:10px 12px;margin-bottom:8px;border:1px solid var(--line);border-radius:10px;color:var(--ink);background:var(--surface2)}
+.att.warn{border-left:3px solid var(--warn)}.att.bad{border-left:3px solid var(--bad)}.att.ok{border-left:3px solid var(--ok)}
+.tablewrap{overflow-x:auto}.table{width:100%;border-collapse:collapse}
+.table th{padding:11px 16px;text-align:left;font:800 11.5px "Barlow Condensed";letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--line);white-space:nowrap}
+.table td{padding:12px 16px;border-bottom:1px solid var(--line);vertical-align:middle}.table tr:last-child td{border-bottom:0}
+.table.hover tbody tr{cursor:pointer}.table.hover tbody tr:hover td{background:var(--surface2)}
+.badge{display:inline-block;padding:3px 10px;border-radius:99px;border:1px solid var(--line);color:var(--muted);font:700 12px Barlow;white-space:nowrap}
+.badge.ok{color:var(--ok);border-color:currentColor}.badge.warn{color:var(--warn);border-color:currentColor}.badge.bad{color:var(--bad);border-color:currentColor}.badge.info{color:var(--info);border-color:currentColor}
+.toolbar{display:flex;gap:10px;margin-bottom:14px;flex-wrap:wrap}.toolbar input{flex:1;min-width:220px;max-width:460px}.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.empty{padding:34px 12px;text-align:center;color:var(--muted)}
+.gcell{display:flex;align-items:center;gap:12px}.gcell img{width:72px;height:34px;object-fit:cover;border-radius:6px;background:var(--surface2)}.gcell small{display:block;color:var(--muted)}
+.handle{width:26px;color:var(--muted);cursor:grab;user-select:none}tr[draggable=true]{cursor:grab}tr.dragging{opacity:.4}tr.drag-over td{border-top:2px solid var(--accent)}
+.acts{display:flex;gap:6px;justify-content:flex-end}
+.badge-buy,.badge-sell{display:inline-block;padding:2px 8px;margin:1px 3px 1px 0;border-radius:6px;font-size:11.5px;border:1px solid var(--line);color:var(--muted)}
+.badge-sell{color:var(--accent);border-color:currentColor;font-weight:700}.badge-ok{color:var(--ok);font-weight:800;font-size:12px}.badge-warn{color:var(--bad);font-weight:800;font-size:12px}
+.sync-bar{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:12px 16px;border-bottom:1px solid var(--line);font-size:13px}
+.ticket{padding:16px 18px;border:1px solid var(--line);border-radius:14px;background:var(--surface);margin-bottom:12px}
+.ticket header{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}.ticket .tmsg{white-space:pre-wrap;margin:10px 0;color:var(--ink)}.ticket footer{display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-size:12.5px;color:var(--muted)}.ticket select{width:auto}
+.overlay{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.55);opacity:0;visibility:hidden;transition:opacity .2s,visibility .2s}.overlay.open{opacity:1;visibility:visible}
+.drawer{position:absolute;top:0;right:0;bottom:0;width:min(480px,100%);display:flex;flex-direction:column;background:var(--surface);border-left:1px solid var(--line);transform:translateX(30px);transition:transform .25s}.overlay.open .drawer{transform:none}
+.drawer-h,.modal-h{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:16px 20px;border-bottom:1px solid var(--line)}.drawer-h h2,.modal-h h2{font-size:24px;text-transform:uppercase}
+.drawer-b{padding:18px 20px;overflow:auto;flex:1}.kv{display:grid;grid-template-columns:110px 1fr;gap:8px 12px;margin:0 0 18px}.kv dt{color:var(--muted)}.kv dd{margin:0;word-break:break-word}
+.items{list-style:none;margin:0 0 18px;padding:0}.items li{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--line)}
+.sec-t{font:800 12px "Barlow Condensed";letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:18px 0 8px}
+.modal-wrap{display:grid;place-items:center;padding:20px}.modal{width:min(900px,100%);max-height:calc(100vh - 40px);overflow:auto;background:var(--surface);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow)}.modal-b{padding:6px 22px 24px}
+.import-title{display:flex;align-items:center;gap:10px;margin-top:14px}.import-title h1,#formTitle{font-size:24px;text-transform:uppercase;margin:14px 0 8px}.import-title h1{margin:0}
+.import-dot{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 12px var(--accent)}
+.import-preview{display:none;margin-top:12px;padding:12px;border:1px dashed var(--line);border-radius:10px}.import-preview.show{display:block}.import-preview img{width:100%;max-height:125px;object-fit:cover;border-radius:8px;margin-bottom:8px}
+.preview-tags{display:flex;gap:5px;flex-wrap:wrap;margin-top:8px}.preview-tags span{font:700 11px Barlow;border:1px solid var(--line);border-radius:6px;padding:3px 7px}
+.lock{position:fixed;inset:0;z-index:100;display:grid;place-items:center;background:var(--bg)}.lock-card{width:min(380px,92vw);padding:30px;border:1px solid var(--line);border-radius:18px;background:var(--surface);box-shadow:var(--shadow)}
+.lock-card .brand{margin:0 0 20px}.lock-card h2{font-size:26px;text-transform:uppercase;margin-bottom:4px}
+.admin-toast{position:fixed;right:22px;bottom:22px;z-index:200;max-width:min(420px,calc(100vw - 32px));padding:12px 16px;border-radius:10px;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-left:3px solid var(--accent);box-shadow:var(--shadow);opacity:0;transform:translateY(12px);transition:.25s;pointer-events:none}
+.admin-toast.show{opacity:1;transform:none}.admin-toast.ok{border-left-color:var(--ok)}.admin-toast.error{border-left-color:var(--bad)}
+body.lock-scroll{overflow:hidden}
+@media(max-width:980px){.side{transform:translateX(-100%)}body.nav-open .side{transform:none;box-shadow:var(--shadow)}.main{margin-left:0}.menu-btn{display:inline-flex}.grid2{grid-template-columns:1fr}.topbar{padding:12px 16px}main{padding:18px 14px 50px}.topbar h1{font-size:22px}}
+@media(max-width:560px){.two{grid-template-columns:1fr}.top-actions button span{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+/* ===== Motion layer (store-style) ===== */
+@keyframes riseIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes growY{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+@keyframes wipe{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes tickerRun{to{transform:translateX(-50%)}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,200,30,.55)}70%,100%{box-shadow:0 0 0 9px rgba(255,200,30,0)}}
+@keyframes glow{0%,100%{box-shadow:0 0 0 rgba(255,200,30,0)}50%{box-shadow:0 0 38px rgba(255,200,30,.16)}}
+@keyframes drift{to{transform:translate3d(-3%,3%,0) scale(1.08)}}
+body::before{content:"";position:fixed;inset:-10%;z-index:-1;pointer-events:none;background:radial-gradient(circle at 85% 8%,rgba(255,200,30,.09),transparent 38%),radial-gradient(circle at 8% 92%,rgba(96,165,250,.07),transparent 40%);animation:drift 18s ease-in-out infinite alternate}
+.view:not([hidden]){animation:riseIn .45s cubic-bezier(.2,.8,.2,1) backwards}
+.kpi,.ticket,.card:not(.flush){animation:riseIn .5s cubic-bezier(.2,.8,.2,1) backwards;transition:transform .25s,border-color .25s,box-shadow .25s}
+.kpis .kpi:nth-child(1){animation-delay:0ms}.kpis .kpi:nth-child(2){animation-delay:70ms}.kpis .kpi:nth-child(3){animation-delay:140ms}.kpis .kpi:nth-child(4){animation-delay:210ms}.kpis .kpi:nth-child(5){animation-delay:280ms}.kpis .kpi:nth-child(6){animation-delay:350ms}.ticket:nth-child(1){animation-delay:0ms}.ticket:nth-child(2){animation-delay:60ms}.ticket:nth-child(3){animation-delay:120ms}.ticket:nth-child(4){animation-delay:180ms}.ticket:nth-child(5){animation-delay:240ms}.ticket:nth-child(6){animation-delay:300ms}.ticket:nth-child(7){animation-delay:360ms}.ticket:nth-child(8){animation-delay:420ms}.grid2>.card:nth-child(2),.stack .card:nth-child(2){animation-delay:.1s}
+.kpi:hover,.card:not(.flush):hover,.ticket:hover{transform:translateY(-3px);border-color:rgba(255,200,30,.5);box-shadow:var(--shadow)}
+.table tbody tr{animation:riseIn .35s cubic-bezier(.2,.8,.2,1) backwards}
+.table tbody tr:nth-child(1){animation-delay:0ms}.table tbody tr:nth-child(2){animation-delay:28ms}.table tbody tr:nth-child(3){animation-delay:56ms}.table tbody tr:nth-child(4){animation-delay:84ms}.table tbody tr:nth-child(5){animation-delay:112ms}.table tbody tr:nth-child(6){animation-delay:140ms}.table tbody tr:nth-child(7){animation-delay:168ms}.table tbody tr:nth-child(8){animation-delay:196ms}.table tbody tr:nth-child(9){animation-delay:224ms}.table tbody tr:nth-child(10){animation-delay:252ms}.table tbody tr:nth-child(11){animation-delay:280ms}.table tbody tr:nth-child(12){animation-delay:308ms}body.quiet .table tbody tr{animation:none}
+.table tbody tr:hover td{background:var(--surface2)}.table td{transition:background .15s}
+.chart .bar{transform-box:fill-box;transform-origin:bottom;animation:growY .75s cubic-bezier(.2,.8,.2,1) backwards;animation-delay:calc(var(--i,0)*45ms)}
+.chart .bar:hover{filter:brightness(1.15)}
+.segbar{animation:wipe .9s cubic-bezier(.2,.8,.2,1) .2s backwards}
+.att{transition:transform .2s,border-color .2s}.att:hover{transform:translateX(4px)}
+.side nav a{transition:background .2s,color .2s,transform .2s}.side nav a svg{transition:transform .25s}.side nav a:hover svg{transform:scale(1.18) rotate(-4deg)}.side nav a:hover{transform:translateX(3px)}
+.pill{animation:pulse 2.2s infinite}
+.brand{transition:transform .3s}.brand:hover{transform:rotate(-6deg) scale(1.05)}
+button.chip{transition:transform .2s,background .2s,border-color .2s}button.chip:hover{transform:translateY(-2px);border-color:var(--accent)}
+button:not(.secondary):not(.danger):not(.chip):not(.switch){position:relative;overflow:hidden}
+button:not(.secondary):not(.danger):not(.chip):not(.switch)::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);transition:left .55s}
+button:not(.secondary):not(.danger):not(.chip):not(.switch):hover::after{left:130%}
+.modal{transform:translateY(16px) scale(.97);transition:transform .3s cubic-bezier(.2,.8,.2,1)}.overlay.open .modal{transform:none}
+.lock-card{animation:riseIn .6s cubic-bezier(.2,.8,.2,1) backwards,glow 4s ease-in-out infinite}
+.ticker{overflow:hidden;white-space:nowrap;background:var(--accent);color:#17130a;padding:8px 0;margin:0 -10px 24px;transform:rotate(-.8deg);border-radius:4px;font:800 15px "Barlow Condensed",sans-serif;letter-spacing:.1em}
+.ticker span{display:inline-block;width:max-content;animation:tickerRun 40s linear infinite}
+
+</style>
+</head>
+<body>
+<div id="adminToast" class="admin-toast" role="status" aria-live="polite"></div>
+<div class="lock" id="lock" hidden><form class="lock-card" id="lockForm">
+  <div class="brand">SHADOW <b>MARK</b><small>ADMIN</small></div>
+  <h2>Admin access</h2><p class="muted" style="margin:0 0 6px">Enter the store admin key to continue.</p>
+  <label for="lockKey">Admin key</label><input id="lockKey" type="password" autocomplete="current-password" required>
+  <p id="lockMsg" class="muted" style="color:var(--bad);min-height:20px;margin:8px 0 0"></p>
+  <div class="actions" style="margin-top:6px"><button type="submit" id="lockBtn" style="width:100%">Unlock dashboard</button></div>
+</form></div>
+<div class="app" id="app" hidden>
+<aside class="side" id="side">
+  <div class="brand">SHADOW <b>MARK</b><small>ADMIN</small></div>
+  <nav aria-label="Admin sections"><a href="#overview" data-nav="overview"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg>Overview</a><a href="#orders" data-nav="orders"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7h12l1 13H5L6 7z"/><path d="M9 7a3 3 0 016 0"/></svg>Orders<span class="pill" id="navOrders"></span></a><a href="#games" data-nav="games"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="11" rx="5"/><path d="M7 10v5M4.5 12.5h5"/><circle cx="16" cy="11.5" r=".6"/><circle cx="18" cy="13.5" r=".6"/></svg>Games</a><a href="#pricing" data-nav="pricing"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l5-5 4 4 8-9"/><path d="M15 7h5v5"/></svg>Pricing</a><a href="#giftcards" data-nav="giftcards"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="13" rx="2"/><path d="M12 8v13M3 13h18"/><path d="M12 8c-2 0-4-1-4-3a2 2 0 014 0c0-2 4-2 4 0 0 2-2 3-4 3z"/></svg>Gift cards</a><a href="#support" data-nav="support"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 01-11.6 7.1L4 20l1-4.6A8 8 0 1121 12z"/></svg>Support<span class="pill" id="navSupport"></span></a></nav>
+  <div class="side-foot"><a href="/">← Back to store</a><button type="button" class="secondary" id="themeBtn">☾ Dark mode</button><button type="button" class="secondary" id="signOut">Sign out</button></div>
+</aside>
+<div class="main">
+<header class="topbar"><button type="button" class="secondary menu-btn" id="menuBtn" aria-label="Open menu">☰</button><h1 id="viewTitle">Overview</h1>
+  <div class="top-actions"><button type="button" class="secondary" id="refreshAll">↻ <span>Refresh</span></button><button type="button" id="addGameTop">＋ <span>Add game</span></button></div></header>
+<main>
+<section class="view" id="view-overview">
+  <div class="ticker" aria-hidden="true"><span>★ FULFIL ORDERS FAST&nbsp;&nbsp; ★ KEEP PRICES ABOVE STEAM COST&nbsp;&nbsp; ★ ANSWER SUPPORT&nbsp;&nbsp; ★ ADD NEW DROPS&nbsp;&nbsp; ★ FULFIL ORDERS FAST&nbsp;&nbsp; ★ KEEP PRICES ABOVE STEAM COST&nbsp;&nbsp; ★ ANSWER SUPPORT&nbsp;&nbsp; ★ ADD NEW DROPS&nbsp;&nbsp; ★ FULFIL ORDERS FAST&nbsp;&nbsp; ★ KEEP PRICES ABOVE STEAM COST&nbsp;&nbsp; ★ ANSWER SUPPORT&nbsp;&nbsp; ★ ADD NEW DROPS&nbsp;&nbsp; ★ FULFIL ORDERS FAST&nbsp;&nbsp; ★ KEEP PRICES ABOVE STEAM COST&nbsp;&nbsp; ★ ANSWER SUPPORT&nbsp;&nbsp; ★ ADD NEW DROPS&nbsp;&nbsp; ★ FULFIL ORDERS FAST&nbsp;&nbsp; ★ KEEP PRICES ABOVE STEAM COST&nbsp;&nbsp; ★ ANSWER SUPPORT&nbsp;&nbsp; ★ ADD NEW DROPS&nbsp;&nbsp; ★ FULFIL ORDERS FAST&nbsp;&nbsp; ★ KEEP PRICES ABOVE STEAM COST&nbsp;&nbsp; ★ ANSWER SUPPORT&nbsp;&nbsp; ★ ADD NEW DROPS&nbsp;&nbsp; </span></div>
+  <div class="kpis" id="kpis"></div>
+  <div class="grid2">
+    <div class="card"><div class="card-h"><h3>Revenue · last 14 days</h3><b id="revTotal"></b></div><div id="revChart"></div></div>
+    <div class="card"><div class="card-h"><h3>Orders by status</h3></div><div id="statusBox"></div></div>
+  </div>
+  <div class="grid2">
+    <div class="card flush"><div class="card-h" style="padding:20px 20px 0"><h3>Recent orders</h3><a href="#orders">View all →</a></div><div class="tablewrap"><table class="table hover"><tbody id="recentOrders"></tbody></table></div></div>
+    <div class="stack"><div class="card"><div class="card-h"><h3>Needs attention</h3></div><div id="attention"></div></div><div class="card"><div class="card-h"><h3>Top sellers</h3></div><div id="topSellers"></div></div></div>
+  </div>
+</section>
+<section class="view" id="view-orders" hidden>
+  <div class="toolbar"><input id="ordersSearch" type="search" placeholder="Search order #, customer, contact or game…"><button type="button" class="secondary" id="ordersRefresh">↻ Refresh</button></div>
+  <div class="chips" id="orderChips"></div>
+  <div class="card flush"><div class="tablewrap"><table class="table hover"><thead><tr><th>Order</th><th>Date</th><th>Customer</th><th>Items</th><th class="r">Total</th><th>Status</th></tr></thead><tbody id="ordersBody"></tbody></table></div></div>
+  <p class="muted">Confirm payment, buy the key from your supplier, send it to the customer, then mark the order delivered. Click an order to manage it.</p>
+</section>
+<section class="view" id="view-games" hidden>
+  <div class="toolbar"><input id="search" type="search" placeholder="Search games…"><span class="muted" id="count" style="align-self:center"></span><button type="button" id="addGameBtn" style="margin-left:auto">＋ Add game</button></div>
+  <div class="chips" id="gameChips"></div>
+  <div class="card flush"><div class="tablewrap"><table class="table"><thead><tr><th></th><th>Game</th><th>Price</th><th>Regional prices</th><th>Visible</th><th></th></tr></thead><tbody id="games"></tbody></table></div></div>
+  <p class="muted">Drag rows to change the store order (available when no search or filter is active). Use the switch to show or hide a game.</p>
+</section>
+<section class="view" id="view-pricing" hidden>
+  <div class="card flush">
+    <div class="sync-bar"><span id="liveSyncStatus" class="muted">Live Steam prices (EG / IN / UA) vs your selling prices</span>
+      <span style="display:flex;gap:14px;align-items:center;flex-wrap:wrap"><label style="display:inline-flex;align-items:center;gap:6px;margin:0;text-transform:none;letter-spacing:0;font:500 13px Barlow;cursor:pointer"><input type="checkbox" id="autoSyncToggle" checked style="accent-color:var(--accent)"> Auto-refresh every 60s</label><button type="button" class="secondary sm" id="syncAllSteamBtn">↻ Sync all Steam prices</button></span></div>
+    <div class="toolbar" style="padding:12px 16px 0"><input id="pmSearch" type="search" placeholder="Filter games…"></div>
+    <div class="tablewrap"><table class="table"><thead><tr><th>Game</th><th>Steam buy cost</th><th>Your selling price</th><th>Profit &amp; status</th><th></th></tr></thead><tbody id="priceMatrixBody"><tr><td colspan="5" class="empty">Loading live price table…</td></tr></tbody></table></div>
+  </div>
+</section>
+<section class="view" id="view-giftcards" hidden>
+  <div class="grid2" style="grid-template-columns:minmax(0,1fr) minmax(0,1.4fr)">
+    <div class="card"><div class="card-h"><h3>Add denomination</h3></div>
+      <form id="giftCardForm">
+        <div class="two"><div><label for="gcTitle">Card title</label><input id="gcTitle" value="Steam Wallet Gift Card" required></div><div><label for="gcRegion">Region</label><select id="gcRegion"><option value="EG">Egypt (EGP)</option><option value="UA">Ukraine (UAH)</option><option value="IN">India (INR)</option></select></div></div>
+        <div class="two"><div><label for="gcValue">Wallet denomination</label><input id="gcValue" type="number" min="1" step="1" placeholder="e.g. 100" required></div><div><label for="gcPrice">Selling price (USD)</label><input id="gcPrice" type="number" min="0.01" step="0.01" placeholder="e.g. 2.50" required></div></div>
+        <label for="gcImage">Optional card image URL</label><input id="gcImage" type="url" placeholder="https://...">
+        <div class="actions"><button type="submit">Add denomination</button><button type="button" class="secondary" id="gcRefresh">Refresh</button></div>
+      </form><div id="giftCardStatus" class="status">Prices are stored in USD; customers see their region and denomination.</div></div>
+    <div class="card flush"><div class="tablewrap"><table class="table"><thead><tr><th>Card</th><th>Region</th><th>Denominations</th><th></th></tr></thead><tbody id="giftCardList"></tbody></table></div></div>
+  </div>
+</section>
+<section class="view" id="view-support" hidden>
+  <div class="toolbar"><div class="chips" id="ticketChips" style="margin:0"></div><button type="button" class="secondary" id="supportRefresh" style="margin-left:auto">↻ Refresh</button></div>
+  <div id="supportList"></div>
+</section>
+</main></div></div>
+<div class="overlay" id="drawerWrap"><aside class="drawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle"><div class="drawer-h"><h2 id="drawerTitle">Order</h2><button type="button" class="secondary sm" id="drawerClose">✕ Close</button></div><div class="drawer-b" id="drawerBody"></div></aside></div>
+<div class="overlay modal-wrap" id="gameModal"><div class="modal" role="dialog" aria-modal="true" aria-label="Game editor"><div class="modal-h"><h2>Game editor</h2><button type="button" class="secondary sm" id="gameModalClose">✕ Close</button></div><div class="modal-b">
+<div class="import-title"><span class="import-dot"></span><h1>Import from Steam</h1></div>
+  <p class="muted">Paste a Steam App ID or store URL. We fetch public metadata from Steam, then prepare the game for your review. SteamDB is linked for extra reference; automated scraping of SteamDB is not used.</p>
+  <label for="steamImportId">Steam App ID or URL</label>
+  <div class="keybox"><input id="steamImportId" placeholder="e.g. 1091500 or Steam store URL"><button type="button" id="importSteamBtn">Import</button></div>
+  <div id="importStatus" class="status">Selling price stays under your control.</div>
+  <div class="import-preview" id="importPreview">
+    <img id="previewImage" alt="Imported game artwork">
+    <strong id="previewName"></strong>
+    <div class="preview-tags" id="previewTags"></div>
+    <p class="muted" id="previewMeta" style="font-size:11px;margin-top:8px"></p>
+    <div class="actions" style="margin-top:12px">
+      <button type="button" id="shopifyDraftBtn" disabled>↗ Create Shopify Draft</button>
+      <span class="muted" style="font-size:11px;align-self:center">Uses your selling price above. Product stays Draft.</span>
+    </div>
+    <div id="shopifyDraftStatus" class="status" hidden></div>
+  </div>
+  <hr style="border:0;border-top:1px solid var(--line);margin:22px 0">
+  <h1 id="formTitle">Add a game</h1>
+  <form id="gameForm">
+    <input type="hidden" id="gameId">
+    <label for="name">Game name *</label><input id="name" required maxlength="120" placeholder="e.g. The Last of Us Part I">
+    <div class="two">
+      <div><label for="price">Store Selling Price — Base (USD) * <small class="muted" style="font-weight:400">(يظهر للعميل)</small></label><input id="price" type="number" min="0" step="0.01" required placeholder="19.99"></div>
+      <div><label for="oldPrice">Old price (USD)</label><input id="oldPrice" type="number" min="0" step="0.01" placeholder="59.99"></div>
+    </div>
+    <div style="margin-top:14px;padding:12px;border:1px solid var(--line);background:var(--surface2);border-radius:3px">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">
+        <strong style="font:800 13px 'Barlow Condensed';letter-spacing:.6px;color:var(--yellow)">YOUR SELLING PRICE vs STEAM BUY COST (USD)</strong>
+        <button type="button" class="secondary" id="checkSteamPricesBtn" style="padding:5px 10px;font-size:12px">Fetch Steam Prices</button>
+      </div>
+      <div id="steamPriceHint" class="muted" style="font-size:11.5px;margin-top:6px">سعر الشراء من Steam يظهر هنا للمرجع فقط (لا يظهر في المتجر)، بينما سعرك أنت هو سعر البيع للعميل.</div>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:8px">
+        <div style="padding:8px;border:1px solid var(--line);background:var(--surface);border-radius:2px">
+          <label for="priceEG" style="margin-top:0;font-size:12px">🇪🇬 Egypt (USD)</label>
+          <input id="priceEG" type="number" min="0" step="0.01" placeholder="e.g. 15.99">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:4px;margin-top:5px"><span id="steamRefEG" style="font-size:11px;color:var(--yellow);font-weight:700">Steam EG: —</span><button type="button" class="secondary" id="useSteamEG" style="padding:2px 6px;font-size:10px">Use</button></div>
+          <small id="minHintEG" class="muted" style="display:block;font-size:10px;margin-top:2px">Min: —</small>
+        </div>
+        <div style="padding:8px;border:1px solid var(--line);background:var(--surface);border-radius:2px">
+          <label for="priceIN" style="margin-top:0;font-size:12px">🇮🇳 India (USD)</label>
+          <input id="priceIN" type="number" min="0" step="0.01" placeholder="e.g. 16.00">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:4px;margin-top:5px"><span id="steamRefIN" style="font-size:11px;color:var(--yellow);font-weight:700">Steam IN: —</span><button type="button" class="secondary" id="useSteamIN" style="padding:2px 6px;font-size:10px">Use</button></div>
+          <small id="minHintIN" class="muted" style="display:block;font-size:10px;margin-top:2px">Min: —</small>
+        </div>
+        <div style="padding:8px;border:1px solid var(--line);background:var(--surface);border-radius:2px">
+          <label for="priceUA" style="margin-top:0;font-size:12px">🇺🇦 Ukraine (USD)</label>
+          <input id="priceUA" type="number" min="0" step="0.01" placeholder="e.g. 17.50">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:4px;margin-top:5px"><span id="steamRefUA" style="font-size:11px;color:var(--yellow);font-weight:700">Steam UA: —</span><button type="button" class="secondary" id="useSteamUA" style="padding:2px 6px;font-size:10px">Use</button></div>
+          <small id="minHintUA" class="muted" style="display:block;font-size:10px;margin-top:2px">Min: —</small>
+        </div>
+      </div>
+    </div>
+    <label for="genres">Store genres / filters (comma separated)</label><input id="genres" placeholder="Action, Adventure, Horror">
+    <p class="muted" style="font-size:12px;margin-top:5px">These genres become real clickable filters in the store.</p>
+    <label for="image">Cover image URL</label><input id="image" type="url" placeholder="https://...">
+    <label for="appId">Steam App ID</label><input id="appId" inputmode="numeric" placeholder="e.g. 1888930">
+    <label for="steamUrl">Steam store URL</label><input id="steamUrl" type="url" placeholder="https://store.steampowered.com/app/...">
+    <label for="steamDbUrl">SteamDB URL</label><input id="steamDbUrl" type="url" placeholder="https://steamdb.info/app/...">
+    <label for="releaseDate">Release date</label><input id="releaseDate" placeholder="YYYY-MM-DD">
+    <label for="description">Description</label><textarea id="description" placeholder="Short game description..."></textarea>
+    <div class="actions"><button type="submit" id="submitBtn">Add game</button><button type="button" class="secondary" id="resetBtn">Clear form</button></div>
+  </form>
+</div></div></div>
+<script>
+"use strict";
+const ADMIN_KEY_STORAGE = "shadowMarkAdminKey";
+function getAdminKey(){ return sessionStorage.getItem(ADMIN_KEY_STORAGE) || ""; }
+function escH(v){return String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+const money=n=>"$"+Number(n||0).toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2});
+function orderDate(v){const n=Number(v);return n?new Date(n*1000).toLocaleString([], {dateStyle:"medium",timeStyle:"short"}):"";}
+let allOrders=[], tickets=[], currentView="overview", pricingSynced=false;
+const $ = id => document.getElementById(id);
+let games = [];
+let importedSteamCategories = [];
+let importedScreenshots = [];
+let importedRequirements = {};
+let steamMinPrices = {};
+
+function applySteamMinHints(regionsData = {}, savedMins = {}) {
+  steamMinPrices = {};
+  ["EG", "IN", "UA"].forEach(code => {
+    const info = regionsData?.[code];
+    const minUsd = info && typeof info.usd === "number" ? Number(info.usd) : (typeof savedMins?.[code] === "number" ? Number(savedMins[code]) : 0);
+    const input = $(`price${code}`);
+    const hint = $(`minHint${code}`);
+    const ref = $(`steamRef${code}`);
+    if (minUsd > 0) {
+      steamMinPrices[code] = minUsd;
+      if (input) input.min = String(minUsd);
+      if (ref) {
+        const localTxt = info?.formatted ? `${info.formatted} ` : "";
+        ref.textContent = `Steam ${code}: ${localTxt}($${minUsd.toFixed(2)})`;
+      }
+      if (hint) {
+        hint.textContent = `Your price must be ≥ $${minUsd.toFixed(2)}`;
+        hint.style.color = "#8bd49b";
+      }
+    } else {
+      if (input) input.min = "0";
+      if (ref) ref.textContent = `Steam ${code}: —`;
+      if (hint) {
+        hint.textContent = "No Steam price limit";
+        hint.style.color = "";
+      }
+    }
+  });
+}
+
+async function fetchSteamRegionalPrices(rawAppId, savedMins = {}) {
+  const digits = String(rawAppId || "").replace(/\D+/g, "");
+  if (!digits) {
+    applySteamMinHints({}, savedMins);
+    return;
+  }
+  const statusEl = $("steamPriceHint");
+  const btn = $("checkSteamPricesBtn");
+  if (btn) btn.disabled = true;
+  if (statusEl) statusEl.textContent = "Fetching Steam regional prices (Egypt, India, Ukraine)...";
+  try {
+    const res = await fetch(`/api/steam/regional-prices/${encodeURIComponent(digits)}`);
+    const data = await res.json();
+    if (!res.ok) throw new Error(data.error || "Failed to fetch Steam prices");
+    applySteamMinHints(data.regions || {}, savedMins);
+    if (statusEl) statusEl.textContent = "Steam minimum prices loaded. Your prices must be equal to or higher than Steam.";
+  } catch (err) {
+    applySteamMinHints({}, savedMins);
+    if (statusEl) statusEl.textContent = "Could not fetch live Steam prices right now (" + err.message + ").";
+  } finally {
+    if (btn) btn.disabled = false;
+  }
+}
+
+function setStatus(message, kind="") {
+  const toast = $("adminToast");
+  if (!toast) return;
+  toast.textContent = message;
+  toast.className = "admin-toast show " + kind;
+  clearTimeout(window.__adminToastTimer);
+  window.__adminToastTimer = setTimeout(() => toast.classList.remove("show"), 2600);
+}
+async function api(path, options={}) {
+  const response = await fetch(path, {
+    ...options,
+    headers: {"Content-Type":"application/json","X-Admin-Key":getAdminKey(),...(options.headers||{})}
+  });
+  const data = await response.json().catch(()=>({}));
+  if (response.status===401) showLock("Admin key rejected."); if (!response.ok) throw new Error(data.error || `Request failed (${response.status})`);
+  return data;
+}
+function formData() {
+  const regionalPrices = {};
+  ["EG", "IN", "UA"].forEach(code => {
+    const raw = $(`price${code}`)?.value.trim();
+    if (raw !== "" && raw != null && !Number.isNaN(Number(raw))) {
+      regionalPrices[code] = Number(raw);
+    }
+  });
+  return {
+    name:$("name").value.trim(),
+    price:Number($("price").value),
+    oldPrice:Number($("oldPrice").value || 0),
+    regionalPrices,
+    steamMinPrices,
+    genres:$("genres").value.split(",").map(x=>x.trim()).filter(Boolean),
+    image:$("image").value.trim(),
+    appId:$("appId").value.trim(),
+    steamUrl:$("steamUrl").value.trim(),
+    steamDbUrl:$("steamDbUrl").value.trim(),
+    steamAppId:$("appId").value.trim(),
+    steamCategories:importedSteamCategories,
+    screenshots:importedScreenshots,
+    images:importedScreenshots,
+    requirements:importedRequirements,
+    releaseDate:$("releaseDate").value.trim(),
+    description:$("description").value.trim()
+  };
+}
+function clearForm() {
+  $("gameForm").reset(); $("gameId").value=""; importedSteamCategories=[]; importedScreenshots=[]; importedRequirements={}; steamMinPrices={}; window.importedSteamAppId=""; $("shopifyDraftBtn").disabled=true; $("shopifyDraftStatus").hidden=true; $("importPreview").classList.remove("show");
+  applySteamMinHints({}, {});
+  if ($("steamPriceHint")) $("steamPriceHint").textContent="Enter a Steam App ID to fetch minimum Steam prices for Egypt, India & Ukraine.";
+  $("formTitle").textContent="Add a game"; $("submitBtn").textContent="Add game";
+}
+function editGame(id) {
+  const game=games.find(x=>Number(x.id)===Number(id)); if(!game)return;
+  $("gameId").value=game.id; $("name").value=game.n||"";
+  $("price").value=game.p??0; $("oldPrice").value=game.o??0;
+  const rp = game.regionalPrices || {};
+  $("priceEG").value = rp.EG != null ? rp.EG : "";
+  $("priceIN").value = rp.IN != null ? rp.IN : "";
+  $("priceUA").value = rp.UA != null ? rp.UA : "";
+  fetchSteamRegionalPrices(game.steamAppId || game.appId || "", game.steamMinPrices || {});
+  $("genres").value=(game.genres||[]).join(", ");
+  $("image").value=game.image||""; $("appId").value=game.appId||"";
+  $("steamUrl").value=game.steamUrl||""; $("steamDbUrl").value=game.steamDbUrl||"";
+  $("releaseDate").value=game.releaseDate||""; $("description").value=game.description||"";
+  importedSteamCategories=game.steamCategories||[]; importedScreenshots=game.screenshots||game.images||[]; importedRequirements=game.requirements||{};
+  $("previewImage").src=game.image||""; $("previewName").textContent=game.n||"";
+  $("previewMeta").textContent=`${importedScreenshots.length} screenshots · ${importedSteamCategories.length} Steam features`;
+  const previewTags=$("previewTags"); previewTags.replaceChildren();
+  [...(game.genres||[]), ...importedSteamCategories].slice(0,8).forEach(label=>{const tag=document.createElement("span");tag.textContent=label;previewTags.append(tag);});
+  $("importPreview").classList.add("show");
+  $("formTitle").textContent="Edit game"; $("submitBtn").textContent="Save changes";
+  openGameModal();
+}
+
+let liveSteamCache = {};
+let autoSyncTimer = null;
+
+function renderPriceMatrix() {
+  const tbody = $("priceMatrixBody");
+  if (!tbody) return;
+  const q = ($("pmSearch")?.value || "").toLowerCase().trim();
+  const list = games.filter(g => (g.n || "").toLowerCase().includes(q));
+  tbody.replaceChildren();
+  if (!list.length) {
+    const tr = document.createElement("tr");
+    tr.innerHTML = `<td colspan="5" class="muted" style="text-align:center;padding:18px">No games found.</td>`;
+    tbody.append(tr);
+    return;
+  }
+  for (const g of list) {
+    const appId = String(g.steamAppId || g.appId || "").replace(/\D+/g, "");
+    const live = (appId && liveSteamCache[appId]) ? liveSteamCache[appId] : {};
+    const savedMins = g.steamMinPrices || {};
+    const sellBase = Number(g.p ?? g.price ?? 0);
+    const sellReg = g.regionalPrices || {};
+
+    const buyBadges = ["EG", "IN", "UA"].map(c => {
+      const liveUsd = live[c]?.usd;
+      const fallbackUsd = savedMins[c];
+      const val = typeof liveUsd === "number" ? liveUsd : (typeof fallbackUsd === "number" ? fallbackUsd : null);
+      return `<span class="badge-buy">${c}: ${val != null && val > 0 ? "$" + Number(val).toFixed(2) : "—"}</span>`;
+    }).join("");
+
+    const sellBadges = `<span class="badge-sell">Base: $${sellBase.toFixed(2)}</span>` +
+      ["EG", "IN", "UA"].filter(c => sellReg[c] != null).map(c => `<span class="badge-sell">${c}: $${Number(sellReg[c]).toFixed(2)}</span>`).join("");
+
+    // Calculate profit & check if any selling price is below live Steam buy cost
+    let hasWarning = false;
+    let profitParts = [];
+    ["EG", "IN", "UA"].forEach(c => {
+      const buyVal = typeof live[c]?.usd === "number" ? live[c].usd : Number(savedMins[c] || 0);
+      const sellVal = sellReg[c] != null ? Number(sellReg[c]) : sellBase;
+      if (buyVal > 0) {
+        const diff = sellVal - buyVal;
+        if (diff + 1e-6 < 0) hasWarning = true;
+        profitParts.push(`${c}: ${diff >= 0 ? "+" : ""}$${diff.toFixed(2)}`);
+      }
+    });
+
+    const tr = document.createElement("tr");
+    tr.innerHTML = `
+      <td><strong style="font:800 14px 'Barlow Condensed'">${escH(g.n || g.name || "Untitled")}</strong><br><small class="muted">${appId ? "AppID: " + appId : "Manual"}</small></td>
+      <td>${buyBadges}</td>
+      <td>${sellBadges}</td>
+      <td>
+        <div class="${hasWarning ? "badge-warn" : "badge-ok"}">${hasWarning ? "⚠ Below Steam Cost" : "✓ Profitable"}</div>
+        <small class="muted" style="font-size:10.5px">${profitParts.length ? profitParts.join(" · ") : "Sync Steam to calculate"}</small>
+      </td>
+      <td><button type="button" class="secondary" style="padding:5px 9px;font-size:11.5px" data-edit-id="${g.id}">Edit Price</button></td>
+    `;
+    tr.querySelector("[data-edit-id]")?.addEventListener("click", () => editGame(g.id));
+    tbody.append(tr);
+  }
+}
+
+async function syncAllSteamPrices(silent = false) {
+  const statusEl = $("liveSyncStatus");
+  const btn = $("syncAllSteamBtn");
+  if (btn) btn.disabled = true;
+  if (statusEl && !silent) statusEl.textContent = "Syncing live prices from Steam database...";
+  const appIds = [...new Set(games.map(g => String(g.steamAppId || g.appId || "").replace(/\D+/g, "")).filter(Boolean))];
+  for (const appId of appIds) {
+    try {
+      const res = await fetch(`/api/steam/regional-prices/${encodeURIComponent(appId)}`);
+      if (res.ok) {
+        const data = await res.json();
+        if (data && data.regions) liveSteamCache[appId] = data.regions;
+      }
+    } catch (_) {}
+  }
+  renderPriceMatrix();renderOverview();
+  if (statusEl) {
+    const now = new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit", second: "2-digit" });
+    statusEl.textContent = `Last synced with Steam DB at ${now} · Store shows ONLY your selling prices.`;
+  }
+  if (btn) btn.disabled = false;
+}
+
+function setupAutoSync() {
+  clearInterval(autoSyncTimer);
+  if ($("autoSyncToggle")?.checked) {
+    autoSyncTimer = setInterval(() => { if (currentView === "pricing") syncAllSteamPrices(true); }, 60000);
+  }
+}
+
+let gameFilter="all";
+function render() {
+  const q=$("search").value.toLowerCase().trim();
+  const list=games.filter(g=>(g.n||g.name||"").toLowerCase().includes(q)&&(gameFilter==="all"||(gameFilter==="hidden"?g.hidden:!g.hidden)));
+  const live=games.filter(g=>!g.hidden).length;
+  $("count").textContent=`${list.length} of ${games.length}`;
+  $("gameChips").innerHTML=[["all","All",games.length],["live","Live",live],["hidden","Hidden",games.length-live]].map(([k,l,n])=>`<button type="button" class="chip${gameFilter===k?" on":""}" data-gf="${k}">${l}<em>${n}</em></button>`).join("");
+  renderPriceMatrix();
+  const host=$("games"); host.replaceChildren();
+  if(!list.length){host.innerHTML=`<tr><td colspan="6" class="empty">${games.length?"No matching games.":"No games yet. Click “Add game” to create the first one."}</td></tr>`;return;}
+  const canDrag=!q&&gameFilter==="all";
+  for(const game of list){
+    const row=document.createElement("tr");row.draggable=canDrag;row.dataset.gameId=game.id;
+    row.addEventListener("dragstart",e=>{if(!canDrag){e.preventDefault();return;}row.classList.add("dragging");e.dataTransfer.setData("text/plain",String(game.id));e.dataTransfer.effectAllowed="move";});
+    row.addEventListener("dragend",()=>{row.classList.remove("dragging");host.querySelectorAll(".drag-over").forEach(x=>x.classList.remove("drag-over"));});
+    row.addEventListener("dragover",e=>{if(canDrag){e.preventDefault();row.classList.add("drag-over");}});
+    row.addEventListener("dragleave",()=>row.classList.remove("drag-over"));
+    row.addEventListener("drop",async e=>{e.preventDefault();row.classList.remove("drag-over");const from=Number(e.dataTransfer.getData("text/plain")),to=Number(game.id);if(!canDrag||!from||from===to)return;const ids=games.map(x=>Number(x.id));const fi=ids.indexOf(from),ti=ids.indexOf(to);if(fi<0||ti<0)return;ids.splice(fi,1);ids.splice(ti,0,from);try{await api("/api/admin/games/order",{method:"PUT",body:JSON.stringify({ids})});games.sort((x,y)=>ids.indexOf(Number(x.id))-ids.indexOf(Number(y.id)));render();setStatus("Game order saved. Store order updated.","ok");}catch(err){setStatus(err.message,"error");}});
+    const name=game.n||game.name||"Untitled", price=Number(game.p??game.price??0), old=Number(game.o??game.oldPrice??0), rp=game.regionalPrices||{};
+    const reg=["EG","IN","UA"].filter(c=>rp[c]!=null).map(c=>`<span class="badge-sell">${c} ${money(rp[c])}</span>`).join("")||'<span class="muted">—</span>';
+    row.innerHTML=`<td class="handle" title="Drag to reorder">${canDrag?"⋮⋮":""}</td>
+      <td><div class="gcell"><img src="${escH(game.image||"")}" alt="" onerror="this.style.visibility='hidden'"><div><b>${escH(name)}</b><small>${escH((game.genres||[]).join(" · ")||"Uncategorized")}</small></div></div></td>
+      <td><b>${money(price)}</b>${old>price?` <s class="muted">${money(old)}</s>`:""}</td>
+      <td>${reg}</td>
+      <td><button type="button" class="switch${game.hidden?"":" on"}" role="switch" aria-checked="${!game.hidden}" aria-label="Visible in store" title="${game.hidden?"Hidden from customers — click to show":"Visible to customers — click to hide"}"></button></td>
+      <td><div class="acts"><button type="button" class="secondary sm" data-e>Edit</button><button type="button" class="danger sm" data-d>Delete</button></div></td>`;
+    row.querySelector(".switch").onclick=()=>setGameVisibility(game.id,!game.hidden);
+    row.querySelector("[data-e]").onclick=()=>editGame(game.id);
+    row.querySelector("[data-d]").onclick=()=>deleteGame(game.id,name);
+    host.append(row);
+  }
+}
+async function setGameVisibility(id,hidden) {
+  try {
+    await api(`/api/admin/games/${id}/visibility`,{method:"PUT",body:JSON.stringify({hidden})});
+    const game=games.find(x=>Number(x.id)===Number(id));
+    if(game) game.hidden=hidden;
+    render();
+    setStatus(hidden?"Game hidden from the store.":"Game is now visible in the store.","ok");
+  } catch(error) { setStatus(error.message,"error"); }
+}
+async function loadGames() {
+  try {
+    const response=await fetch("/api/admin/games",{headers:{"X-Admin-Key":getAdminKey()}});
+    if(response.status===401){showLock("Admin key rejected.");return;} if(!response.ok)throw new Error("Could not load games.");
+    games=await response.json();render();renderOverview();setStatus("Store data loaded. Ready to manage games.","ok");
+  } catch(error) {setStatus(error.message,"error");}
+}
+async function deleteGame(id,name) {
+  if(!confirm(`Delete "${name}"? This cannot be undone.`))return;
+  try {await api(`/api/admin/games/${id}`,{method:"DELETE"});setStatus("Game deleted.","ok");await loadGames();}
+  catch(error){setStatus(error.message,"error");}
+}
+$("importSteamBtn").onclick=async()=>{
+  const raw=$("steamImportId").value.trim();
+  if(!raw){$("importStatus").textContent="Enter a Steam App ID or URL first.";return;}
+  $("importSteamBtn").disabled=true; $("importSteamBtn").textContent="Importing...";
+  $("importStatus").className="status"; $("importStatus").textContent="Contacting Steam Store...";
+  try {
+    const data=await api("/api/admin/import-steam",{method:"POST",body:JSON.stringify({appId:raw})});
+    $("name").value=data.name||"";
+    $("genres").value=(data.genres||[]).join(", ");
+    $("image").value=data.image||"";
+    $("appId").value=data.steamAppId||data.appId||"";
+    $("steamUrl").value=data.steamUrl||"";
+    $("steamDbUrl").value=data.steamDbUrl||"";
+    $("releaseDate").value=data.releaseDate||"";
+    $("description").value=data.description||"";
+    importedSteamCategories=data.steamCategories||[];
+    importedScreenshots=data.screenshots||[];
+    importedRequirements=data.requirements||{};
+    window.importedSteamAppId=data.steamAppId||data.appId||"";
+    $("previewImage").src=data.image||"";
+    $("previewName").textContent=data.name||"Imported game";
+    $("previewMeta").textContent=`${importedScreenshots.length} screenshots · ${importedSteamCategories.length} Steam features · system requirements ${Object.keys(importedRequirements).length ? "available" : "not supplied"} · ${data.developer||"Developer unknown"} · ${data.publisher||"Publisher unknown"}`;
+    $("shopifyDraftBtn").disabled=false;
+    $("shopifyDraftStatus").hidden=true;
+    const previewTags=$("previewTags"); previewTags.replaceChildren();
+    [...(data.genres||[]), ...importedSteamCategories].slice(0,8).forEach(label=>{const tag=document.createElement("span");tag.textContent=label;previewTags.append(tag);});
+    $("importPreview").classList.add("show");
+    $("formTitle").textContent="Review imported game";
+    $("submitBtn").textContent="Save game";
+    $("importStatus").className="status ok";
+    $("importStatus").textContent=`Imported ${data.name}. Check the details, set your selling price, then save. ${importedScreenshots.length} screenshots found.`;
+    await fetchSteamRegionalPrices(data.steamAppId || data.appId || "");
+  } catch(error) {
+    $("importStatus").className="status error";
+    $("importStatus").textContent=error.message;
+  } finally {
+    $("importSteamBtn").disabled=false; $("importSteamBtn").textContent="Import";
+  }
+};
+
+$("shopifyDraftBtn").onclick=async()=>{
+  const appId=String(window.importedSteamAppId||$("appId").value||$("steamImportId").value).trim();
+  const priceRaw=$("price").value.trim();
+  const oldPriceRaw=$("oldPrice").value.trim();
+  const status=$("shopifyDraftStatus");
+  if(!appId){status.hidden=false;status.className="status error";status.textContent="Import a Steam game first.";return;}
+  if(priceRaw===""||!Number.isFinite(Number(priceRaw))||Number(priceRaw)<0){status.hidden=false;status.className="status error";status.textContent="Enter your selling price before creating the Shopify Draft.";$("price").focus();return;}
+  const button=$("shopifyDraftBtn");button.disabled=true;button.textContent="Creating Draft...";
+  status.hidden=false;status.className="status";status.textContent="Fetching Steam data and creating a Shopify Draft. Please wait...";
+  try{
+    const result=await api("/api/admin/shopify/create-draft",{method:"POST",body:JSON.stringify({appId,price:Number(priceRaw),oldPrice:Number(oldPriceRaw||0)})});
+    status.className="status ok";
+    status.replaceChildren();
+    const label=document.createElement("span");label.textContent=`Created ${result.title} as ${result.status}. `;
+    const link=document.createElement("a");link.href=result.adminUrl;link.target="_blank";link.rel="noopener noreferrer";link.textContent="Open Shopify product";
+    status.append(label,link);
+    setStatus("Shopify Draft created successfully.","ok");
+  }catch(error){status.className="status error";status.textContent=error.message;}
+  finally{button.disabled=false;button.textContent="↗ Create Shopify Draft";}
+};
+
+$("gameForm").addEventListener("submit",async event=>{
+  event.preventDefault();
+  try {
+    const id=$("gameId").value;
+    const data=formData();
+    if(!data.name)throw new Error("Game name is required.");
+    for (const [code, label] of [["EG","Egypt"],["IN","India"],["UA","Ukraine"]]) {
+      const entered = data.regionalPrices[code];
+      const minAllowed = Number(steamMinPrices[code] || 0);
+      if (entered != null && minAllowed > 0 && entered + 1e-6 < minAllowed) {
+        throw new Error(`${label} (${code}) price ($${entered.toFixed(2)}) cannot be lower than Steam price ($${minAllowed.toFixed(2)}).`);
+      }
+    }
+    if(id)await api(`/api/admin/games/${id}`,{method:"PUT",body:JSON.stringify(data)});
+    else await api("/api/admin/games",{method:"POST",body:JSON.stringify(data)});
+    setStatus(id?"Game updated successfully.":"Game added successfully.","ok");
+    clearForm();closeGameModal();await loadGames();
+  } catch(error){setStatus(error.message,"error");}
+});
+$("resetBtn").onclick=clearForm;
+
+["EG","IN","UA"].forEach(code => {
+  $(`useSteam${code}`)?.addEventListener("click", () => {
+    const v = Number(steamMinPrices[code] || 0);
+    if (v > 0 && $(`price${code}`)) {
+      $(`price${code}`).value = v.toFixed(2);
+      setStatus(`Applied Steam ${code} price ($${v.toFixed(2)})`, "ok");
+    }
+  });
+});
+
+$("checkSteamPricesBtn")?.addEventListener("click",()=>fetchSteamRegionalPrices($("appId").value || $("steamImportId").value, steamMinPrices));
+$("appId")?.addEventListener("change",()=>fetchSteamRegionalPrices($("appId").value, steamMinPrices));
+$("search").addEventListener("input",render);
+$("syncAllSteamBtn")?.addEventListener("click",()=>syncAllSteamPrices(false));
+$("autoSyncToggle")?.addEventListener("change",setupAutoSync);
+setupAutoSync();
+
+
+async function loadGiftCards(){
+  try{
+    const cards=await api("/api/gift-cards"),host=$("giftCardList");
+    if(!cards.length){host.innerHTML='<tr><td colspan="4" class="empty">No gift cards configured yet.</td></tr>';return;}
+    host.innerHTML=cards.map(c=>`<tr><td><b>${escH(c.title||"Steam Gift Card")}</b></td><td>${escH(c.region)}</td><td>${(c.denominations||[]).map(d=>`<span class="badge-sell">${escH(d.value)} ${escH(d.currency)} · ${money(d.priceUsd)}</span>`).join("")}</td><td class="r"><button type="button" class="danger sm" data-gc-delete="${escH(c.id)}">Delete</button></td></tr>`).join("");
+  }catch(e){setStatus(e.message,"error");}
+}
+$("giftCardForm")?.addEventListener("submit",async e=>{
+  e.preventDefault();
+  try{
+    const region=$("gcRegion").value, currency=region==="EG"?"EGP":region==="IN"?"INR":"UAH";
+    await api("/api/admin/gift-cards",{method:"POST",body:JSON.stringify({title:$("gcTitle").value.trim(),region,currency,image:$("gcImage").value.trim(),denominations:[{value:Number($("gcValue").value),priceUsd:Number($("gcPrice").value)}]})});
+    $("giftCardStatus").textContent="Gift card denomination saved successfully.";
+    $("gcValue").value="";$("gcPrice").value="";await loadGiftCards();
+  }catch(e){$("giftCardStatus").textContent=e.message;}
+});
+$("giftCardList")?.addEventListener("click",async e=>{
+ const b=e.target.closest("[data-gc-delete]");if(!b)return;
+ if(!confirm("Delete this gift card and its denominations?"))return;
+ try{await api(`/api/admin/gift-cards/${b.dataset.gcDelete}`,{method:"DELETE"});await loadGiftCards();$("giftCardStatus").textContent="Gift card deleted.";}catch(err){$("giftCardStatus").textContent=err.message;}
+});
+$("gcRefresh")?.addEventListener("click",loadGiftCards);
+
+/* ===================== Dashboard shell ===================== */
+const THEME_KEY="shadow_mark_theme_v2";
+function applyTheme(m){document.documentElement.dataset.smTheme=m;$("themeBtn").textContent=m==="light"?"☀ Light mode":"☾ Dark mode";}
+$("themeBtn").onclick=()=>{const m=document.documentElement.dataset.smTheme==="light"?"dark":"light";try{localStorage.setItem(THEME_KEY,m);}catch(e){}applyTheme(m);};
+applyTheme(document.documentElement.dataset.smTheme==="light"?"light":"dark");
+
+function showLock(msg){sessionStorage.removeItem(ADMIN_KEY_STORAGE);$("app").hidden=true;$("lock").hidden=false;$("lockMsg").textContent=msg||"";$("lockKey").value="";setTimeout(()=>$("lockKey").focus(),50);}
+$("lockForm").addEventListener("submit",async e=>{
+  e.preventDefault();const k=$("lockKey").value.trim();if(!k)return;
+  $("lockBtn").disabled=true;
+  try{
+    const r=await fetch("/api/admin/check",{headers:{"X-Admin-Key":k}});
+    if(!r.ok){const d=await r.json().catch(()=>({}));throw new Error(d.error||"Wrong admin key.");}
+    sessionStorage.setItem(ADMIN_KEY_STORAGE,k);start();
+  }catch(err){$("lockMsg").textContent=err.message;}
+  finally{$("lockBtn").disabled=false;}
+});
+$("signOut").onclick=()=>showLock("Signed out.");
+
+const VIEWS={overview:"Overview",orders:"Orders",games:"Games",pricing:"Pricing",giftcards:"Gift cards",support:"Support"};
+function route(){
+  const h=(location.hash||"#overview").slice(1);currentView=VIEWS[h]?h:"overview";
+  document.querySelectorAll(".view").forEach(v=>v.hidden=v.id!=="view-"+currentView);
+  document.querySelectorAll("[data-nav]").forEach(a=>a.classList.toggle("on",a.dataset.nav===currentView));
+  $("viewTitle").textContent=VIEWS[currentView];document.body.classList.remove("nav-open");
+  if(currentView==="pricing"&&!pricingSynced){pricingSynced=true;syncAllSteamPrices(false);}
+  window.scrollTo(0,0);
+}
+addEventListener("hashchange",route);
+$("menuBtn").onclick=()=>document.body.classList.toggle("nav-open");
+async function loadAll(){await Promise.all([loadGames(),loadOrders(),loadGiftCards(),loadTickets()]);}
+function start(){$("lock").hidden=true;$("app").hidden=false;route();loadAll();}
+$("refreshAll").onclick=loadAll;
+
+/* modal + drawer */
+function openGameModal(){$("gameModal").classList.add("open");document.body.classList.add("lock-scroll");}
+function closeGameModal(){$("gameModal").classList.remove("open");document.body.classList.remove("lock-scroll");}
+function closeDrawer(){$("drawerWrap").classList.remove("open");}
+$("addGameTop").onclick=()=>{clearForm();openGameModal();};
+$("addGameBtn").onclick=()=>{clearForm();openGameModal();};
+$("gameModalClose").onclick=closeGameModal;$("drawerClose").onclick=closeDrawer;
+$("gameModal").addEventListener("mousedown",e=>{if(e.target.id==="gameModal")closeGameModal();});
+$("drawerWrap").addEventListener("mousedown",e=>{if(e.target.id==="drawerWrap")closeDrawer();});
+addEventListener("keydown",e=>{if(e.key==="Escape"){closeGameModal();closeDrawer();}});
+$("gameChips").addEventListener("click",e=>{const b=e.target.closest("[data-gf]");if(!b)return;gameFilter=b.dataset.gf;render();});
+$("pmSearch").addEventListener("input",renderPriceMatrix);
+
+/* ===================== Orders ===================== */
+const ORDER_STATUSES=["Received","Payment confirmed","Processing","Delivered","Cancelled"];
+const STATUS_CLASS={"Received":"info","Payment confirmed":"warn","Processing":"warn","Delivered":"ok","Cancelled":"bad"};
+const OPEN=o=>!["Delivered","Cancelled"].includes(o.status);
+const badge=s=>`<span class="badge ${STATUS_CLASS[s]||""}">${escH(s||"—")}</span>`;
+const customerOf=o=>{const b=o.billing||{};return b.fullName||o.customerName||(o.userId?"User #"+o.userId:"Guest");};
+let orderFilter="open";
+function renderOrders(){
+  const q=($("ordersSearch").value||"").toLowerCase().trim();
+  const hay=o=>[o.order,customerOf(o),(o.billing||{}).contact,(o.items||[]).map(i=>i.name).join(" ")].join(" ").toLowerCase();
+  const inF=(o,f)=>f==="all"||(f==="open"?OPEN(o):o.status===f);
+  const list=allOrders.filter(o=>inF(o,orderFilter)&&(!q||hay(o).includes(q)));
+  $("orderChips").innerHTML=[["open","Open"],["all","All"],...ORDER_STATUSES.map(s=>[s,s])].map(([k,l])=>`<button type="button" class="chip${orderFilter===k?" on":""}" data-of="${escH(k)}">${escH(l)}<em>${allOrders.filter(o=>inF(o,k)).length}</em></button>`).join("");
+  $("navOrders").textContent=allOrders.filter(OPEN).length||"";
+  $("ordersBody").innerHTML=list.length?list.map(o=>`<tr data-order="${escH(o.order)}"><td><b>#${escH(o.order)}</b></td><td class="muted">${escH(orderDate(o.createdAt))}</td><td>${escH(customerOf(o))}<br><small class="muted">${escH((o.billing||{}).contact||"")}</small></td><td>${escH((o.items||[]).map(i=>i.name).slice(0,2).join(", "))}${(o.items||[]).length>2?` <span class="muted">+${o.items.length-2}</span>`:""}</td><td class="r"><b>${money(o.total)}</b></td><td>${badge(o.status)}</td></tr>`).join(""):`<tr><td colspan="6" class="empty">No orders in this view.</td></tr>`;
+}
+async function loadOrders(){
+  try{allOrders=await api("/api/admin/orders");}catch(e){allOrders=[];setStatus(e.message,"error");}
+  renderOrders();renderOverview();
+}
+$("orderChips").addEventListener("click",e=>{const b=e.target.closest("[data-of]");if(!b)return;orderFilter=b.dataset.of;renderOrders();});
+$("ordersSearch").addEventListener("input",renderOrders);$("ordersRefresh").onclick=loadOrders;
+document.addEventListener("click",e=>{const r=e.target.closest("tr[data-order]");if(r)openOrder(r.dataset.order);});
+function openOrder(id){
+  const o=allOrders.find(x=>String(x.order)===String(id));if(!o)return;
+  const b=o.billing||{},known=ORDER_STATUSES.includes(o.status);
+  const opts=(known?"":`<option value="">${escH(o.status||"—")} (current)</option>`)+ORDER_STATUSES.map(s=>`<option${s===o.status?" selected":""}>${s}</option>`).join("");
+  const items=(o.items||[]).map(i=>`<li><span>${escH(i.name)}</span><b>× ${escH(i.qty||1)}</b></li>`).join("")||'<li class="muted">—</li>';
+  $("drawerTitle").textContent="Order #"+o.order;
+  $("drawerBody").innerHTML=`<p>${badge(o.status)} <span class="muted">${escH(orderDate(o.createdAt))}</span></p>
+    <div class="sec-t">Customer</div>
+    <dl class="kv"><dt>Name</dt><dd>${escH(customerOf(o))}</dd><dt>Contact</dt><dd>${escH(b.contact||"—")}</dd><dt>Notes</dt><dd>${escH(b.notes||"—")}</dd></dl>
+    <div class="sec-t">Order</div>
+    <dl class="kv"><dt>Payment</dt><dd>${escH(o.paymentMethod||"—")}</dd><dt>Region</dt><dd>${escH(o.country||"—")}</dd><dt>Account</dt><dd>${escH(o.accountType||"—")}</dd>${o.promo?`<dt>Promo</dt><dd>${escH(o.promo)}</dd>`:""}</dl>
+    <ul class="items">${items}</ul>
+    <dl class="kv"><dt>Total</dt><dd><b>${money(o.total)}</b>${o.totalEgp?` <span class="muted">≈ ${Math.round(Number(o.totalEgp))} EGP</span>`:""}</dd></dl>
+    <div class="sec-t">Fulfilment</div>
+    <label for="drStatus" style="margin-top:0">Status</label><select id="drStatus">${opts}</select>
+    <label for="drNote">Delivery note (never paste the key here)</label><input id="drNote" maxlength="500" value="${escH(o.deliveryNote||"")}" placeholder="e.g. Key sent on WhatsApp 14:20">
+    <div class="actions"><button type="button" id="drSave">Save changes</button><button type="button" class="secondary" id="drDeliver">✓ Mark delivered</button></div>`;
+  $("drSave").onclick=()=>saveOrder(o.order,false);$("drDeliver").onclick=()=>saveOrder(o.order,true);
+  $("drawerWrap").classList.add("open");
+}
+async function saveOrder(id,deliver){
+  const body={deliveryNote:$("drNote").value},st=deliver?"Delivered":$("drStatus").value;if(st)body.status=st;
+  try{await api(`/api/admin/orders/${id}`,{method:"PUT",body:JSON.stringify(body)});setStatus(`Order #${id} updated.`,"ok");closeDrawer();await loadOrders();}
+  catch(e){setStatus(e.message,"error");}
+}
+
+/* ===================== Support ===================== */
+let ticketFilter="Open";
+async function loadTickets(){
+  try{tickets=await api("/api/admin/support-tickets");if(!Array.isArray(tickets))tickets=[];}catch(e){tickets=[];setStatus(e.message,"error");}
+  renderSupport();renderOverview();
+}
+function renderSupport(){
+  const inF=(t,f)=>f==="All"||(t.status||"Open")===f;
+  $("navSupport").textContent=tickets.filter(t=>(t.status||"Open")!=="Resolved").length||"";
+  $("ticketChips").innerHTML=["Open","In Progress","Resolved","All"].map(f=>`<button type="button" class="chip${ticketFilter===f?" on":""}" data-tf="${f}">${f}<em>${tickets.filter(t=>inF(t,f)).length}</em></button>`).join("");
+  const list=tickets.filter(t=>inF(t,ticketFilter)).slice().reverse();
+  $("supportList").innerHTML=list.length?list.map(t=>`<article class="ticket"><header><div><b>${escH(t.topic)}</b> <span class="muted">· ${escH(t.name)} &lt;${escH(t.email)}&gt;</span></div>
+    <select data-ticket="${escH(t.id)}" aria-label="Ticket status">${["Open","In Progress","Resolved"].map(s=>`<option${s===(t.status||"Open")?" selected":""}>${s}</option>`).join("")}</select></header>
+    <p class="tmsg">${escH(t.message)}</p>
+    <footer><span>${escH(t.createdAt?new Date(t.createdAt).toLocaleString([], {dateStyle:"medium",timeStyle:"short"}):"")}</span>${t.order?`<span>Order: <b>${escH(t.order)}</b></span>`:""}<a href="mailto:${escH(t.email)}?subject=${encodeURIComponent("Re: "+(t.topic||"Your support request"))}">✉ Reply by email</a></footer></article>`).join(""):'<div class="empty">No requests in this view.</div>';
+}
+$("ticketChips").addEventListener("click",e=>{const b=e.target.closest("[data-tf]");if(!b)return;ticketFilter=b.dataset.tf;renderSupport();});
+$("supportList").addEventListener("change",async e=>{
+  const s=e.target.closest("[data-ticket]");if(!s)return;
+  try{await api(`/api/admin/support-tickets/${s.dataset.ticket}/status`,{method:"PUT",body:JSON.stringify({status:s.value})});const t=tickets.find(x=>String(x.id)===s.dataset.ticket);if(t)t.status=s.value;setStatus("Ticket updated.","ok");renderSupport();renderOverview();}
+  catch(err){setStatus(err.message,"error");}
+});
+$("supportRefresh").onclick=loadTickets;
+
+/* ===================== Overview ===================== */
+function belowCost(g){
+  const appId=String(g.steamAppId||g.appId||"").replace(/\D+/g,""),live=(appId&&liveSteamCache[appId])||{},mins=g.steamMinPrices||{},rp=g.regionalPrices||{},base=Number(g.p??g.price??0);
+  return ["EG","IN","UA"].some(c=>{const buy=typeof live[c]?.usd==="number"?live[c].usd:Number(mins[c]||0);const sell=rp[c]!=null?Number(rp[c]):base;return buy>0&&sell+1e-6<buy;});
+}
+function revChart(){
+  const now=new Date();now.setHours(0,0,0,0);const days=[];
+  for(let i=13;i>=0;i--){const d=new Date(now);d.setDate(d.getDate()-i);days.push({d,key:d.toDateString(),v:0,n:0});}
+  allOrders.filter(o=>o.status!=="Cancelled").forEach(o=>{const day=days.find(x=>x.key===new Date(Number(o.createdAt)*1000).toDateString());if(day){day.v+=Number(o.total||0);day.n++;}});
+  const max=Math.max(1,...days.map(x=>x.v)),W=560,H=190,pad=10,bw=(W-pad*2)/days.length;
+  $("revTotal").textContent=money(days.reduce((s,x)=>s+x.v,0));
+  return `<svg viewBox="0 0 ${W} ${H}" class="chart" role="img" aria-label="Revenue over the last 14 days">`+days.map((x,i)=>{const h=Math.round(x.v/max*(H-44)),xx=pad+i*bw+bw*.16;return `<rect class="bar${x.v?"":" zero"}" style="--i:${i}" x="${xx.toFixed(1)}" y="${H-24-Math.max(h,3)}" width="${(bw*.68).toFixed(1)}" height="${Math.max(h,3)}" rx="4"><title>${x.d.toLocaleDateString()} · ${money(x.v)} · ${x.n} orders</title></rect><text class="ax" x="${(xx+bw*.34).toFixed(1)}" y="${H-6}" text-anchor="middle">${x.d.getDate()}</text>`;}).join("")+`</svg>`;
+}
+let ovTimer;
+function renderOverview(){clearTimeout(ovTimer);ovTimer=setTimeout(_renderOverview,120);}
+const kpiPrev={};
+function countUp(el,label){
+  const m=el.textContent.trim().match(/^(\$?)([\d,]+(?:\.(\d+))?)$/);
+  if(!m)return;
+  const pre=m[1],dec=(m[3]||"").length,to=Number(m[2].replace(/,/g,"")),from=kpiPrev[label]??0;kpiPrev[label]=to;
+  if(from===to||matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+  const fmt=v=>pre+v.toLocaleString(undefined,{minimumFractionDigits:dec,maximumFractionDigits:dec}),t0=performance.now();
+  (function step(now){const p=Math.min(1,(now-t0)/850),k=1-Math.pow(1-p,3);el.textContent=fmt(from+(to-from)*k);if(p<1)requestAnimationFrame(step);})(t0);
+}
+function _renderOverview(){
+  if(!$("kpis"))return;
+  const live=allOrders.filter(o=>o.status!=="Cancelled"),rev=live.reduce((s,o)=>s+Number(o.total||0),0),open=allOrders.filter(OPEN).length;
+  const today=allOrders.filter(o=>new Date(Number(o.createdAt)*1000).toDateString()===new Date().toDateString()).length;
+  const openT=tickets.filter(t=>(t.status||"Open")!=="Resolved").length,hidden=games.filter(g=>g.hidden).length,below=games.filter(belowCost).length;
+  $("kpis").innerHTML=[["Revenue",money(rev),`${live.length} paid / active orders`],["Open orders",open,`${today} placed today`],["Avg. order",money(live.length?rev/live.length:0),"excluding cancelled"],["Support",openT,"open requests"],["Games live",games.length-hidden,`${hidden} hidden · ${games.length} total`]].map(([l,v,s])=>`<div class="kpi"><div class="l">${l}</div><div class="v">${v}</div><div class="s">${s}</div></div>`).join("");
+  $("kpis").querySelectorAll(".kpi").forEach(k=>countUp(k.querySelector(".v"),k.querySelector(".l").textContent));
+  $("revChart").innerHTML=revChart();
+  const counts={};allOrders.forEach(o=>counts[o.status]=(counts[o.status]||0)+1);
+  const keys=[...ORDER_STATUSES.filter(k=>counts[k]),...Object.keys(counts).filter(k=>!ORDER_STATUSES.includes(k))];
+  $("statusBox").innerHTML=keys.length?`<div class="segbar">${keys.map(k=>`<i class="seg ${STATUS_CLASS[k]||"neutral"}" style="width:${counts[k]/allOrders.length*100}%"></i>`).join("")}</div>`+keys.map(k=>`<div class="lg"><span><i class="dot ${STATUS_CLASS[k]||"neutral"}"></i>${escH(k)}</span><b>${counts[k]}</b></div>`).join(""):'<p class="muted">No orders yet.</p>';
+  $("recentOrders").innerHTML=allOrders.slice(0,6).map(o=>`<tr data-order="${escH(o.order)}" style="cursor:pointer"><td><b>#${escH(o.order)}</b></td><td>${escH(customerOf(o))}</td><td class="muted">${escH(orderDate(o.createdAt))}</td><td class="r"><b>${money(o.total)}</b></td><td>${badge(o.status)}</td></tr>`).join("")||'<tr><td class="empty">No orders yet.</td></tr>';
+  const att=[];
+  if(open)att.push(["warn","#orders",`${open} order${open>1?"s":""} waiting for fulfilment`]);
+  if(openT)att.push(["warn","#support",`${openT} open support request${openT>1?"s":""}`]);
+  if(below)att.push(["bad","#pricing",`${below} game${below>1?"s":""} priced below Steam cost`]);
+  if(hidden)att.push(["ok","#games",`${hidden} hidden game${hidden>1?"s":""} not shown to customers`]);
+  $("attention").innerHTML=att.length?att.map(([c,h,t])=>`<a class="att ${c}" href="${h}">${escH(t)}<span style="margin-left:auto">→</span></a>`).join(""):'<div class="att ok">All clear. Nothing needs attention.</div>';
+  const sold={};allOrders.filter(o=>o.status!=="Cancelled").forEach(o=>(o.items||[]).forEach(i=>sold[i.name]=(sold[i.name]||0)+Number(i.qty||1)));
+  const top=Object.entries(sold).sort((a,b)=>b[1]-a[1]).slice(0,5);
+  $("topSellers").innerHTML=top.length?top.map(([n,q])=>`<div class="lg"><span>${escH(n)}</span><b>× ${q}</b></div>`).join(""):'<p class="muted">No sales yet.</p>';
+}
+
+["search","ordersSearch","pmSearch"].forEach(id=>$(id).addEventListener("input",()=>{document.body.classList.add("quiet");requestAnimationFrame(()=>requestAnimationFrame(()=>document.body.classList.remove("quiet")));},true));
+
+if(getAdminKey())start();else showLock("");
+
+</script>
+</body>
+</html>

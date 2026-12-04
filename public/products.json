@@ -1,0 +1,1584 @@
+{
+    "categories": [
+        "Action",
+        "Adventure",
+        "Racing",
+        "RPG",
+        "Casual"
+    ],
+    "giftCards": [],
+    "products": [
+        {
+            "appId": "1888930",
+            "colorA": "#ffc81e",
+            "colorB": "#151515",
+            "description": "Discover the award-winning game that inspired the critically acclaimed television show. Guide Joel and Ellie through a post-apocalyptic America, and encounter unforgettable allies and enemies in The Last of Us™.",
+            "genres": [
+                "Action",
+                "Adventure"
+            ],
+            "id": 1,
+            "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/header.jpg?t=1750959031",
+            "images": [
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_3f1805ecddafacee7f61f87cb8e4624435a83ee3.1920x1080.jpg?t=1750959031",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_89fffc2857dcae29dee2a09f1be33d745610e19d.1920x1080.jpg?t=1750959031",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_8cd55ab975b2e47f4d4d9a0da4ae6948040ef807.1920x1080.jpg?t=1750959031",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_f4829000d3677a9b5b2f234482a7deff12b31ac9.1920x1080.jpg?t=1750959031",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_3bed642215856b863799884f6f11671a1ef014d4.1920x1080.jpg?t=1750959031",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_a80060b89b2c81121c2d7a3fc2a3b13ddc18a0a6.1920x1080.jpg?t=1750959031",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_412d9b0e95b40f3111b5b7d830c4bf6354ed42a6.1920x1080.jpg?t=1750959031",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_98b476104b239764ba2a3280b1a9e09a24701041.1920x1080.jpg?t=1750959031",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_1fdb892568d2ea8e8df9810c43e3b4dba8996a51.1920x1080.jpg?t=1750959031",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_4b82b51ca2d09c971d73ec464a3cb5e7b3e04716.1920x1080.jpg?t=1750959031",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_c2853eee7ca824c42e008e83f3f45ad42d9e8547.1920x1080.jpg?t=1750959031",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_abc373417afe2172ddf7b6d91442a14366a46975.1920x1080.jpg?t=1750959031",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_0330e4473e70f6c0850f38204d712d5aa66e6223.1920x1080.jpg?t=1750959031",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_ec1a71230d4fb477282fa7f25688af37b702ce49.1920x1080.jpg?t=1750959031",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_ea8b45bb65d05fafa911387df16399ead11e6878.1920x1080.jpg?t=1750959031",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_1d4757f62cb17a674f451ab18136a87fe5959ad5.1920x1080.jpg?t=1750959031",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_5d7cf9e0857d10924def80a1bb0ce8f5f8da1b02.1920x1080.jpg?t=1750959031",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_3ee73e4d741ba90d9bbabaae105c3e6d2e7941a3.1920x1080.jpg?t=1750959031",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_e67d2ca76b0c8985a3615afb38c21e893df73272.1920x1080.jpg?t=1750959031",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_56a85dbf963bda77e1f9e7aefebbed025f33e6f3.1920x1080.jpg?t=1750959031",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_32792cba98a3e8e807d1fdcd835202f46e2999c2.1920x1080.jpg?t=1750959031",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_4a74a42ccfbaa370b38df2526719c7eaa173a0f5.1920x1080.jpg?t=1750959031"
+            ],
+            "name": "The Last of Us™ Part I",
+            "oldPrice": 59.99,
+            "price": 1.0,
+            "regionalPrices": {},
+            "releaseDate": "Mar 28, 2023",
+            "requirements": {
+                "pc": {
+                    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS:</strong> Windows 10 (Version 1909 or Newer)<br></li><li><strong>Processor:</strong> AMD Ryzen 5 1500X, Intel Core i7-4770K<br></li><li><strong>Memory:</strong> 16 GB RAM<br></li><li><strong>Graphics:</strong> AMD Radeon RX 470 (4 GB), AMD Radeon RX 6500 XT (4 GB), NVIDIA GeForce GTX 970 (4 GB), NVIDIA GeForce GTX 1050 Ti (4 GB)<br></li><li><strong>Storage:</strong> 100 GB available space<br></li><li><strong>Additional Notes:</strong> SSD Recommended</li></ul>",
+                    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS:</strong> Windows 10 (Version 1909 or Newer)<br></li><li><strong>Processor:</strong> AMD Ryzen 5 3600X, Intel Core i7-8700<br></li><li><strong>Memory:</strong> 16 GB RAM<br></li><li><strong>Graphics:</strong> AMD Radeon RX 5700 XT (8 GB), AMD Radeon RX 6600 XT (8 GB), NVIDIA GeForce RTX 2070 SUPER (8 GB), NVIDIA GeForce RTX 3060 (8 GB)<br></li><li><strong>Storage:</strong> 100 GB available space<br></li><li><strong>Additional Notes:</strong> SSD Recommended</li></ul>"
+                }
+            },
+            "screenshots": [
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_3f1805ecddafacee7f61f87cb8e4624435a83ee3.1920x1080.jpg?t=1750959031",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_89fffc2857dcae29dee2a09f1be33d745610e19d.1920x1080.jpg?t=1750959031",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_8cd55ab975b2e47f4d4d9a0da4ae6948040ef807.1920x1080.jpg?t=1750959031",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_f4829000d3677a9b5b2f234482a7deff12b31ac9.1920x1080.jpg?t=1750959031",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_3bed642215856b863799884f6f11671a1ef014d4.1920x1080.jpg?t=1750959031",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_a80060b89b2c81121c2d7a3fc2a3b13ddc18a0a6.1920x1080.jpg?t=1750959031",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_412d9b0e95b40f3111b5b7d830c4bf6354ed42a6.1920x1080.jpg?t=1750959031",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_98b476104b239764ba2a3280b1a9e09a24701041.1920x1080.jpg?t=1750959031",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_1fdb892568d2ea8e8df9810c43e3b4dba8996a51.1920x1080.jpg?t=1750959031",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_4b82b51ca2d09c971d73ec464a3cb5e7b3e04716.1920x1080.jpg?t=1750959031",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_c2853eee7ca824c42e008e83f3f45ad42d9e8547.1920x1080.jpg?t=1750959031",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_abc373417afe2172ddf7b6d91442a14366a46975.1920x1080.jpg?t=1750959031",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_0330e4473e70f6c0850f38204d712d5aa66e6223.1920x1080.jpg?t=1750959031",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_ec1a71230d4fb477282fa7f25688af37b702ce49.1920x1080.jpg?t=1750959031",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_ea8b45bb65d05fafa911387df16399ead11e6878.1920x1080.jpg?t=1750959031",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_1d4757f62cb17a674f451ab18136a87fe5959ad5.1920x1080.jpg?t=1750959031",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_5d7cf9e0857d10924def80a1bb0ce8f5f8da1b02.1920x1080.jpg?t=1750959031",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_3ee73e4d741ba90d9bbabaae105c3e6d2e7941a3.1920x1080.jpg?t=1750959031",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_e67d2ca76b0c8985a3615afb38c21e893df73272.1920x1080.jpg?t=1750959031",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_56a85dbf963bda77e1f9e7aefebbed025f33e6f3.1920x1080.jpg?t=1750959031",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_32792cba98a3e8e807d1fdcd835202f46e2999c2.1920x1080.jpg?t=1750959031",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/ss_4a74a42ccfbaa370b38df2526719c7eaa173a0f5.1920x1080.jpg?t=1750959031"
+            ],
+            "steamAppId": "1888930",
+            "steamCategories": [
+                "Single-player",
+                "Steam Achievements",
+                "Full controller support",
+                "Steam Trading Cards",
+                "Adjustable Text Size",
+                "Camera Comfort",
+                "Color Alternatives",
+                "Custom Volume Controls",
+                "Adjustable Difficulty",
+                "Gamepad Recommended",
+                "Narrated Game Menus",
+                "DualShock Controller Support",
+                "DualSense Controller Support",
+                "Save Anytime",
+                "Stereo Sound",
+                "Subtitle Options",
+                "Surround Sound",
+                "Steam Cloud",
+                "Remote Play on TV",
+                "Family Sharing"
+            ],
+            "steamDbUrl": "https://steamdb.info/app/1888930/",
+            "steamMinPrices": {
+                "EG": 29.99,
+                "IN": 23.66,
+                "UA": 20.46
+            },
+            "steamUrl": "https://store.steampowered.com/app/1888930/"
+        },
+        {
+            "appId": "2531310",
+            "colorA": "#ffc81e",
+            "colorB": "#151515",
+            "description": "Experience the winner of over 300 Game of the Year awards, now on PC. Discover Ellie and Abby’s story with graphical enhancements, gameplay modes like the roguelike survival experience No Return, and more.",
+            "genres": [
+                "Action",
+                "Adventure"
+            ],
+            "id": 2,
+            "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2531310/header.jpg?t=1750959180",
+            "images": [
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2531310/0597b93e5e3d50cf6bd64bc8814386cd65f03410/ss_0597b93e5e3d50cf6bd64bc8814386cd65f03410.1920x1080.jpg?t=1750959180",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2531310/aa4fa649806500d3403afb0612f03ec1a6283463/ss_aa4fa649806500d3403afb0612f03ec1a6283463.1920x1080.jpg?t=1750959180",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2531310/ebd2126cf786cea9a0c245fe386b7343e368be53/ss_ebd2126cf786cea9a0c245fe386b7343e368be53.1920x1080.jpg?t=1750959180",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2531310/96a6281cea2e9b76b56af8a13e7cb2b59efd8b5c/ss_96a6281cea2e9b76b56af8a13e7cb2b59efd8b5c.1920x1080.jpg?t=1750959180",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2531310/4f29482b4c1875b66d3832b499a290bfeafe35bb/ss_4f29482b4c1875b66d3832b499a290bfeafe35bb.1920x1080.jpg?t=1750959180",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2531310/d0138412577f8f37d885d9cfa6753951111040dc/ss_d0138412577f8f37d885d9cfa6753951111040dc.1920x1080.jpg?t=1750959180",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2531310/11bc1522e4f82f15972012c8a59cde785c260c89/ss_11bc1522e4f82f15972012c8a59cde785c260c89.1920x1080.jpg?t=1750959180",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2531310/383de718c5ed47d396bc5e3896e1401aca24b29b/ss_383de718c5ed47d396bc5e3896e1401aca24b29b.1920x1080.jpg?t=1750959180",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2531310/0549d5b3b556abfea5ea02e2a8937fc986e4eba0/ss_0549d5b3b556abfea5ea02e2a8937fc986e4eba0.1920x1080.jpg?t=1750959180",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2531310/05a44fda9f63327b76ec59a561b375ef64d9f7d3/ss_05a44fda9f63327b76ec59a561b375ef64d9f7d3.1920x1080.jpg?t=1750959180",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2531310/9b4bd495de40ad942c91cc7302f81d6e9ca4a459/ss_9b4bd495de40ad942c91cc7302f81d6e9ca4a459.1920x1080.jpg?t=1750959180",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2531310/7e084e3f8f5a3d8dd8858516bf4cd2da6b8a6f02/ss_7e084e3f8f5a3d8dd8858516bf4cd2da6b8a6f02.1920x1080.jpg?t=1750959180",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2531310/8e8eb55fe955e6b69f3afa84cd53100b324c5def/ss_8e8eb55fe955e6b69f3afa84cd53100b324c5def.1920x1080.jpg?t=1750959180",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2531310/5a3126fba9745256f09a7176e1ce88d237121402/ss_5a3126fba9745256f09a7176e1ce88d237121402.1920x1080.jpg?t=1750959180"
+            ],
+            "name": "The Last of Us™ Part II Remastered",
+            "oldPrice": 49.99,
+            "price": 1.0,
+            "regionalPrices": {},
+            "releaseDate": "Apr 3, 2025",
+            "requirements": {
+                "pc": {
+                    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS:</strong> Windows 10/11 64-bit (version 1909 or higher)<br></li><li><strong>Processor:</strong> Intel Core i3-8100, AMD Ryzen 3 1300X<br></li><li><strong>Memory:</strong> 16 GB RAM<br></li><li><strong>Graphics:</strong> NVIDIA GeForce GTX 1650, AMD Radeon RX 5500XT<br></li><li><strong>Storage:</strong> 150 GB available space<br></li><li><strong>Additional Notes:</strong> SSD Required</li></ul>",
+                    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS:</strong> Windows 10/11 64-bit (version 1909 or higher)<br></li><li><strong>Processor:</strong> Intel Core i5-8600, AMD Ryzen 5 3600<br></li><li><strong>Memory:</strong> 16 GB RAM<br></li><li><strong>Graphics:</strong> NVIDIA GeForce RTX 3060, AMD Radeon RX 5700<br></li><li><strong>Storage:</strong> 150 GB available space<br></li><li><strong>Additional Notes:</strong> SSD Required</li></ul>"
+                }
+            },
+            "screenshots": [
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2531310/0597b93e5e3d50cf6bd64bc8814386cd65f03410/ss_0597b93e5e3d50cf6bd64bc8814386cd65f03410.1920x1080.jpg?t=1750959180",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2531310/aa4fa649806500d3403afb0612f03ec1a6283463/ss_aa4fa649806500d3403afb0612f03ec1a6283463.1920x1080.jpg?t=1750959180",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2531310/ebd2126cf786cea9a0c245fe386b7343e368be53/ss_ebd2126cf786cea9a0c245fe386b7343e368be53.1920x1080.jpg?t=1750959180",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2531310/96a6281cea2e9b76b56af8a13e7cb2b59efd8b5c/ss_96a6281cea2e9b76b56af8a13e7cb2b59efd8b5c.1920x1080.jpg?t=1750959180",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2531310/4f29482b4c1875b66d3832b499a290bfeafe35bb/ss_4f29482b4c1875b66d3832b499a290bfeafe35bb.1920x1080.jpg?t=1750959180",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2531310/d0138412577f8f37d885d9cfa6753951111040dc/ss_d0138412577f8f37d885d9cfa6753951111040dc.1920x1080.jpg?t=1750959180",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2531310/11bc1522e4f82f15972012c8a59cde785c260c89/ss_11bc1522e4f82f15972012c8a59cde785c260c89.1920x1080.jpg?t=1750959180",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2531310/383de718c5ed47d396bc5e3896e1401aca24b29b/ss_383de718c5ed47d396bc5e3896e1401aca24b29b.1920x1080.jpg?t=1750959180",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2531310/0549d5b3b556abfea5ea02e2a8937fc986e4eba0/ss_0549d5b3b556abfea5ea02e2a8937fc986e4eba0.1920x1080.jpg?t=1750959180",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2531310/05a44fda9f63327b76ec59a561b375ef64d9f7d3/ss_05a44fda9f63327b76ec59a561b375ef64d9f7d3.1920x1080.jpg?t=1750959180",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2531310/9b4bd495de40ad942c91cc7302f81d6e9ca4a459/ss_9b4bd495de40ad942c91cc7302f81d6e9ca4a459.1920x1080.jpg?t=1750959180",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2531310/7e084e3f8f5a3d8dd8858516bf4cd2da6b8a6f02/ss_7e084e3f8f5a3d8dd8858516bf4cd2da6b8a6f02.1920x1080.jpg?t=1750959180",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2531310/8e8eb55fe955e6b69f3afa84cd53100b324c5def/ss_8e8eb55fe955e6b69f3afa84cd53100b324c5def.1920x1080.jpg?t=1750959180",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2531310/5a3126fba9745256f09a7176e1ce88d237121402/ss_5a3126fba9745256f09a7176e1ce88d237121402.1920x1080.jpg?t=1750959180"
+            ],
+            "steamAppId": "2531310",
+            "steamCategories": [
+                "Single-player",
+                "Steam Achievements",
+                "Full controller support",
+                "Adjustable Text Size",
+                "Camera Comfort",
+                "Color Alternatives",
+                "Custom Volume Controls",
+                "Adjustable Difficulty",
+                "Narrated Game Menus",
+                "DualShock Controller Support",
+                "DualSense Controller Support",
+                "Save Anytime",
+                "Steam Input API Support",
+                "Stereo Sound",
+                "Subtitle Options",
+                "Surround Sound",
+                "Steam Cloud",
+                "HDR available",
+                "Family Sharing"
+            ],
+            "steamDbUrl": "https://steamdb.info/app/2531310/",
+            "steamMinPrices": {
+                "EG": 33.49,
+                "IN": 26.15,
+                "UA": 24.19
+            },
+            "steamUrl": "https://store.steampowered.com/app/2531310/"
+        },
+        {
+            "appId": "1174180",
+            "colorA": "#ffc81e",
+            "colorB": "#151515",
+            "description": "Arthur Morgan and the Van der Linde Gang are outlaws on the run. With federal agents and bounty hunters massing on their heels, the gang must rob, steal, and fight their way across the rugged heartland in order to survive.",
+            "genres": [
+                "Action",
+                "Adventure"
+            ],
+            "id": 3,
+            "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961",
+            "images": [
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/ss_66b553f4c209476d3e4ce25fa4714002cc914c4f.1920x1080.jpg?t=1759502961",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/ss_bac60bacbf5da8945103648c08d27d5e202444ca.1920x1080.jpg?t=1759502961",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/ss_668dafe477743f8b50b818d5bbfcec669e9ba93e.1920x1080.jpg?t=1759502961",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/ss_4ce07ae360b166f0f650e9a895a3b4b7bf15e34f.1920x1080.jpg?t=1759502961",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/ss_d1a8f5a69155c3186c65d1da90491fcfd43663d9.1920x1080.jpg?t=1759502961"
+            ],
+            "name": "Red Dead Redemption 2",
+            "oldPrice": 59.99,
+            "price": 1.0,
+            "regionalPrices": {},
+            "releaseDate": "Dec 5, 2019",
+            "requirements": {
+                "pc": {
+                    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS:</strong> Windows 10 - 64-bit<br></li><li><strong>Processor:</strong> Intel® Core™ i5-2500K / AMD FX-6300<br></li><li><strong>Memory:</strong> 8 GB RAM<br></li><li><strong>Graphics:</strong> Nvidia GeForce GTX 770 2GB / AMD Radeon R9 280 3GB<br></li><li><strong>Network:</strong> Broadband Internet connection<br></li><li><strong>Storage:</strong> 150 GB available space<br></li><li><strong>Sound Card:</strong> Direct X Compatible</li></ul>",
+                    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS:</strong> Windows 10 - 64-bit<br></li><li><strong>Processor:</strong> Intel® Core™ i7-4770K / AMD Ryzen 5 1500X<br></li><li><strong>Memory:</strong> 12 GB RAM<br></li><li><strong>Graphics:</strong> Nvidia GeForce GTX 1060 6GB / AMD Radeon RX 480 4GB<br></li><li><strong>Network:</strong> Broadband Internet connection<br></li><li><strong>Storage:</strong> 150 GB available space<br></li><li><strong>Sound Card:</strong> Direct X Compatible</li></ul>"
+                }
+            },
+            "screenshots": [
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/ss_66b553f4c209476d3e4ce25fa4714002cc914c4f.1920x1080.jpg?t=1759502961",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/ss_bac60bacbf5da8945103648c08d27d5e202444ca.1920x1080.jpg?t=1759502961",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/ss_668dafe477743f8b50b818d5bbfcec669e9ba93e.1920x1080.jpg?t=1759502961",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/ss_4ce07ae360b166f0f650e9a895a3b4b7bf15e34f.1920x1080.jpg?t=1759502961",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/ss_d1a8f5a69155c3186c65d1da90491fcfd43663d9.1920x1080.jpg?t=1759502961"
+            ],
+            "steamAppId": "1174180",
+            "steamCategories": [
+                "Single-player",
+                "Multi-player",
+                "PvP",
+                "Online PvP",
+                "Co-op",
+                "Online Co-op",
+                "Steam Achievements",
+                "In-App Purchases",
+                "Partial Controller Support",
+                "Remote Play on Phone",
+                "Remote Play on Tablet"
+            ],
+            "steamDbUrl": "https://steamdb.info/app/1174180/",
+            "steamMinPrices": {
+                "EG": 14.99,
+                "IN": 14.78,
+                "UA": 15.64
+            },
+            "steamUrl": "https://store.steampowered.com/app/1174180/"
+        },
+        {
+            "appId": "2668510",
+            "colorA": "#ffc81e",
+            "colorB": "#151515",
+            "description": "Experience the story of former outlaw John Marston as he tracks down the last remaining members of the notorious Van der Linde Gang in the PC debut of the critically acclaimed predecessor to Red Dead Redemption 2.",
+            "genres": [
+                "Action"
+            ],
+            "id": 4,
+            "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/header.jpg?t=1781132266",
+            "images": [
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/ss_ba2c07c5db3da423ea658a49dd7a1aef30cdd43f.1920x1080.jpg?t=1781132266",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/ss_b44b734bf7ffdb7f6c4b5b3d1001f31f8eee01fc.1920x1080.jpg?t=1781132266",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/ss_05772b62ff72903c917ed271ee31fb540a334325.1920x1080.jpg?t=1781132266",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/ss_6577ffb3592613a13366aa3680d23578dd9099a2.1920x1080.jpg?t=1781132266",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/ss_8d45239f5f6ed57bcf7a3b6bf7f5b23fa7d76a57.1920x1080.jpg?t=1781132266",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/ss_c9731b7e8e20d342786d47955bb55cecb0d163d7.1920x1080.jpg?t=1781132266",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/ss_5dfb3b435eb75fb5546a1f0aeb64b34e7feb4dea.1920x1080.jpg?t=1781132266",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/ss_5504aba34531a564f15b3345ae96464bcdf36298.1920x1080.jpg?t=1781132266",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/ss_732808f29f7dcfa86d0bf42548f9b647a430fb73.1920x1080.jpg?t=1781132266",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/ss_b23f5fe259eed0aead274b670e357d087fa3b1f4.1920x1080.jpg?t=1781132266"
+            ],
+            "name": "Red Dead Redemption",
+            "oldPrice": 49.99,
+            "price": 1.0,
+            "regionalPrices": {},
+            "releaseDate": "Oct 29, 2024",
+            "requirements": {
+                "pc": {
+                    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS:</strong> Windows 10 64-Bit<br></li><li><strong>Processor:</strong> Intel® Core™ i5-4670 / AMD FX-9590<br></li><li><strong>Memory:</strong> 8 GB RAM<br></li><li><strong>Graphics:</strong> NVIDIA GeForce GTX 960 / AMD Radeon R7 360<br></li><li><strong>DirectX:</strong> Version 12<br></li><li><strong>Storage:</strong> 12 GB available space<br></li><li><strong>Sound Card:</strong> Direct X Compatible</li></ul>",
+                    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS:</strong> Windows 10 64-Bit<br></li><li><strong>Processor:</strong> Intel® Core™ i5-8500 / AMD Ryzen 5 3500X<br></li><li><strong>Memory:</strong> 8 GB RAM<br></li><li><strong>Graphics:</strong> NVIDIA RTX 2070 / AMD RX 5700 XT<br></li><li><strong>DirectX:</strong> Version 12<br></li><li><strong>Storage:</strong> 12 GB available space<br></li><li><strong>Sound Card:</strong> Direct X Compatible<br></li><li><strong>Additional Notes:</strong> SSD recommended</li></ul>"
+                }
+            },
+            "screenshots": [
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/ss_ba2c07c5db3da423ea658a49dd7a1aef30cdd43f.1920x1080.jpg?t=1781132266",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/ss_b44b734bf7ffdb7f6c4b5b3d1001f31f8eee01fc.1920x1080.jpg?t=1781132266",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/ss_05772b62ff72903c917ed271ee31fb540a334325.1920x1080.jpg?t=1781132266",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/ss_6577ffb3592613a13366aa3680d23578dd9099a2.1920x1080.jpg?t=1781132266",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/ss_8d45239f5f6ed57bcf7a3b6bf7f5b23fa7d76a57.1920x1080.jpg?t=1781132266",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/ss_c9731b7e8e20d342786d47955bb55cecb0d163d7.1920x1080.jpg?t=1781132266",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/ss_5dfb3b435eb75fb5546a1f0aeb64b34e7feb4dea.1920x1080.jpg?t=1781132266",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/ss_5504aba34531a564f15b3345ae96464bcdf36298.1920x1080.jpg?t=1781132266",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/ss_732808f29f7dcfa86d0bf42548f9b647a430fb73.1920x1080.jpg?t=1781132266",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/ss_b23f5fe259eed0aead274b670e357d087fa3b1f4.1920x1080.jpg?t=1781132266"
+            ],
+            "steamAppId": "2668510",
+            "steamCategories": [
+                "Single-player",
+                "Steam Achievements",
+                "Full controller support",
+                "HDR available"
+            ],
+            "steamDbUrl": "https://steamdb.info/app/2668510/",
+            "steamMinPrices": {
+                "EG": 49.99,
+                "IN": 44.96,
+                "UA": 52.99
+            },
+            "steamUrl": "https://store.steampowered.com/app/2668510/"
+        },
+        {
+            "appId": "3240220",
+            "colorA": "#ffc81e",
+            "colorB": "#151515",
+            "description": "Experience entertainment blockbusters Grand Theft Auto V and Grand Theft Auto Online — now upgraded for a new generation with stunning visuals, faster loading, 3D audio, and more, plus exclusive content for GTA Online players.",
+            "genres": [
+                "Action",
+                "Adventure",
+                "Racing"
+            ],
+            "id": 5,
+            "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
+            "images": [
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/d61184a98c1cf2db2b08b2999c04b0519e3615bb/ss_d61184a98c1cf2db2b08b2999c04b0519e3615bb.1920x1080.jpg?t=1781187782",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/8340fd391012e12be7e4c02e65801a2648a6b60e/ss_8340fd391012e12be7e4c02e65801a2648a6b60e.1920x1080.jpg?t=1781187782",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/f2e70b5823510daa062293ff0b03821e1dee2d37/ss_f2e70b5823510daa062293ff0b03821e1dee2d37.1920x1080.jpg?t=1781187782",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/6959cc5d64cce82cb68a27457cfa46fb4d50f897/ss_6959cc5d64cce82cb68a27457cfa46fb4d50f897.1920x1080.jpg?t=1781187782",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/0231bf16835cd4f6d83523d76aa8d91cb2dfef9b/ss_0231bf16835cd4f6d83523d76aa8d91cb2dfef9b.1920x1080.jpg?t=1781187782",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/60690d0fdbd022ab1527ba6d080d42c1812a0f39/ss_60690d0fdbd022ab1527ba6d080d42c1812a0f39.1920x1080.jpg?t=1781187782",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/cf15774bb38c9b74f9e98c985228510c97df80b6/ss_cf15774bb38c9b74f9e98c985228510c97df80b6.1920x1080.jpg?t=1781187782",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/808b550269f898e227dae2c64b5e026f90da85f9/ss_808b550269f898e227dae2c64b5e026f90da85f9.1920x1080.jpg?t=1781187782",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/85ff4a9fad2064c201c00c27d8d28c28fa03c481/ss_85ff4a9fad2064c201c00c27d8d28c28fa03c481.1920x1080.jpg?t=1781187782",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/f4a6f63b4f7cb42262152449ba5e5c5837f20ff4/ss_f4a6f63b4f7cb42262152449ba5e5c5837f20ff4.1920x1080.jpg?t=1781187782",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/7f432690bd6365e871a2463a5db9cc4e7ebe1151/ss_7f432690bd6365e871a2463a5db9cc4e7ebe1151.1920x1080.jpg?t=1781187782"
+            ],
+            "name": "Grand Theft Auto V Enhanced",
+            "oldPrice": 44.99,
+            "price": 1.0,
+            "regionalPrices": {},
+            "releaseDate": "Mar 4, 2025",
+            "requirements": {
+                "pc": {
+                    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS:</strong> Windows 10 (latest service pack)<br></li><li><strong>Processor:</strong> Intel® Core™ i7-4770 | AMD FX™-9590<br></li><li><strong>Memory:</strong> 8 GB RAM<br></li><li><strong>Graphics:</strong> NVIDIA GeForce® GTX 1630 (4GB VRAM) | AMD Radeon™ RX 6400 (4GB VRAM)<br></li><li><strong>Storage:</strong> 105 GB available space<br></li><li><strong>Sound Card:</strong> DirectX 10 Compatible<br></li><li><strong>Additional Notes:</strong> SSD Required  |  Over time downloadable content and programming changes will change the system requirements for this game. Please refer to your hardware manufacturer and  for current compatibility information. Some system components such as mobile chipsets, integrated, and AGP graphics cards may be incompatible. Unlisted specifications may not be supported by publisher.  Other requirements: Installation and online play requires log-in to Rockstar Games account (minimum age varies) network; internet connection required for activation, online play, and periodic entitlement verification; software installations required including Rockstar Games Launcher, DirectX, Chromium, and Microsoft Visual C++ 2008 sp1 Redistributable Package, and authentication and verification software that recognizes certain hardware attributes for entitlement, digital rights management, anti-cheat and moderation software, system, and other support purposes.  *Compatible PC and/or device required. 3D Audio via Windows Spatial Sound compatible audio systems</li></ul>",
+                    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS:</strong> Windows 11<br></li><li><strong>Processor:</strong> Intel® Core™ i5-9600K | AMD Ryzen™ 5 3600<br></li><li><strong>Memory:</strong> 16 GB RAM<br></li><li><strong>Graphics:</strong> NVIDIA GeForce® RTX 3060 (8GB VRAM) | AMD Radeon™ RX 6600XT (8GB VRAM)<br></li><li><strong>Storage:</strong> 105 GB available space<br></li><li><strong>Sound Card:</strong> Windows Spatial Sound-compatible audio system; solution containing Dolby Atmos® support required for a Dolby Atmos® experience<br></li><li><strong>Additional Notes:</strong> SSD with DirectStorage-compatibility</li></ul>"
+                }
+            },
+            "screenshots": [
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/d61184a98c1cf2db2b08b2999c04b0519e3615bb/ss_d61184a98c1cf2db2b08b2999c04b0519e3615bb.1920x1080.jpg?t=1781187782",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/8340fd391012e12be7e4c02e65801a2648a6b60e/ss_8340fd391012e12be7e4c02e65801a2648a6b60e.1920x1080.jpg?t=1781187782",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/f2e70b5823510daa062293ff0b03821e1dee2d37/ss_f2e70b5823510daa062293ff0b03821e1dee2d37.1920x1080.jpg?t=1781187782",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/6959cc5d64cce82cb68a27457cfa46fb4d50f897/ss_6959cc5d64cce82cb68a27457cfa46fb4d50f897.1920x1080.jpg?t=1781187782",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/0231bf16835cd4f6d83523d76aa8d91cb2dfef9b/ss_0231bf16835cd4f6d83523d76aa8d91cb2dfef9b.1920x1080.jpg?t=1781187782",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/60690d0fdbd022ab1527ba6d080d42c1812a0f39/ss_60690d0fdbd022ab1527ba6d080d42c1812a0f39.1920x1080.jpg?t=1781187782",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/cf15774bb38c9b74f9e98c985228510c97df80b6/ss_cf15774bb38c9b74f9e98c985228510c97df80b6.1920x1080.jpg?t=1781187782",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/808b550269f898e227dae2c64b5e026f90da85f9/ss_808b550269f898e227dae2c64b5e026f90da85f9.1920x1080.jpg?t=1781187782",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/85ff4a9fad2064c201c00c27d8d28c28fa03c481/ss_85ff4a9fad2064c201c00c27d8d28c28fa03c481.1920x1080.jpg?t=1781187782",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/f4a6f63b4f7cb42262152449ba5e5c5837f20ff4/ss_f4a6f63b4f7cb42262152449ba5e5c5837f20ff4.1920x1080.jpg?t=1781187782",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/7f432690bd6365e871a2463a5db9cc4e7ebe1151/ss_7f432690bd6365e871a2463a5db9cc4e7ebe1151.1920x1080.jpg?t=1781187782"
+            ],
+            "steamAppId": "3240220",
+            "steamCategories": [
+                "Single-player",
+                "Multi-player",
+                "PvP",
+                "Online PvP",
+                "Co-op",
+                "Online Co-op",
+                "Steam Achievements",
+                "In-App Purchases",
+                "DualSense Controller Support",
+                "Partial Controller Support",
+                "Remote Play on Phone",
+                "Remote Play on Tablet"
+            ],
+            "steamDbUrl": "https://steamdb.info/app/3240220/",
+            "steamMinPrices": {
+                "EG": 19.79,
+                "IN": 19.51,
+                "UA": 21.18
+            },
+            "steamUrl": "https://store.steampowered.com/app/3240220/"
+        },
+        {
+            "appId": "12210",
+            "colorA": "#ffc81e",
+            "colorB": "#151515",
+            "description": "Niko Bellic, Johnny Klebitz and Luis Lopez all have one thing in common - they live in the worst city in America. Liberty City worships money and status, and is heaven for those who have them and a living nightmare for those who don't.",
+            "genres": [
+                "Action",
+                "Adventure"
+            ],
+            "hidden": false,
+            "id": 6,
+            "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/12210/header.jpg?t=1721061564",
+            "images": [
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/12210/0000006360.1920x1080.jpg?t=1721061564",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/12210/0000006361.1920x1080.jpg?t=1721061564",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/12210/0000006362.1920x1080.jpg?t=1721061564",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/12210/0000006363.1920x1080.jpg?t=1721061564",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/12210/0000006364.1920x1080.jpg?t=1721061564",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/12210/0000006365.1920x1080.jpg?t=1721061564",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/12210/0000006366.1920x1080.jpg?t=1721061564",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/12210/0000006367.1920x1080.jpg?t=1721061564",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/12210/0000006368.1920x1080.jpg?t=1721061564",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/12210/0000006369.1920x1080.jpg?t=1721061564",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/12210/0000006371.1920x1080.jpg?t=1721061564",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/12210/0000006372.1920x1080.jpg?t=1721061564",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/12210/0000006373.1920x1080.jpg?t=1721061564",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/12210/0000006374.1920x1080.jpg?t=1721061564"
+            ],
+            "name": "Grand Theft Auto IV: The Complete Edition",
+            "oldPrice": 19.99,
+            "price": 1.0,
+            "regionalPrices": {},
+            "releaseDate": "Mar 24, 2020",
+            "requirements": {
+                "pc": {
+                    "minimum": "<ul class=\"bb_ul\"><li><strong>OS:</strong> Windows 10 (64-bit)                     <br>\t\t\t\t\t</li><li><strong>Processor:</strong> Intel Core 2 Duo 1.8GHz, AMD Athlon X2 64 2.4GHz                    <br>\t\t\t\t\t</li><li><strong>Memory:</strong> 1.5GB                 <br>\t\t\t\t\t</li><li><strong>Graphics:</strong> 256MB Nvidia 7900 / 256MB ATI X1900                    <br>\t\t\t\t\t</li><li><strong>DirectX Version:</strong> DirectX 9.0c Compliant Card                     <br>\t\t\t\t\t</li><li><strong>Hard Drive:</strong> 22GB of Hard Disc Space                     <br>\t\t\t\t\t</li><li><strong>Sound Card:</strong> 5.1 Channel Audio Card                    </li></ul>"
+                }
+            },
+            "screenshots": [
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/12210/0000006360.1920x1080.jpg?t=1721061564",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/12210/0000006361.1920x1080.jpg?t=1721061564",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/12210/0000006362.1920x1080.jpg?t=1721061564",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/12210/0000006363.1920x1080.jpg?t=1721061564",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/12210/0000006364.1920x1080.jpg?t=1721061564",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/12210/0000006365.1920x1080.jpg?t=1721061564",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/12210/0000006366.1920x1080.jpg?t=1721061564",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/12210/0000006367.1920x1080.jpg?t=1721061564",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/12210/0000006368.1920x1080.jpg?t=1721061564",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/12210/0000006369.1920x1080.jpg?t=1721061564",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/12210/0000006371.1920x1080.jpg?t=1721061564",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/12210/0000006372.1920x1080.jpg?t=1721061564",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/12210/0000006373.1920x1080.jpg?t=1721061564",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/12210/0000006374.1920x1080.jpg?t=1721061564"
+            ],
+            "steamAppId": "12210",
+            "steamCategories": [
+                "Single-player",
+                "Multi-player",
+                "Partial Controller Support",
+                "Remote Play on Phone",
+                "Remote Play on Tablet"
+            ],
+            "steamDbUrl": "https://steamdb.info/app/12210/",
+            "steamMinPrices": {
+                "EG": 19.99,
+                "IN": 11.82,
+                "UA": 10.34
+            },
+            "steamUrl": "https://store.steampowered.com/app/12210/"
+        },
+        {
+            "appId": "1593500",
+            "colorA": "#ffc81e",
+            "colorB": "#151515",
+            "description": "His vengeance against the Gods of Olympus years behind him, Kratos now lives as a man in the realm of Norse Gods and monsters. It is in this harsh, unforgiving world that he must fight to survive… and teach his son to do the same.",
+            "genres": [
+                "Action",
+                "Adventure",
+                "RPG"
+            ],
+            "hidden": false,
+            "id": 7,
+            "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/header.jpg?t=1763059412",
+            "images": [
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/ss_6eccc970b5de2943546d93d319be1b5c0618f21b.1920x1080.jpg?t=1763059412",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/ss_f1bff24d3967a21d303d95e11ed892e3d9113057.1920x1080.jpg?t=1763059412",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/ss_3670ba72c7e3e9c3c3225547ef2c1053504e62b8.1920x1080.jpg?t=1763059412",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/ss_93a3ca63aa2cd8c675bbb6430324ee3f2d44b845.1920x1080.jpg?t=1763059412",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/ss_1bd99270dcbd4ff9fe9c94b0d9c8ffc50ebb42c7.1920x1080.jpg?t=1763059412",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/ss_0858b868ea51d53f73bd805ba7382f027dd33dca.1920x1080.jpg?t=1763059412",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/ss_1351cb512d008f7e47fc50b74197f4f8eb6f3419.1920x1080.jpg?t=1763059412",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/ss_8db3de5b5d611e50945268848de2889e1ed4ba84.1920x1080.jpg?t=1763059412",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/ss_190a972a5bd3144d8944dcdfd7759bb1149017c0.1920x1080.jpg?t=1763059412",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/ss_e0edce62c590bc063a90a1296184392d0a9521da.1920x1080.jpg?t=1763059412"
+            ],
+            "name": "God of War",
+            "oldPrice": 49.99,
+            "price": 1.0,
+            "regionalPrices": {},
+            "releaseDate": "Jan 14, 2022",
+            "requirements": {
+                "pc": {
+                    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS:</strong> Windows 10<br></li><li><strong>Processor:</strong> Intel i5-2500k (4 core 3.3 GHz) or AMD Ryzen 3 1200 (4 core 3.1 GHz)<br></li><li><strong>Memory:</strong> 8 GB RAM<br></li><li><strong>Graphics:</strong> NVIDIA GTX 960 (4 GB) or AMD R9 290X (4 GB)<br></li><li><strong>DirectX:</strong> Version 11<br></li><li><strong>Storage:</strong> 70 GB available space<br></li><li><strong>Additional Notes:</strong> DirectX feature level 11_1 required</li></ul>",
+                    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS:</strong> Windows 10<br></li><li><strong>Processor:</strong> Intel i5-6600k (4 core 3.5 GHz) or AMD Ryzen 5 2400 G (4 core 3.6 GHz)<br></li><li><strong>Memory:</strong> 8 GB RAM<br></li><li><strong>Graphics:</strong> NVIDIA GTX 1060 (6 GB) or AMD RX 570 (4 GB)<br></li><li><strong>DirectX:</strong> Version 11<br></li><li><strong>Storage:</strong> 70 GB available space<br></li><li><strong>Additional Notes:</strong> DirectX feature level 11_1 required</li></ul>"
+                }
+            },
+            "screenshots": [
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/ss_6eccc970b5de2943546d93d319be1b5c0618f21b.1920x1080.jpg?t=1763059412",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/ss_f1bff24d3967a21d303d95e11ed892e3d9113057.1920x1080.jpg?t=1763059412",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/ss_3670ba72c7e3e9c3c3225547ef2c1053504e62b8.1920x1080.jpg?t=1763059412",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/ss_93a3ca63aa2cd8c675bbb6430324ee3f2d44b845.1920x1080.jpg?t=1763059412",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/ss_1bd99270dcbd4ff9fe9c94b0d9c8ffc50ebb42c7.1920x1080.jpg?t=1763059412",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/ss_0858b868ea51d53f73bd805ba7382f027dd33dca.1920x1080.jpg?t=1763059412",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/ss_1351cb512d008f7e47fc50b74197f4f8eb6f3419.1920x1080.jpg?t=1763059412",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/ss_8db3de5b5d611e50945268848de2889e1ed4ba84.1920x1080.jpg?t=1763059412",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/ss_190a972a5bd3144d8944dcdfd7759bb1149017c0.1920x1080.jpg?t=1763059412",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/ss_e0edce62c590bc063a90a1296184392d0a9521da.1920x1080.jpg?t=1763059412"
+            ],
+            "steamAppId": "1593500",
+            "steamCategories": [
+                "Single-player",
+                "Steam Achievements",
+                "Full controller support",
+                "Adjustable Text Size",
+                "Camera Comfort",
+                "Color Alternatives",
+                "Custom Volume Controls",
+                "Adjustable Difficulty",
+                "Keyboard Only Option",
+                "Narrated Game Menus",
+                "Playable without Timed Input",
+                "DualShock Controller Support",
+                "DualSense Controller Support",
+                "Save Anytime",
+                "Stereo Sound",
+                "Subtitle Options",
+                "Surround Sound",
+                "Steam Cloud",
+                "Remote Play on TV",
+                "Family Sharing"
+            ],
+            "steamDbUrl": "https://steamdb.info/app/1593500/",
+            "steamMinPrices": {
+                "EG": 19.99,
+                "IN": 15.61,
+                "UA": 11.54
+            },
+            "steamUrl": "https://store.steampowered.com/app/1593500/"
+        },
+        {
+            "appId": "2322010",
+            "colorA": "#ffc81e",
+            "colorB": "#151515",
+            "description": "Kratos and Atreus embark on a mythic journey for answers before Ragnarök arrives – now on PC.",
+            "genres": [
+                "Action",
+                "Adventure",
+                "RPG"
+            ],
+            "id": 8,
+            "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/header.jpg?t=1776465233",
+            "images": [
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/ss_7c59382e67eadf779e0e15c3837ee91158237f11.1920x1080.jpg?t=1776465233",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/ss_05f27139b15c5410d07cd59b7b52adbdf73e13da.1920x1080.jpg?t=1776465233",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/ss_974a7b998c0c14da7fe52a342cf36c98850a57ac.1920x1080.jpg?t=1776465233",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/ss_78350297511e81f287b4bc361935efbc3016f6db.1920x1080.jpg?t=1776465233",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/ss_7cbcd6847cac4d2d42f496954d0df715c6af0b3a.1920x1080.jpg?t=1776465233",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/ss_c6240e5611e6aa1c2219dbf778f79b2b5244d912.1920x1080.jpg?t=1776465233",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/ss_5f1bca8b9b0de6e747f1849b0d459b9a6ce614e7.1920x1080.jpg?t=1776465233",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/ss_1848b58003fcc199092227f871770a216d9430f9.1920x1080.jpg?t=1776465233",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/ss_0ac7ad0a72243bc405131af24328faeeeffb1b73.1920x1080.jpg?t=1776465233",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/ss_3eaf327c18df7ba72cbb00bb8f62d5a6ecd9afe8.1920x1080.jpg?t=1776465233",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/ss_244a3845262a2a15b3a355ecf2881b8ccd5b1401.1920x1080.jpg?t=1776465233",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/ss_97adb8f0fe83a8b297c3e107497e31b618746651.1920x1080.jpg?t=1776465233",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/ss_debcd99977362c3c9f24aa58e38b6133cbc35d0f.1920x1080.jpg?t=1776465233",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/ss_ba494253a54ee2dedce6b4cc3c4a4523dace0a37.1920x1080.jpg?t=1776465233",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/ss_ada650347f78592237dd3ca48ac7834ac9e22747.1920x1080.jpg?t=1776465233"
+            ],
+            "name": "God of War Ragnarök",
+            "oldPrice": 49.99,
+            "price": 1.0,
+            "regionalPrices": {},
+            "releaseDate": "Sep 19, 2024",
+            "requirements": {
+                "pc": {
+                    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS:</strong> Windows 10 20H1<br></li><li><strong>Processor:</strong> Intel i5-4670k or AMD Ryzen 3 1200<br></li><li><strong>Memory:</strong> 8 GB RAM<br></li><li><strong>Graphics:</strong> NVIDIA GTX 1060 (6GB) or AMD RX 5500 XT (8GB) or Intel Arc A750<br></li><li><strong>DirectX:</strong> Version 12<br></li><li><strong>Storage:</strong> 190 GB available space</li></ul>",
+                    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS:</strong> Windows 10 20H1<br></li><li><strong>Processor:</strong> Intel i5-8600 or AMD Ryzen 5 3600<br></li><li><strong>Memory:</strong> 16 GB RAM<br></li><li><strong>Graphics:</strong> NVIDIA RTX 2060 Super or AMD RX 5700 or Intel Arc A770<br></li><li><strong>DirectX:</strong> Version 12<br></li><li><strong>Storage:</strong> 190 GB available space</li></ul>"
+                }
+            },
+            "screenshots": [
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/ss_7c59382e67eadf779e0e15c3837ee91158237f11.1920x1080.jpg?t=1776465233",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/ss_05f27139b15c5410d07cd59b7b52adbdf73e13da.1920x1080.jpg?t=1776465233",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/ss_974a7b998c0c14da7fe52a342cf36c98850a57ac.1920x1080.jpg?t=1776465233",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/ss_78350297511e81f287b4bc361935efbc3016f6db.1920x1080.jpg?t=1776465233",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/ss_7cbcd6847cac4d2d42f496954d0df715c6af0b3a.1920x1080.jpg?t=1776465233",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/ss_c6240e5611e6aa1c2219dbf778f79b2b5244d912.1920x1080.jpg?t=1776465233",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/ss_5f1bca8b9b0de6e747f1849b0d459b9a6ce614e7.1920x1080.jpg?t=1776465233",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/ss_1848b58003fcc199092227f871770a216d9430f9.1920x1080.jpg?t=1776465233",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/ss_0ac7ad0a72243bc405131af24328faeeeffb1b73.1920x1080.jpg?t=1776465233",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/ss_3eaf327c18df7ba72cbb00bb8f62d5a6ecd9afe8.1920x1080.jpg?t=1776465233",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/ss_244a3845262a2a15b3a355ecf2881b8ccd5b1401.1920x1080.jpg?t=1776465233",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/ss_97adb8f0fe83a8b297c3e107497e31b618746651.1920x1080.jpg?t=1776465233",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/ss_debcd99977362c3c9f24aa58e38b6133cbc35d0f.1920x1080.jpg?t=1776465233",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/ss_ba494253a54ee2dedce6b4cc3c4a4523dace0a37.1920x1080.jpg?t=1776465233",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/ss_ada650347f78592237dd3ca48ac7834ac9e22747.1920x1080.jpg?t=1776465233"
+            ],
+            "steamAppId": "2322010",
+            "steamCategories": [
+                "Single-player",
+                "Steam Achievements",
+                "Full controller support",
+                "Adjustable Text Size",
+                "Camera Comfort",
+                "Color Alternatives",
+                "Custom Volume Controls",
+                "Adjustable Difficulty",
+                "Narrated Game Menus",
+                "Playable without Timed Input",
+                "DualShock Controller Support",
+                "DualSense Controller Support",
+                "Save Anytime",
+                "Steam Input API Support",
+                "Stereo Sound",
+                "Subtitle Options",
+                "Surround Sound",
+                "Steam Cloud",
+                "HDR available",
+                "Family Sharing"
+            ],
+            "steamDbUrl": "https://steamdb.info/app/2322010/",
+            "steamMinPrices": {
+                "EG": 33.49,
+                "IN": 31.7,
+                "UA": 27.42
+            },
+            "steamUrl": "https://store.steampowered.com/app/2322010/"
+        },
+        {
+            "appId": "1222140",
+            "colorA": "#ffc81e",
+            "colorB": "#151515",
+            "description": "Detroit: Become Human puts the destiny of both mankind and androids in your hands, taking you to a near future where machines have become more intelligent than humans. Every choice you make affects the outcome of the game, with one of the most intricately branching narratives ever created.",
+            "genres": [
+                "Action",
+                "Adventure"
+            ],
+            "id": 9,
+            "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222140/header.jpg?t=1667468479",
+            "images": [
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222140/ss_9c900def2b1d9a003b7d3e202ea2a7556a36e081.1920x1080.jpg?t=1667468479",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222140/ss_3011c05e404043e3bfed1f6de7fe12ffd58ddc9b.1920x1080.jpg?t=1667468479",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222140/ss_9e6c271b6d11b1d0f35da336fb57b35fed0079d1.1920x1080.jpg?t=1667468479",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222140/ss_b1e2a185bea13cccfc662e1286912bcd6f4ee798.1920x1080.jpg?t=1667468479",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222140/ss_fbc13a0d5b5b784c053042eb4ea09a30de069b3a.1920x1080.jpg?t=1667468479",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222140/ss_b6dc18d77c4be0d851d1c26f1c352988ef5b07a2.1920x1080.jpg?t=1667468479",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222140/ss_71d12349ce93190af99dbf48faeae50416d9cbc7.1920x1080.jpg?t=1667468479",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222140/ss_4ba58d269bce7db923575cc033c888cb83cc1cba.1920x1080.jpg?t=1667468479",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222140/ss_d843de340cec5939af9cff19c467371f26a9b4b1.1920x1080.jpg?t=1667468479",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222140/ss_f5625ad291da001ad04f19b6ef0d6c0a404d0c91.1920x1080.jpg?t=1667468479",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222140/ss_cca3d17b5479784379aaec006dcb36a5406aed34.1920x1080.jpg?t=1667468479",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222140/ss_7b1c36dbc3deb1515a65aaaca42795813de08a83.1920x1080.jpg?t=1667468479"
+            ],
+            "name": "Detroit: Become Human",
+            "oldPrice": 31.99,
+            "price": 1.0,
+            "regionalPrices": {},
+            "releaseDate": "Jun 18, 2020",
+            "requirements": {
+                "pc": {
+                    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS:</strong> Windows 10 (64 bit)<br></li><li><strong>Processor:</strong> Intel Core i5-2300 @ 2.8 GHz or AMD Ryzen 3 1200 @ 3.1GHz or AMD FX-8350 @ 4.2GHz<br></li><li><strong>Memory:</strong> 8 GB RAM<br></li><li><strong>Graphics:</strong> Nvidia GeForce GTX 780 or AMD HD 7950 with 3GB VRAM minimum (Support of Vulkan 1.1 required)<br></li><li><strong>Storage:</strong> 55 GB available space</li></ul>",
+                    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS:</strong> Windows 10 (64 bit)<br></li><li><strong>Processor:</strong> Intel Core i5-6600 @ 3.3 GHz or AMD Ryzen 3 1300 X @ 3.4 GHz<br></li><li><strong>Memory:</strong> 12 GB RAM<br></li><li><strong>Graphics:</strong> Nvidia GeForce GTX 1060 or AMD Radeon RX 580 with 4GB VRAM minimum (Support of Vulkan 1.1 required)<br></li><li><strong>Storage:</strong> 55 GB available space</li></ul>"
+                }
+            },
+            "screenshots": [
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222140/ss_9c900def2b1d9a003b7d3e202ea2a7556a36e081.1920x1080.jpg?t=1667468479",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222140/ss_3011c05e404043e3bfed1f6de7fe12ffd58ddc9b.1920x1080.jpg?t=1667468479",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222140/ss_9e6c271b6d11b1d0f35da336fb57b35fed0079d1.1920x1080.jpg?t=1667468479",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222140/ss_b1e2a185bea13cccfc662e1286912bcd6f4ee798.1920x1080.jpg?t=1667468479",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222140/ss_fbc13a0d5b5b784c053042eb4ea09a30de069b3a.1920x1080.jpg?t=1667468479",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222140/ss_b6dc18d77c4be0d851d1c26f1c352988ef5b07a2.1920x1080.jpg?t=1667468479",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222140/ss_71d12349ce93190af99dbf48faeae50416d9cbc7.1920x1080.jpg?t=1667468479",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222140/ss_4ba58d269bce7db923575cc033c888cb83cc1cba.1920x1080.jpg?t=1667468479",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222140/ss_d843de340cec5939af9cff19c467371f26a9b4b1.1920x1080.jpg?t=1667468479",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222140/ss_f5625ad291da001ad04f19b6ef0d6c0a404d0c91.1920x1080.jpg?t=1667468479",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222140/ss_cca3d17b5479784379aaec006dcb36a5406aed34.1920x1080.jpg?t=1667468479",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222140/ss_7b1c36dbc3deb1515a65aaaca42795813de08a83.1920x1080.jpg?t=1667468479"
+            ],
+            "steamAppId": "1222140",
+            "steamCategories": [
+                "Single-player",
+                "Steam Achievements",
+                "Full controller support",
+                "Steam Cloud",
+                "Remote Play on TV",
+                "Family Sharing"
+            ],
+            "steamDbUrl": "https://steamdb.info/app/1222140/",
+            "steamMinPrices": {
+                "EG": 3.19,
+                "IN": 2.36,
+                "UA": 3.11
+            },
+            "steamUrl": "https://store.steampowered.com/app/1222140/"
+        },
+        {
+            "appId": "1817070",
+            "colorA": "#ffc81e",
+            "colorB": "#151515",
+            "description": "In Marvel’s Spider-Man Remastered, the worlds of Peter Parker and Spider-Man collide in an original action-packed story. Play as an experienced Peter Parker, fighting big crime and iconic villains in Marvel’s New York. Web-swing through vibrant neighborhoods and defeat villains with epic takedowns.",
+            "genres": [
+                "Action",
+                "Adventure",
+                "Casual"
+            ],
+            "id": 10,
+            "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/header.jpg?t=1787838689",
+            "images": [
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/ss_dfe778bf6d66e952e4acd4e1f926f7615b609ddf.1920x1080.jpg?t=1787838689",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/ss_427677cf78195df94702f0a963cd9eaeb9d8935a.1920x1080.jpg?t=1787838689",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/ss_dfba6f2477bfa42be69ddfdffbd421d3943d20bf.1920x1080.jpg?t=1787838689",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/ss_5b5448df07bc74ba236f2c007fd0ec19cc1d22b6.1920x1080.jpg?t=1787838689",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/ss_ad14a7daa190cb150fbb070afc70bc64d66a5e2e.1920x1080.jpg?t=1787838689",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/ss_000ef57509c773d07a94c1b8c27a8f8966274d62.1920x1080.jpg?t=1787838689",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/ss_7be97aa12cfc0e8feccdbb95dac3de71480f2140.1920x1080.jpg?t=1787838689",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/ss_7c2b250a3dfcf7a48b61e6b911894be1d78be8ec.1920x1080.jpg?t=1787838689",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/ss_e425f5f97ece3ab8cfa09747dafeac2dd44a9b29.1920x1080.jpg?t=1787838689",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/ss_85d37c08a4fc1aeb32b6de7ee442e9344cb8be20.1920x1080.jpg?t=1787838689",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/ss_73ced9962bb16165dc46b60b9f8e43901afd4155.1920x1080.jpg?t=1787838689"
+            ],
+            "name": "Marvel’s Spider-Man Remastered",
+            "oldPrice": 59.99,
+            "price": 1.0,
+            "regionalPrices": {},
+            "releaseDate": "Aug 12, 2022",
+            "requirements": {
+                "pc": {
+                    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS:</strong> Windows 10 64-bit<br></li><li><strong>Processor:</strong> Intel Core i3-4160, 3.6 GHz or AMD equivalent<br></li><li><strong>Memory:</strong> 8 GB RAM<br></li><li><strong>Graphics:</strong> NVIDIA GTX 950 or AMD Radeon RX 470<br></li><li><strong>DirectX:</strong> Version 12<br></li><li><strong>Storage:</strong> 75 GB available space</li></ul>",
+                    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS:</strong> Windows 10 64-bit<br></li><li><strong>Processor:</strong> Intel Core i5-4670, 3.4 Ghz or AMD Ryzen5 1600, 3.2 Ghz<br></li><li><strong>Memory:</strong> 16 GB RAM<br></li><li><strong>Graphics:</strong> NVIDIA GTX 1060 6GB or AMD Radeon RX 580 8GB<br></li><li><strong>DirectX:</strong> Version 12<br></li><li><strong>Storage:</strong> 75 GB available space</li></ul>"
+                }
+            },
+            "screenshots": [
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/ss_dfe778bf6d66e952e4acd4e1f926f7615b609ddf.1920x1080.jpg?t=1787838689",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/ss_427677cf78195df94702f0a963cd9eaeb9d8935a.1920x1080.jpg?t=1787838689",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/ss_dfba6f2477bfa42be69ddfdffbd421d3943d20bf.1920x1080.jpg?t=1787838689",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/ss_5b5448df07bc74ba236f2c007fd0ec19cc1d22b6.1920x1080.jpg?t=1787838689",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/ss_ad14a7daa190cb150fbb070afc70bc64d66a5e2e.1920x1080.jpg?t=1787838689",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/ss_000ef57509c773d07a94c1b8c27a8f8966274d62.1920x1080.jpg?t=1787838689",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/ss_7be97aa12cfc0e8feccdbb95dac3de71480f2140.1920x1080.jpg?t=1787838689",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/ss_7c2b250a3dfcf7a48b61e6b911894be1d78be8ec.1920x1080.jpg?t=1787838689",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/ss_e425f5f97ece3ab8cfa09747dafeac2dd44a9b29.1920x1080.jpg?t=1787838689",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/ss_85d37c08a4fc1aeb32b6de7ee442e9344cb8be20.1920x1080.jpg?t=1787838689",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/ss_73ced9962bb16165dc46b60b9f8e43901afd4155.1920x1080.jpg?t=1787838689"
+            ],
+            "steamAppId": "1817070",
+            "steamCategories": [
+                "Single-player",
+                "Steam Achievements",
+                "Full controller support",
+                "Adjustable Text Size",
+                "Camera Comfort",
+                "Color Alternatives",
+                "Custom Volume Controls",
+                "Adjustable Difficulty",
+                "Playable without Timed Input",
+                "DualShock Controller Support",
+                "DualSense Controller Support",
+                "Save Anytime",
+                "Steam Input API Support",
+                "Stereo Sound",
+                "Subtitle Options",
+                "Surround Sound",
+                "Steam Cloud",
+                "Remote Play on TV",
+                "Family Sharing"
+            ],
+            "steamDbUrl": "https://steamdb.info/app/1817070/",
+            "steamMinPrices": {
+                "EG": 23.99,
+                "IN": 18.92,
+                "UA": 13.47
+            },
+            "steamUrl": "https://store.steampowered.com/app/1817070/"
+        },
+        {
+            "appId": "1817190",
+            "colorA": "#ffc81e",
+            "colorB": "#151515",
+            "description": "After the events of Marvel’s Spider-Man Remastered, teenage Miles Morales is adjusting to his new home while following in the footsteps of his mentor, Peter Parker, as a new Spider-Man. When a fierce power struggle threatens to destroy his home, Miles must take up the mantle of Spider-Man and own it",
+            "genres": [
+                "Action",
+                "Adventure"
+            ],
+            "id": 11,
+            "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817190/header.jpg?t=1787838710",
+            "images": [
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817190/ss_a240e0c6f37569493ed749d9317718d8ce9f5d18.1920x1080.jpg?t=1787838710",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817190/ss_02bb2ac97c3ce854344a537d9ed89c70ba45c3d3.1920x1080.jpg?t=1787838710",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817190/ss_616a0e2ab905281a483d99d0e1f07fc0749770d2.1920x1080.jpg?t=1787838710",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817190/ss_1950c472438a5ccde0f9e7c112dceaddd7cd52f1.1920x1080.jpg?t=1787838710",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817190/ss_4198c024c13b1477240cf043cd4f7867913f77e1.1920x1080.jpg?t=1787838710",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817190/ss_971beba92204ad268878b23aa5288cc4f2118788.1920x1080.jpg?t=1787838710",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817190/ss_beff0e42c05657a30af3adfdc61499e836b8830e.1920x1080.jpg?t=1787838710",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817190/ss_34cd494551068f3c83179942b6964ece1333ccda.1920x1080.jpg?t=1787838710",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817190/ss_c40ac4dddfc77f25bc0989cac8e7f5823998cdd3.1920x1080.jpg?t=1787838710",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817190/ss_515bc875181014b2b59c77b15959cc5958d9d587.1920x1080.jpg?t=1787838710",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817190/ss_7eef506e91053092c0dd6b119ebc963aa11c0815.1920x1080.jpg?t=1787838710",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817190/ss_0870e362c2a29d1d09c47bbe1bf7e022ed5f91e4.1920x1080.jpg?t=1787838710"
+            ],
+            "name": "Marvel’s Spider-Man: Miles Morales",
+            "oldPrice": 49.99,
+            "price": 1.0,
+            "regionalPrices": {},
+            "releaseDate": "Nov 18, 2022",
+            "requirements": {
+                "pc": {
+                    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS:</strong> Windows 10 64-bit 1909<br></li><li><strong>Processor:</strong> Intel Core i3-4160, 3.6 GHz or AMD equivalent<br></li><li><strong>Memory:</strong> 8 GB RAM<br></li><li><strong>Graphics:</strong> NVIDIA GTX 950 or AMD Radeon RX 470<br></li><li><strong>DirectX:</strong> Version 12<br></li><li><strong>Storage:</strong> 75 GB available space</li></ul>",
+                    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS:</strong> Windows 10 64-bit 1909<br></li><li><strong>Processor:</strong> Intel Core i5-4670, 3.4 Ghz or AMD Ryzen 5 1600, 3.2 Ghz<br></li><li><strong>Memory:</strong> 16 GB RAM<br></li><li><strong>Graphics:</strong> NVIDIA GTX 1060 6GB or AMD Radeon RX 580 8GB<br></li><li><strong>DirectX:</strong> Version 12<br></li><li><strong>Storage:</strong> 75 GB available space<br></li><li><strong>Additional Notes:</strong> 75 GB SSD space Recommended</li></ul>"
+                }
+            },
+            "screenshots": [
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817190/ss_a240e0c6f37569493ed749d9317718d8ce9f5d18.1920x1080.jpg?t=1787838710",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817190/ss_02bb2ac97c3ce854344a537d9ed89c70ba45c3d3.1920x1080.jpg?t=1787838710",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817190/ss_616a0e2ab905281a483d99d0e1f07fc0749770d2.1920x1080.jpg?t=1787838710",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817190/ss_1950c472438a5ccde0f9e7c112dceaddd7cd52f1.1920x1080.jpg?t=1787838710",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817190/ss_4198c024c13b1477240cf043cd4f7867913f77e1.1920x1080.jpg?t=1787838710",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817190/ss_971beba92204ad268878b23aa5288cc4f2118788.1920x1080.jpg?t=1787838710",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817190/ss_beff0e42c05657a30af3adfdc61499e836b8830e.1920x1080.jpg?t=1787838710",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817190/ss_34cd494551068f3c83179942b6964ece1333ccda.1920x1080.jpg?t=1787838710",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817190/ss_c40ac4dddfc77f25bc0989cac8e7f5823998cdd3.1920x1080.jpg?t=1787838710",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817190/ss_515bc875181014b2b59c77b15959cc5958d9d587.1920x1080.jpg?t=1787838710",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817190/ss_7eef506e91053092c0dd6b119ebc963aa11c0815.1920x1080.jpg?t=1787838710",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817190/ss_0870e362c2a29d1d09c47bbe1bf7e022ed5f91e4.1920x1080.jpg?t=1787838710"
+            ],
+            "steamAppId": "1817190",
+            "steamCategories": [
+                "Single-player",
+                "Steam Achievements",
+                "Full controller support",
+                "Adjustable Text Size",
+                "Camera Comfort",
+                "Color Alternatives",
+                "Custom Volume Controls",
+                "Adjustable Difficulty",
+                "Playable without Timed Input",
+                "DualShock Controller Support",
+                "DualSense Controller Support",
+                "Save Anytime",
+                "Steam Input API Support",
+                "Stereo Sound",
+                "Subtitle Options",
+                "Surround Sound",
+                "Steam Cloud",
+                "Remote Play on TV",
+                "Family Sharing"
+            ],
+            "steamDbUrl": "https://steamdb.info/app/1817190/",
+            "steamMinPrices": {
+                "EG": 19.99,
+                "IN": 15.61,
+                "UA": 14.43
+            },
+            "steamUrl": "https://store.steampowered.com/app/1817190/"
+        },
+        {
+            "appId": "2651280",
+            "colorA": "#ffc81e",
+            "colorB": "#151515",
+            "description": "Be Greater. Together. The incredible power of the symbiote forces Peter Parker and Miles Morales into a desperate fight as they balance their lives, friendships, and their duty to protect in an exciting chapter of the critically acclaimed Spider-Man franchise on PC.",
+            "genres": [
+                "Action",
+                "Adventure"
+            ],
+            "id": 12,
+            "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/header.jpg?t=1763569811",
+            "images": [
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_e4b67059ddedaeebd91fce113745f3eb99736f56.1920x1080.jpg?t=1763569811",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_b4be948946130b7e140be82f24f1f9ccefae9117.1920x1080.jpg?t=1763569811",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_f4140ba12158b812d9c1adc86c484d8e84b92e92.1920x1080.jpg?t=1763569811",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_7ef8bc176702470fdc73f62f8e537c3912e70444.1920x1080.jpg?t=1763569811",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_474a7ffe98998719c22025cc99da1f45dfca025e.1920x1080.jpg?t=1763569811",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_aa8346cf207a1e114c5f9e7f6c3086c5dc9c3050.1920x1080.jpg?t=1763569811",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_b34716a6d4505bfe32f83530e46aac5a5728f441.1920x1080.jpg?t=1763569811",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_0fda7c96ee3f16038559fffa8c2cd7b3ac433c2b.1920x1080.jpg?t=1763569811",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_2fb76f7e76dbddf87715d18ae1bcb5cd1dda5747.1920x1080.jpg?t=1763569811",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_74e612eb0ae275bd6e7f69d407dda8b03d83629f.1920x1080.jpg?t=1763569811",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_03d59d4e4a6638b1e0200bc3dde2a0b0d1a43ada.1920x1080.jpg?t=1763569811",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_cde4862328227ea8cfb2981c92b6411b705ed0f4.1920x1080.jpg?t=1763569811",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_c6a0adf568d91d49a5c0f7f5e4df7e1cef71ee28.1920x1080.jpg?t=1763569811"
+            ],
+            "name": "Marvel's Spider-Man 2",
+            "oldPrice": 59.99,
+            "price": 1.0,
+            "regionalPrices": {},
+            "releaseDate": "Jan 30, 2025",
+            "requirements": {
+                "pc": {
+                    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS:</strong> Windows 10/11 (version 1909 or higher)<br></li><li><strong>Processor:</strong> Intel Core i3-8100 or AMD Ryzen 3 3100<br></li><li><strong>Memory:</strong> 16 GB RAM<br></li><li><strong>Graphics:</strong> NVIDIA GeForce GTX 1650 or AMD Radeon RX 5500 XT<br></li><li><strong>Storage:</strong> 140 GB available space<br></li><li><strong>Additional Notes:</strong> SSD Required</li></ul>",
+                    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS:</strong> Windows 10/11 (version 1909 or higher)<br></li><li><strong>Processor:</strong> Intel Core i5-8400 or AMD Ryzen 5 3600<br></li><li><strong>Memory:</strong> 16 GB RAM<br></li><li><strong>Graphics:</strong> NVIDIA GeForce RTX 3060 or AMD Radeon RX 5700<br></li><li><strong>Storage:</strong> 140 GB available space<br></li><li><strong>Additional Notes:</strong> SSD Required</li></ul>"
+                }
+            },
+            "screenshots": [
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_e4b67059ddedaeebd91fce113745f3eb99736f56.1920x1080.jpg?t=1763569811",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_b4be948946130b7e140be82f24f1f9ccefae9117.1920x1080.jpg?t=1763569811",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_f4140ba12158b812d9c1adc86c484d8e84b92e92.1920x1080.jpg?t=1763569811",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_7ef8bc176702470fdc73f62f8e537c3912e70444.1920x1080.jpg?t=1763569811",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_474a7ffe98998719c22025cc99da1f45dfca025e.1920x1080.jpg?t=1763569811",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_aa8346cf207a1e114c5f9e7f6c3086c5dc9c3050.1920x1080.jpg?t=1763569811",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_b34716a6d4505bfe32f83530e46aac5a5728f441.1920x1080.jpg?t=1763569811",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_0fda7c96ee3f16038559fffa8c2cd7b3ac433c2b.1920x1080.jpg?t=1763569811",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_2fb76f7e76dbddf87715d18ae1bcb5cd1dda5747.1920x1080.jpg?t=1763569811",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_74e612eb0ae275bd6e7f69d407dda8b03d83629f.1920x1080.jpg?t=1763569811",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_03d59d4e4a6638b1e0200bc3dde2a0b0d1a43ada.1920x1080.jpg?t=1763569811",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_cde4862328227ea8cfb2981c92b6411b705ed0f4.1920x1080.jpg?t=1763569811",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/ss_c6a0adf568d91d49a5c0f7f5e4df7e1cef71ee28.1920x1080.jpg?t=1763569811"
+            ],
+            "steamAppId": "2651280",
+            "steamCategories": [
+                "Single-player",
+                "Steam Achievements",
+                "Full controller support",
+                "Adjustable Text Size",
+                "Camera Comfort",
+                "Color Alternatives",
+                "Custom Volume Controls",
+                "Adjustable Difficulty",
+                "Narrated Game Menus",
+                "Playable without Timed Input",
+                "DualShock Controller Support",
+                "DualSense Controller Support",
+                "Save Anytime",
+                "Steam Input API Support",
+                "Stereo Sound",
+                "Subtitle Options",
+                "Surround Sound",
+                "Steam Cloud",
+                "HDR available",
+                "Family Sharing"
+            ],
+            "steamDbUrl": "https://steamdb.info/app/2651280/",
+            "steamMinPrices": {
+                "EG": 40.19,
+                "IN": 31.7,
+                "UA": 27.42
+            },
+            "steamUrl": "https://store.steampowered.com/app/2651280/"
+        },
+        {
+            "appId": "1426210",
+            "colorA": "#ffc81e",
+            "colorB": "#151515",
+            "description": "Embark on the craziest journey of your life in It Takes Two. Invite a friend to join for free with Friend’s Pass and work together across a huge variety of gleefully disruptive gameplay challenges. Winner of GAME OF THE YEAR at the Game Awards 2021.",
+            "genres": [
+                "Action",
+                "Adventure"
+            ],
+            "id": 13,
+            "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/header.jpg?t=1777395376",
+            "images": [
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/ss_3e59753eefaba9a7704a18e902b48e8d38e95e0b.1920x1080.jpg?t=1777395376",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/ss_6e987a0678b013bfd0073a9ac4703e1f04ca4dea.1920x1080.jpg?t=1777395376",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/ss_fdac523e3ea4d2f32a44449bb8c224857563bd7d.1920x1080.jpg?t=1777395376",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/ss_4a62bc8fa398fc5b2094a6225dc5ecff9485f824.1920x1080.jpg?t=1777395376",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/ss_a15164ddd357ab3c0b2aff575a6b215b2d91b406.1920x1080.jpg?t=1777395376",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/ss_d7a931229cbf1cc25975bb5860cbde5b9bbc826a.1920x1080.jpg?t=1777395376",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/ss_6f7b65b8613afbcb2616bff8ed0283d0629b6572.1920x1080.jpg?t=1777395376",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/ss_6ce2d50261a94284c72164e2d6d3721fe2f00013.1920x1080.jpg?t=1777395376"
+            ],
+            "name": "It Takes Two",
+            "oldPrice": 39.99,
+            "price": 1.0,
+            "regionalPrices": {},
+            "releaseDate": "Mar 25, 2021",
+            "requirements": {
+                "pc": {
+                    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS *:</strong> Windows 8.1 64-bit or Windows 10 64-bit<br></li><li><strong>Processor:</strong> Intel Core i3-2100T or AMD FX 6100<br></li><li><strong>Memory:</strong> 8 GB RAM<br></li><li><strong>Graphics:</strong> Nvidia GeForce GTX 660 or AMD R7 260x<br></li><li><strong>DirectX:</strong> Version 11<br></li><li><strong>Network:</strong> Broadband Internet connection<br></li><li><strong>Storage:</strong> 50 GB available space</li></ul>",
+                    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS *:</strong> Windows 8.1 64-bit or Windows 10 64-bit<br></li><li><strong>Processor:</strong> Intel Core i5 3570K or AMD Ryzen 3 1300x<br></li><li><strong>Memory:</strong> 16 GB RAM<br></li><li><strong>Graphics:</strong> Nvidia GeForce GTX 980 or AMD R9 290X<br></li><li><strong>DirectX:</strong> Version 11<br></li><li><strong>Network:</strong> Broadband Internet connection<br></li><li><strong>Storage:</strong> 50 GB available space</li></ul>"
+                }
+            },
+            "screenshots": [
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/ss_3e59753eefaba9a7704a18e902b48e8d38e95e0b.1920x1080.jpg?t=1777395376",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/ss_6e987a0678b013bfd0073a9ac4703e1f04ca4dea.1920x1080.jpg?t=1777395376",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/ss_fdac523e3ea4d2f32a44449bb8c224857563bd7d.1920x1080.jpg?t=1777395376",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/ss_4a62bc8fa398fc5b2094a6225dc5ecff9485f824.1920x1080.jpg?t=1777395376",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/ss_a15164ddd357ab3c0b2aff575a6b215b2d91b406.1920x1080.jpg?t=1777395376",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/ss_d7a931229cbf1cc25975bb5860cbde5b9bbc826a.1920x1080.jpg?t=1777395376",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/ss_6f7b65b8613afbcb2616bff8ed0283d0629b6572.1920x1080.jpg?t=1777395376",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/ss_6ce2d50261a94284c72164e2d6d3721fe2f00013.1920x1080.jpg?t=1777395376"
+            ],
+            "steamAppId": "1426210",
+            "steamCategories": [
+                "Multi-player",
+                "Co-op",
+                "Online Co-op",
+                "Shared/Split Screen Co-op",
+                "Shared/Split Screen",
+                "Steam Achievements",
+                "Full controller support",
+                "Steam Trading Cards",
+                "DualShock Controller Support",
+                "DualSense Controller Support",
+                "Stereo Sound",
+                "Surround Sound",
+                "Steam Cloud",
+                "Remote Play Together"
+            ],
+            "steamDbUrl": "https://steamdb.info/app/1426210/",
+            "steamMinPrices": {
+                "EG": 7.99,
+                "IN": 5.2,
+                "UA": 4.8
+            },
+            "steamUrl": "https://store.steampowered.com/app/1426210/"
+        },
+        {
+            "appId": "2001120",
+            "colorA": "#ffc81e",
+            "colorB": "#151515",
+            "description": "Embrace mind-blowing moments as you’re pulled deep into the many worlds of Split Fiction, a boundary-pushing co-op adventure.",
+            "genres": [
+                "Action",
+                "Adventure"
+            ],
+            "id": 14,
+            "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/header.jpg?t=1763484567",
+            "images": [
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/5e3f5393e455fad3b5fa3f2fe469d9ad6b519069/ss_5e3f5393e455fad3b5fa3f2fe469d9ad6b519069.1920x1080.jpg?t=1763484567",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/c631eecc779a528b0f5d5eb6c0400f700cc12a79/ss_c631eecc779a528b0f5d5eb6c0400f700cc12a79.1920x1080.jpg?t=1763484567",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/be41de926028f953325b2374fad06b9c8c7abb43/ss_be41de926028f953325b2374fad06b9c8c7abb43.1920x1080.jpg?t=1763484567",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/77070a9b5767e83d8482ab88b6ee7b881734ea8e/ss_77070a9b5767e83d8482ab88b6ee7b881734ea8e.1920x1080.jpg?t=1763484567",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/361876a377c0d42cad396ee08b84d753f28a217c/ss_361876a377c0d42cad396ee08b84d753f28a217c.1920x1080.jpg?t=1763484567",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/eeb30b45cb5f65286d3307b672313781294baed3/ss_eeb30b45cb5f65286d3307b672313781294baed3.1920x1080.jpg?t=1763484567",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/68558ed4d5bcc06d2e46f8fae7e9a3dde23b8170/ss_68558ed4d5bcc06d2e46f8fae7e9a3dde23b8170.1920x1080.jpg?t=1763484567",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/15a4fc0f9c14f8a0389a35e15a358617fcfcc32d/ss_15a4fc0f9c14f8a0389a35e15a358617fcfcc32d.1920x1080.jpg?t=1763484567",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/e68fae81eeef31d9ee97a93ea2a1cbc640dce7b4/ss_e68fae81eeef31d9ee97a93ea2a1cbc640dce7b4.1920x1080.jpg?t=1763484567",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/627b2a6746be0a19c0342751237ebd0f7ed83e01/ss_627b2a6746be0a19c0342751237ebd0f7ed83e01.1920x1080.jpg?t=1763484567"
+            ],
+            "name": "Split Fiction",
+            "oldPrice": 49.99,
+            "price": 1.0,
+            "regionalPrices": {},
+            "releaseDate": "Mar 6, 2025",
+            "requirements": {
+                "pc": {
+                    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS:</strong> 64 bit Windows 10/11<br></li><li><strong>Processor:</strong> Intel Core i5-6600K or AMD Ryzen 5 2600X<br></li><li><strong>Memory:</strong> 16 GB RAM<br></li><li><strong>Graphics:</strong> NVIDIA GeForce GTX 970 - 4GB or Radeon RX 470 - 4GB<br></li><li><strong>DirectX:</strong> Version 12<br></li><li><strong>Network:</strong> Broadband Internet connection<br></li><li><strong>Storage:</strong> 85 GB available space<br></li><li><strong>Additional Notes:</strong> Resolution: 1920x1080 Native FPS: 30 Graphics Settings Preset: Low</li></ul>",
+                    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS:</strong> 64 bit Windows 10/11<br></li><li><strong>Processor:</strong> Intel Core i7-11700k or AMD Ryzen 7 5800X<br></li><li><strong>Memory:</strong> 16 GB RAM<br></li><li><strong>Graphics:</strong> NVIDIA GeForce RTX 3070 - 8GB or AMD Radeon 6700 XT - 12GB<br></li><li><strong>DirectX:</strong> Version 12<br></li><li><strong>Network:</strong> Broadband Internet connection<br></li><li><strong>Storage:</strong> 85 GB available space<br></li><li><strong>Additional Notes:</strong> Resolution: 2560x1440 Native FPS: 60 Graphics Settings Preset: High</li></ul>"
+                }
+            },
+            "screenshots": [
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/5e3f5393e455fad3b5fa3f2fe469d9ad6b519069/ss_5e3f5393e455fad3b5fa3f2fe469d9ad6b519069.1920x1080.jpg?t=1763484567",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/c631eecc779a528b0f5d5eb6c0400f700cc12a79/ss_c631eecc779a528b0f5d5eb6c0400f700cc12a79.1920x1080.jpg?t=1763484567",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/be41de926028f953325b2374fad06b9c8c7abb43/ss_be41de926028f953325b2374fad06b9c8c7abb43.1920x1080.jpg?t=1763484567",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/77070a9b5767e83d8482ab88b6ee7b881734ea8e/ss_77070a9b5767e83d8482ab88b6ee7b881734ea8e.1920x1080.jpg?t=1763484567",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/361876a377c0d42cad396ee08b84d753f28a217c/ss_361876a377c0d42cad396ee08b84d753f28a217c.1920x1080.jpg?t=1763484567",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/eeb30b45cb5f65286d3307b672313781294baed3/ss_eeb30b45cb5f65286d3307b672313781294baed3.1920x1080.jpg?t=1763484567",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/68558ed4d5bcc06d2e46f8fae7e9a3dde23b8170/ss_68558ed4d5bcc06d2e46f8fae7e9a3dde23b8170.1920x1080.jpg?t=1763484567",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/15a4fc0f9c14f8a0389a35e15a358617fcfcc32d/ss_15a4fc0f9c14f8a0389a35e15a358617fcfcc32d.1920x1080.jpg?t=1763484567",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/e68fae81eeef31d9ee97a93ea2a1cbc640dce7b4/ss_e68fae81eeef31d9ee97a93ea2a1cbc640dce7b4.1920x1080.jpg?t=1763484567",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/627b2a6746be0a19c0342751237ebd0f7ed83e01/ss_627b2a6746be0a19c0342751237ebd0f7ed83e01.1920x1080.jpg?t=1763484567"
+            ],
+            "steamAppId": "2001120",
+            "steamCategories": [
+                "Multi-player",
+                "Co-op",
+                "Online Co-op",
+                "Shared/Split Screen Co-op",
+                "Shared/Split Screen",
+                "Cross-Platform Multiplayer",
+                "Steam Achievements",
+                "Full controller support",
+                "Steam Trading Cards",
+                "Captions available",
+                "Camera Comfort",
+                "Color Alternatives",
+                "DualShock Controller Support",
+                "DualSense Controller Support",
+                "Stereo Sound",
+                "Surround Sound",
+                "Steam Cloud",
+                "Remote Play Together",
+                "HDR available",
+                "Family Sharing"
+            ],
+            "steamDbUrl": "https://steamdb.info/app/2001120/",
+            "steamMinPrices": {
+                "EG": 29.99,
+                "IN": 17.74,
+                "UA": 18.77
+            },
+            "steamUrl": "https://store.steampowered.com/app/2001120/"
+        },
+        {
+            "appId": "990080",
+            "colorA": "#ffc81e",
+            "colorB": "#151515",
+            "description": "Hogwarts Legacy is an immersive, open-world action RPG. Now you can take control of the action and be at the center of your own adventure in the wizarding world.",
+            "genres": [
+                "Action",
+                "Adventure",
+                "RPG"
+            ],
+            "id": 15,
+            "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/be2971b1023bccb04f993887d70ef4d2060262cf/header.jpg?t=1790708992",
+            "images": [
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/ss_725bf58485beb4aa37a3a69c1e2baa69bf3e4653.1920x1080.jpg?t=1790708992",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/ss_df93b5e8a183f7232d68be94ae78920a90de1443.1920x1080.jpg?t=1790708992",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/ss_94058497bf0f8fabdde17ee8d59bece609a60663.1920x1080.jpg?t=1790708992",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/ss_8e08976236d29b1897769257ac3c64e9264792a5.1920x1080.jpg?t=1790708992",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/ss_d4930d675af053dc1e61a876a34fc003e85e261f.1920x1080.jpg?t=1790708992"
+            ],
+            "name": "Hogwarts Legacy",
+            "oldPrice": 59.99,
+            "price": 1.0,
+            "regionalPrices": {},
+            "releaseDate": "Feb 10, 2023",
+            "requirements": {
+                "pc": {
+                    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS:</strong> 64-bit Windows 10<br></li><li><strong>Processor:</strong> Intel Core i5-6600 (3.3Ghz) or AMD Ryzen 5 1400 (3.2Ghz)<br></li><li><strong>Memory:</strong> 16 GB RAM<br></li><li><strong>Graphics:</strong> NVIDIA GeForce GTX 960 4GB or AMD Radeon RX 470 4GB<br></li><li><strong>DirectX:</strong> Version 12<br></li><li><strong>Storage:</strong> 85 GB available space<br></li><li><strong>Additional Notes:</strong> SSD (Preferred), HDD (Supported), 720p/30 fps, Low Quality Settings</li></ul>",
+                    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS:</strong> 64-bit Windows 10<br></li><li><strong>Processor:</strong> Intel Core i7-8700 (3.2Ghz) or AMD Ryzen 5 3600 (3.6 Ghz)<br></li><li><strong>Memory:</strong> 16 GB RAM<br></li><li><strong>Graphics:</strong> NVIDIA GeForce 1080 Ti or AMD Radeon RX 5700 XT or INTEL Arc A770<br></li><li><strong>DirectX:</strong> Version 12<br></li><li><strong>Storage:</strong> 85 GB available space<br></li><li><strong>Additional Notes:</strong> SSD, 1080p/60 fps, High Quality Settings</li></ul>"
+                }
+            },
+            "screenshots": [
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/ss_725bf58485beb4aa37a3a69c1e2baa69bf3e4653.1920x1080.jpg?t=1790708992",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/ss_df93b5e8a183f7232d68be94ae78920a90de1443.1920x1080.jpg?t=1790708992",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/ss_94058497bf0f8fabdde17ee8d59bece609a60663.1920x1080.jpg?t=1790708992",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/ss_8e08976236d29b1897769257ac3c64e9264792a5.1920x1080.jpg?t=1790708992",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/ss_d4930d675af053dc1e61a876a34fc003e85e261f.1920x1080.jpg?t=1790708992"
+            ],
+            "steamAppId": "990080",
+            "steamCategories": [
+                "Single-player",
+                "Steam Achievements",
+                "Full controller support",
+                "In-App Purchases",
+                "Adjustable Text Size",
+                "Camera Comfort",
+                "Custom Volume Controls",
+                "Narrated Game Menus",
+                "DualShock Controller Support",
+                "DualSense Controller Support",
+                "Save Anytime",
+                "Stereo Sound",
+                "Surround Sound",
+                "Steam Cloud",
+                "HDR available",
+                "Family Sharing"
+            ],
+            "steamDbUrl": "https://steamdb.info/app/990080/",
+            "steamMinPrices": {
+                "EG": 5.99,
+                "IN": 4.72,
+                "UA": 3.83
+            },
+            "steamUrl": "https://store.steampowered.com/app/990080/"
+        },
+        {
+            "appId": "1659420",
+            "colorA": "#ffc81e",
+            "colorB": "#151515",
+            "description": "Play as Nathan Drake and Chloe Frazer in their own standalone adventures as they confront their pasts and forge their own legacies. This game includes the critically acclaimed single-player stories from both UNCHARTED 4: A Thief’s End and UNCHARTED: The Lost Legacy.",
+            "genres": [
+                "Adventure"
+            ],
+            "id": 16,
+            "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659420/header.jpg?t=1779309472",
+            "images": [
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659420/e59420593825cddd6c5718561b1ffa44d4086f4d/ss_e59420593825cddd6c5718561b1ffa44d4086f4d.1920x1080.jpg?t=1779309472",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659420/1bb804eb1e1ac1b23840c977586c8f9c2c0393a8/ss_1bb804eb1e1ac1b23840c977586c8f9c2c0393a8.1920x1080.jpg?t=1779309472",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659420/074469c3a7070c2a821ae984705276028ebf34c2/ss_074469c3a7070c2a821ae984705276028ebf34c2.1920x1080.jpg?t=1779309472",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659420/f2571b7c3de0eaffdee86191b70840c958cc1354/ss_f2571b7c3de0eaffdee86191b70840c958cc1354.1920x1080.jpg?t=1779309472",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659420/2bf8a52b2f2e9915e5042182f7c389d2d1ceff8e/ss_2bf8a52b2f2e9915e5042182f7c389d2d1ceff8e.1920x1080.jpg?t=1779309472",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659420/1edd0d038f7fc754dcd276b7435f2c1f97b3cba0/ss_1edd0d038f7fc754dcd276b7435f2c1f97b3cba0.1920x1080.jpg?t=1779309472",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659420/98081b56abb5e412b1e9abe067c5de6168f96a52/ss_98081b56abb5e412b1e9abe067c5de6168f96a52.1920x1080.jpg?t=1779309472",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659420/d3ca24ff88e3abf12508d495eb381e60f3eb540c/ss_d3ca24ff88e3abf12508d495eb381e60f3eb540c.1920x1080.jpg?t=1779309472",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659420/4157198da22187af40dcc8815e8dcee06b0a31e3/ss_4157198da22187af40dcc8815e8dcee06b0a31e3.1920x1080.jpg?t=1779309472",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659420/ss_417913fbee123c5e35718ebef63bc8a6ce435adf.1920x1080.jpg?t=1779309472",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659420/ss_a1816dd536122dd740043c2b9440136503904215.1920x1080.jpg?t=1779309472",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659420/ss_e570e5f369ff6cd0471f80d99f5a86c3b03a2285.1920x1080.jpg?t=1779309472",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659420/ss_b171bf276c5f6edb99ca96be0912b64b9136c2ad.1920x1080.jpg?t=1779309472",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659420/ss_af9770abac008e4b94565082f4312c51488d3c90.1920x1080.jpg?t=1779309472",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659420/ss_5cb662759eabcff8c1a69e0339282cadc62cbc23.1920x1080.jpg?t=1779309472",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659420/ss_2388ce4647c02da56a301f4a36f32d4e7f40e50c.1920x1080.jpg?t=1779309472",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659420/ss_96f1667fe0492ec641a726f6ebc25cc401062759.1920x1080.jpg?t=1779309472",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659420/ss_a2f6322488a915ad00af9a724936d7ca3868f1fd.1920x1080.jpg?t=1779309472",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659420/ss_fc6b83b8404e5413c81befac910895fa95b79c0d.1920x1080.jpg?t=1779309472",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659420/ss_a623a4cfbbfbe3448799ac17675f5bdb09654a1d.1920x1080.jpg?t=1779309472",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659420/ss_600b77114f9037fb4a50da3960fd456d3597b015.1920x1080.jpg?t=1779309472",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659420/ss_2e80708833b1f5011cfbb1352d40fca3e1fa9dd7.1920x1080.jpg?t=1779309472",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659420/ss_452f412782a0f53a0986d751d4a365a469d2e07c.1920x1080.jpg?t=1779309472"
+            ],
+            "name": "UNCHARTED™: Legacy of Thieves Collection",
+            "oldPrice": 49.99,
+            "price": 1.0,
+            "regionalPrices": {},
+            "releaseDate": "Oct 19, 2022",
+            "requirements": {
+                "pc": {
+                    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li><strong>OS:</strong> Windows 10 64-bit<br></li><li><strong>Processor:</strong> Intel i5-4430, AMD Ryzen 3 1200<br></li><li><strong>Memory:</strong> 8 GB RAM<br></li><li><strong>Graphics:</strong> NVIDIA GTX 960 (4 GB), AMD R9 290X (4 GB)<br></li><li><strong>DirectX:</strong> Version 12<br></li><li><strong>Storage:</strong> 126 GB available space</li></ul>",
+                    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li><strong>OS:</strong> Windows 10 64-bit<br></li><li><strong>Processor:</strong> Intel i7-4770, AMD Ryzen 5 1500X<br></li><li><strong>Memory:</strong> 16 GB RAM<br></li><li><strong>Graphics:</strong> NVIDIA GTX 1060 (6 GB), AMD RX 570 (4 GB)<br></li><li><strong>DirectX:</strong> Version 12<br></li><li><strong>Storage:</strong> 126 GB available space</li></ul>"
+                }
+            },
+            "screenshots": [
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659420/e59420593825cddd6c5718561b1ffa44d4086f4d/ss_e59420593825cddd6c5718561b1ffa44d4086f4d.1920x1080.jpg?t=1779309472",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659420/1bb804eb1e1ac1b23840c977586c8f9c2c0393a8/ss_1bb804eb1e1ac1b23840c977586c8f9c2c0393a8.1920x1080.jpg?t=1779309472",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659420/074469c3a7070c2a821ae984705276028ebf34c2/ss_074469c3a7070c2a821ae984705276028ebf34c2.1920x1080.jpg?t=1779309472",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659420/f2571b7c3de0eaffdee86191b70840c958cc1354/ss_f2571b7c3de0eaffdee86191b70840c958cc1354.1920x1080.jpg?t=1779309472",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659420/2bf8a52b2f2e9915e5042182f7c389d2d1ceff8e/ss_2bf8a52b2f2e9915e5042182f7c389d2d1ceff8e.1920x1080.jpg?t=1779309472",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659420/1edd0d038f7fc754dcd276b7435f2c1f97b3cba0/ss_1edd0d038f7fc754dcd276b7435f2c1f97b3cba0.1920x1080.jpg?t=1779309472",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659420/98081b56abb5e412b1e9abe067c5de6168f96a52/ss_98081b56abb5e412b1e9abe067c5de6168f96a52.1920x1080.jpg?t=1779309472",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659420/d3ca24ff88e3abf12508d495eb381e60f3eb540c/ss_d3ca24ff88e3abf12508d495eb381e60f3eb540c.1920x1080.jpg?t=1779309472",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659420/4157198da22187af40dcc8815e8dcee06b0a31e3/ss_4157198da22187af40dcc8815e8dcee06b0a31e3.1920x1080.jpg?t=1779309472",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659420/ss_417913fbee123c5e35718ebef63bc8a6ce435adf.1920x1080.jpg?t=1779309472",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659420/ss_a1816dd536122dd740043c2b9440136503904215.1920x1080.jpg?t=1779309472",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659420/ss_e570e5f369ff6cd0471f80d99f5a86c3b03a2285.1920x1080.jpg?t=1779309472",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659420/ss_b171bf276c5f6edb99ca96be0912b64b9136c2ad.1920x1080.jpg?t=1779309472",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659420/ss_af9770abac008e4b94565082f4312c51488d3c90.1920x1080.jpg?t=1779309472",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659420/ss_5cb662759eabcff8c1a69e0339282cadc62cbc23.1920x1080.jpg?t=1779309472",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659420/ss_2388ce4647c02da56a301f4a36f32d4e7f40e50c.1920x1080.jpg?t=1779309472",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659420/ss_96f1667fe0492ec641a726f6ebc25cc401062759.1920x1080.jpg?t=1779309472",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659420/ss_a2f6322488a915ad00af9a724936d7ca3868f1fd.1920x1080.jpg?t=1779309472",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659420/ss_fc6b83b8404e5413c81befac910895fa95b79c0d.1920x1080.jpg?t=1779309472",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659420/ss_a623a4cfbbfbe3448799ac17675f5bdb09654a1d.1920x1080.jpg?t=1779309472",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659420/ss_600b77114f9037fb4a50da3960fd456d3597b015.1920x1080.jpg?t=1779309472",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659420/ss_2e80708833b1f5011cfbb1352d40fca3e1fa9dd7.1920x1080.jpg?t=1779309472",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1659420/ss_452f412782a0f53a0986d751d4a365a469d2e07c.1920x1080.jpg?t=1779309472"
+            ],
+            "steamAppId": "1659420",
+            "steamCategories": [
+                "Single-player",
+                "Steam Achievements",
+                "Full controller support",
+                "Custom Volume Controls",
+                "Adjustable Difficulty",
+                "Gamepad Recommended",
+                "DualShock Controller Support",
+                "DualSense Controller Support",
+                "Save Anytime",
+                "Steam Input API Support",
+                "Stereo Sound",
+                "Surround Sound",
+                "Steam Cloud",
+                "Remote Play on TV",
+                "Family Sharing"
+            ],
+            "steamDbUrl": "https://steamdb.info/app/1659420/",
+            "steamMinPrices": {
+                "EG": 16.49,
+                "IN": 12.88,
+                "UA": 11.9
+            },
+            "steamUrl": "https://store.steampowered.com/app/1659420/"
+        },
+        {
+            "appId": "1030840",
+            "colorA": "#ffc81e",
+            "colorB": "#151515",
+            "description": "An inadvertent brush with the mob thrusts cabdriver Tommy Angelo into the world of organized crime. Initially uneasy about falling in with the Salieri family, the rewards become too big to ignore.",
+            "genres": [
+                "Action",
+                "Adventure"
+            ],
+            "id": 17,
+            "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030840/header.jpg?t=1786727529",
+            "images": [
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030840/ss_f531c551d9794deafc1e45421b70e8d4c254aaca.1920x1080.jpg?t=1786727529",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030840/ss_c767fdc53c38f3a33214d27157aff6025bf38e58.1920x1080.jpg?t=1786727529",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030840/ss_53523304d2d0f9846c9c27059334629e8a83144e.1920x1080.jpg?t=1786727529",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030840/ss_010d8fc827531edf76010106acb78a75188db373.1920x1080.jpg?t=1786727529",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030840/ss_b78562d5fd27b42dc22b49c03c4d0bb5c0a2f043.1920x1080.jpg?t=1786727529",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030840/ss_26c3a97744cc90ee306b367ebd941146057c5893.1920x1080.jpg?t=1786727529",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030840/ss_a542b5e16973c6681192977fb0942e3dfe5b21de.1920x1080.jpg?t=1786727529",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030840/ss_1fbee8b68da144230bb462c48cd4a6e99d5416c4.1920x1080.jpg?t=1786727529",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030840/ss_7a147e0dd092400229c6c1fd513625a62ae9a4eb.1920x1080.jpg?t=1786727529"
+            ],
+            "name": "Mafia: Definitive Edition",
+            "oldPrice": 39.99,
+            "price": 1.0,
+            "regionalPrices": {},
+            "releaseDate": "Sep 24, 2020",
+            "requirements": {
+                "pc": {
+                    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS:</strong> Windows 10 64-bit<br></li><li><strong>Processor:</strong> Intel Core-i5 2550K 3.4GHz / AMD FX 8120 3.1 GHz<br></li><li><strong>Memory:</strong> 6 GB RAM<br></li><li><strong>Graphics:</strong> NVIDIA GeForce GTX 660 / AMD Radeon HD 7870<br></li><li><strong>DirectX:</strong> Version 11<br></li><li><strong>Storage:</strong> 50 GB available space<br></li><li><strong>Sound Card:</strong> DirectX Compatible</li></ul>",
+                    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS:</strong> Windows 10 64-bit<br></li><li><strong>Processor:</strong> Intel Core-i7 3770 3.4GHz / AMD FX-8350 4.2GHz<br></li><li><strong>Memory:</strong> 16 GB RAM<br></li><li><strong>Graphics:</strong> NVIDIA GeForce GTX 1080 / AMD Radeon RX 5700<br></li><li><strong>DirectX:</strong> Version 11<br></li><li><strong>Storage:</strong> 50 GB available space<br></li><li><strong>Sound Card:</strong> DirectX Compatible</li></ul>"
+                }
+            },
+            "screenshots": [
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030840/ss_f531c551d9794deafc1e45421b70e8d4c254aaca.1920x1080.jpg?t=1786727529",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030840/ss_c767fdc53c38f3a33214d27157aff6025bf38e58.1920x1080.jpg?t=1786727529",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030840/ss_53523304d2d0f9846c9c27059334629e8a83144e.1920x1080.jpg?t=1786727529",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030840/ss_010d8fc827531edf76010106acb78a75188db373.1920x1080.jpg?t=1786727529",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030840/ss_b78562d5fd27b42dc22b49c03c4d0bb5c0a2f043.1920x1080.jpg?t=1786727529",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030840/ss_26c3a97744cc90ee306b367ebd941146057c5893.1920x1080.jpg?t=1786727529",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030840/ss_a542b5e16973c6681192977fb0942e3dfe5b21de.1920x1080.jpg?t=1786727529",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030840/ss_1fbee8b68da144230bb462c48cd4a6e99d5416c4.1920x1080.jpg?t=1786727529",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030840/ss_7a147e0dd092400229c6c1fd513625a62ae9a4eb.1920x1080.jpg?t=1786727529"
+            ],
+            "steamAppId": "1030840",
+            "steamCategories": [
+                "Single-player",
+                "Steam Achievements",
+                "Full controller support",
+                "Steam Trading Cards",
+                "Steam Cloud",
+                "Remote Play on Tablet",
+                "Family Sharing"
+            ],
+            "steamDbUrl": "https://steamdb.info/app/1030840/",
+            "steamMinPrices": {
+                "EG": 7.99,
+                "IN": 5.2,
+                "UA": 5.76
+            },
+            "steamUrl": "https://store.steampowered.com/app/1030840/"
+        },
+        {
+            "appId": "1030830",
+            "colorA": "#ffc81e",
+            "colorB": "#151515",
+            "description": "War hero Vito Scaletta becomes entangled with the mob in hopes of paying his father’s debts. Vito works to prove himself, climbing the family ladder with crimes of larger reward and consequence.",
+            "genres": [
+                "Action",
+                "Adventure"
+            ],
+            "id": 18,
+            "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030830/header.jpg?t=1795032851",
+            "images": [
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030830/ss_d29c8180a12271dd692e5601af95a82c0e016b98.1920x1080.jpg?t=1795032851",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030830/ss_f6d60fcb54fce33e1365861d472508a7f6350d2a.1920x1080.jpg?t=1795032851",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030830/ss_dc2a279273bd3f92401bda589e3220f119c40dcb.1920x1080.jpg?t=1795032851",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030830/ss_d95de409e6b7e123348e1c9fc42277232901e613.1920x1080.jpg?t=1795032851",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030830/ss_3422719dda375300922c14a8493235fc95beeed3.1920x1080.jpg?t=1795032851",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030830/ss_92384374adf9b8ed2eae7c7573b12ea60da451c6.1920x1080.jpg?t=1795032851",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030830/ss_c18ea0d14b27145f8550d5a8963cf9cc7f23812f.1920x1080.jpg?t=1795032851",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030830/ss_7bd7a6afa135b6149afe79497475db12e8769557.1920x1080.jpg?t=1795032851",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030830/ss_baeeec8c3efb5a55952df81549b52ebb7c123d81.1920x1080.jpg?t=1795032851",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030830/ss_980e43454778a0657323f4fe292b806516674e53.1920x1080.jpg?t=1795032851"
+            ],
+            "name": "Mafia II: Definitive Edition",
+            "oldPrice": 29.99,
+            "price": 1.0,
+            "regionalPrices": {},
+            "releaseDate": "May 19, 2020",
+            "requirements": {
+                "pc": {
+                    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS *:</strong> Windows 8.1 64-bit<br></li><li><strong>Processor:</strong> Intel i5-2500K or AMD FX-8120<br></li><li><strong>Memory:</strong> 6 GB RAM<br></li><li><strong>Graphics:</strong> 2GB NVIDIA GeForce GTX 660 or 2GB AMD Radeon HD7870<br></li><li><strong>Storage:</strong> 50 GB available space<br></li><li><strong>Sound Card:</strong> DirectX Compatible</li></ul>",
+                    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS *:</strong> Windows 8.1 64-bit<br></li><li><strong>Processor:</strong> Intel i7-3770 or AMD FX 8350<br></li><li><strong>Memory:</strong> 8 GB RAM<br></li><li><strong>Graphics:</strong> 4GB NVIDIA GeForce GTX 780 or 4GB AMD Radeon R9 290X<br></li><li><strong>Storage:</strong> 50 GB available space<br></li><li><strong>Sound Card:</strong> DirectX Compatible</li></ul>"
+                }
+            },
+            "screenshots": [
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030830/ss_d29c8180a12271dd692e5601af95a82c0e016b98.1920x1080.jpg?t=1795032851",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030830/ss_f6d60fcb54fce33e1365861d472508a7f6350d2a.1920x1080.jpg?t=1795032851",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030830/ss_dc2a279273bd3f92401bda589e3220f119c40dcb.1920x1080.jpg?t=1795032851",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030830/ss_d95de409e6b7e123348e1c9fc42277232901e613.1920x1080.jpg?t=1795032851",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030830/ss_3422719dda375300922c14a8493235fc95beeed3.1920x1080.jpg?t=1795032851",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030830/ss_92384374adf9b8ed2eae7c7573b12ea60da451c6.1920x1080.jpg?t=1795032851",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030830/ss_c18ea0d14b27145f8550d5a8963cf9cc7f23812f.1920x1080.jpg?t=1795032851",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030830/ss_7bd7a6afa135b6149afe79497475db12e8769557.1920x1080.jpg?t=1795032851",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030830/ss_baeeec8c3efb5a55952df81549b52ebb7c123d81.1920x1080.jpg?t=1795032851",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030830/ss_980e43454778a0657323f4fe292b806516674e53.1920x1080.jpg?t=1795032851"
+            ],
+            "steamAppId": "1030830",
+            "steamCategories": [
+                "Single-player",
+                "Steam Achievements",
+                "Full controller support",
+                "Steam Trading Cards",
+                "Family Sharing"
+            ],
+            "steamDbUrl": "https://steamdb.info/app/1030830/",
+            "steamMinPrices": {
+                "EG": 29.99,
+                "IN": 20.11,
+                "UA": 22.87
+            },
+            "steamUrl": "https://store.steampowered.com/app/1030830/"
+        },
+        {
+            "appId": "360430",
+            "colorA": "#ffc81e",
+            "colorB": "#151515",
+            "description": "After Lincoln Clay's surrogate family, the black mob, is betrayed and killed by the Italian Mafia, Lincoln builds a new family and blazes a path of revenge through the Mafioso responsible.",
+            "genres": [
+                "Action",
+                "Adventure"
+            ],
+            "id": 19,
+            "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360430/header.jpg?t=1792623822",
+            "images": [
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360430/ss_46e353b74657a90375e889012bc8eeb35801fccb.1920x1080.jpg?t=1792623822",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360430/ss_9b5f6a18f85256b0fd0d5f8409fb370c0ae0ce97.1920x1080.jpg?t=1792623822",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360430/ss_a3c5c2362a170ba13b6401eaa843c73595642a3f.1920x1080.jpg?t=1792623822",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360430/ss_df50cfd5e9e082bd472af7dd84790ec9374fee3d.1920x1080.jpg?t=1792623822",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360430/ss_b144e147aeb9e5a2c53d054fc05066e4182fc68b.1920x1080.jpg?t=1792623822",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360430/ss_ca90f4dd0ea6a3ee87518bce4958b05be9ad528e.1920x1080.jpg?t=1792623822",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360430/ss_bc9dd57c1826e4f0348e454eb155850cf33844b9.1920x1080.jpg?t=1792623822",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360430/ss_d97302211124ed725a2c7c5f2e1c0e44568850c9.1920x1080.jpg?t=1792623822",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360430/ss_995dc2aba23dc5dc5a8411013863787f1dca1dd3.1920x1080.jpg?t=1792623822",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360430/ss_9e8645ef6823eea00247ee8886f38743be55ff2c.1920x1080.jpg?t=1792623822",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360430/ss_79a7893ab3a58f8d2e7028482810d092ac320718.1920x1080.jpg?t=1792623822",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360430/ss_ceaaa39640fb02e7949568432b0157a3a4280125.1920x1080.jpg?t=1792623822",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360430/ss_9703339bcb7337d897c3db1db1e33051b72b1c46.1920x1080.jpg?t=1792623822",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360430/ss_19c329477ebf64b4b39ef9dda2768aab7fbe56e3.1920x1080.jpg?t=1792623822",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360430/ss_55806ffe3caa46af83e2665aef84ba685f877014.1920x1080.jpg?t=1792623822",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360430/ss_960df5ae3b2df1477105a3a0f7b81c5e5d33b458.1920x1080.jpg?t=1792623822",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360430/ss_09139ab7db5d809dd3d4ecff21b034db1d39eca7.1920x1080.jpg?t=1792623822",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360430/ss_a14dad2459eea3a46390ed1d963b4a291ea60bed.1920x1080.jpg?t=1792623822",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360430/ss_b94ae5618c3f0112bb178bc97941e5fcdd0158eb.1920x1080.jpg?t=1792623822",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360430/ss_2b814f2331a9a5fa35a4a8a90e83d8366952c4a5.1920x1080.jpg?t=1792623822",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360430/ss_0e69751604b920c1cb3e75b1835c428086eb3b5b.1920x1080.jpg?t=1792623822",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360430/ss_5b51d533d6e270d41ccb65d4bed3d5126944d56c.1920x1080.jpg?t=1792623822",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360430/ss_9dfb17389a586cb03b807f38fd294d7e3745c332.1920x1080.jpg?t=1792623822",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360430/ss_4747fb9e9e634cae3d394c16b72a6c1ef840cef8.1920x1080.jpg?t=1792623822"
+            ],
+            "name": "Mafia III: Definitive Edition",
+            "oldPrice": 29.99,
+            "price": 1.0,
+            "regionalPrices": {},
+            "releaseDate": "May 19, 2020",
+            "requirements": {
+                "pc": {
+                    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS *:</strong> Windows 7 64-bit<br></li><li><strong>Processor:</strong> Intel I5-2500K, AMD FX-8120<br></li><li><strong>Memory:</strong> 6 GB RAM<br></li><li><strong>Graphics:</strong> 2GB of Video Memory &amp; NVIDIA GeForce GTX 660, AMD Radeon HD7870<br></li><li><strong>Storage:</strong> 50 GB available space<br></li><li><strong>Sound Card:</strong> DirectX Compliant Sound card<br></li><li><strong>Additional Notes:</strong> Windows 8.1 users may need additional Windows Update files: Please Click here for information</li></ul>",
+                    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS *:</strong> Windows 7 64-bit<br></li><li><strong>Processor:</strong> Intel I7-3770, AMD FX 8350 4.0 Ghz<br></li><li><strong>Memory:</strong> 8 GB RAM<br></li><li><strong>Graphics:</strong> 4GB of Video Memory &amp; NVIDIA Geforce GTX 780 or GeForce GTX 1060, AMD Radeon R9 290X<br></li><li><strong>Storage:</strong> 50 GB available space<br></li><li><strong>Sound Card:</strong> DirectX Compliant Sound card</li></ul>"
+                }
+            },
+            "screenshots": [
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360430/ss_46e353b74657a90375e889012bc8eeb35801fccb.1920x1080.jpg?t=1792623822",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360430/ss_9b5f6a18f85256b0fd0d5f8409fb370c0ae0ce97.1920x1080.jpg?t=1792623822",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360430/ss_a3c5c2362a170ba13b6401eaa843c73595642a3f.1920x1080.jpg?t=1792623822",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360430/ss_df50cfd5e9e082bd472af7dd84790ec9374fee3d.1920x1080.jpg?t=1792623822",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360430/ss_b144e147aeb9e5a2c53d054fc05066e4182fc68b.1920x1080.jpg?t=1792623822",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360430/ss_ca90f4dd0ea6a3ee87518bce4958b05be9ad528e.1920x1080.jpg?t=1792623822",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360430/ss_bc9dd57c1826e4f0348e454eb155850cf33844b9.1920x1080.jpg?t=1792623822",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360430/ss_d97302211124ed725a2c7c5f2e1c0e44568850c9.1920x1080.jpg?t=1792623822",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360430/ss_995dc2aba23dc5dc5a8411013863787f1dca1dd3.1920x1080.jpg?t=1792623822",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360430/ss_9e8645ef6823eea00247ee8886f38743be55ff2c.1920x1080.jpg?t=1792623822",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360430/ss_79a7893ab3a58f8d2e7028482810d092ac320718.1920x1080.jpg?t=1792623822",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360430/ss_ceaaa39640fb02e7949568432b0157a3a4280125.1920x1080.jpg?t=1792623822",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360430/ss_9703339bcb7337d897c3db1db1e33051b72b1c46.1920x1080.jpg?t=1792623822",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360430/ss_19c329477ebf64b4b39ef9dda2768aab7fbe56e3.1920x1080.jpg?t=1792623822",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360430/ss_55806ffe3caa46af83e2665aef84ba685f877014.1920x1080.jpg?t=1792623822",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360430/ss_960df5ae3b2df1477105a3a0f7b81c5e5d33b458.1920x1080.jpg?t=1792623822",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360430/ss_09139ab7db5d809dd3d4ecff21b034db1d39eca7.1920x1080.jpg?t=1792623822",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360430/ss_a14dad2459eea3a46390ed1d963b4a291ea60bed.1920x1080.jpg?t=1792623822",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360430/ss_b94ae5618c3f0112bb178bc97941e5fcdd0158eb.1920x1080.jpg?t=1792623822",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360430/ss_2b814f2331a9a5fa35a4a8a90e83d8366952c4a5.1920x1080.jpg?t=1792623822",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360430/ss_0e69751604b920c1cb3e75b1835c428086eb3b5b.1920x1080.jpg?t=1792623822",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360430/ss_5b51d533d6e270d41ccb65d4bed3d5126944d56c.1920x1080.jpg?t=1792623822",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360430/ss_9dfb17389a586cb03b807f38fd294d7e3745c332.1920x1080.jpg?t=1792623822",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360430/ss_4747fb9e9e634cae3d394c16b72a6c1ef840cef8.1920x1080.jpg?t=1792623822"
+            ],
+            "steamAppId": "360430",
+            "steamCategories": [
+                "Single-player",
+                "Steam Achievements",
+                "Full controller support",
+                "Steam Trading Cards",
+                "Steam Cloud",
+                "Remote Play on Tablet",
+                "Remote Play on TV",
+                "Family Sharing"
+            ],
+            "steamDbUrl": "https://steamdb.info/app/360430/",
+            "steamMinPrices": {
+                "EG": 5.99,
+                "IN": 4.01,
+                "UA": 4.55
+            },
+            "steamUrl": "https://store.steampowered.com/app/360430/"
+        },
+        {
+            "appId": "1259420",
+            "colorA": "#ffc81e",
+            "colorB": "#151515",
+            "description": "Ride and fight into a deadly, post pandemic America. Play as Deacon St. John, a drifter and bounty hunter who rides the broken road, fighting to survive while searching for a reason to live in this open-world action-adventure game.",
+            "genres": [
+                "Action",
+                "Adventure"
+            ],
+            "id": 20,
+            "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1259420/header.jpg?t=1750947718",
+            "images": [
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1259420/ss_8d958e566d5315463d099b21eae729d0f462caad.1920x1080.jpg?t=1750947718",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1259420/ss_4a1a39d5559909424ed36414070477a96c91e92c.1920x1080.jpg?t=1750947718",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1259420/ss_364f3048399fcb95df5e878c708c94e934cd53d4.1920x1080.jpg?t=1750947718",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1259420/ss_80bbb5ea187cc422012f7a84e694f20f87a26862.1920x1080.jpg?t=1750947718",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1259420/ss_a947f551335679fbffcbe64a3ffcb939429ed533.1920x1080.jpg?t=1750947718",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1259420/ss_e7254729cc5f28ac6fc9622209812705b782fbb9.1920x1080.jpg?t=1750947718",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1259420/ss_124b3bf5c5cf3ebcd153db7ce4e08d04c2ac950c.1920x1080.jpg?t=1750947718",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1259420/ss_a5e5074c29e427c96fcb73118111e1806b77b4e0.1920x1080.jpg?t=1750947718",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1259420/ss_5f3029e6beb9b5662f9d5599407f359c69486e90.1920x1080.jpg?t=1750947718",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1259420/ss_843983586becf445a10b6a181c29e71fbefd4b32.1920x1080.jpg?t=1750947718",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1259420/ss_a33f0f74faa1781f9d91f1d1d996c2f474cebd23.1920x1080.jpg?t=1750947718",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1259420/ss_0aad6c9a76a9e22cc1b62daca2efb6f53e4a875a.1920x1080.jpg?t=1750947718",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1259420/ss_7b63c1b0d9bd6e3951a1358f374ecd473e0f10b0.1920x1080.jpg?t=1750947718",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1259420/ss_51bba26ea4b2e6db912e722198f8349c51df5f49.1920x1080.jpg?t=1750947718"
+            ],
+            "name": "Days Gone",
+            "oldPrice": 39.99,
+            "price": 1.0,
+            "regionalPrices": {},
+            "releaseDate": "May 17, 2021",
+            "requirements": {
+                "pc": {
+                    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS:</strong> Windows 10 64-bits<br></li><li><strong>Processor:</strong> Intel Core i5-2500K@3.3GHz or AMD FX 6300@3.5GHz<br></li><li><strong>Memory:</strong> 8 GB RAM<br></li><li><strong>Graphics:</strong> Nvidia GeForce GTX 780 (3 GB) or AMD Radeon R9 290 (4 GB)<br></li><li><strong>DirectX:</strong> Version 11<br></li><li><strong>Storage:</strong> 70 GB available space<br></li><li><strong>Additional Notes:</strong> Though not required, SSD for storage and 16 GB of memory is recommended</li></ul>",
+                    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS:</strong> Windows 10 64-bits<br></li><li><strong>Processor:</strong> Intel Core i7-4770K@3.5GHz or Ryzen 5 1500X@3.5GHz<br></li><li><strong>Memory:</strong> 16 GB RAM<br></li><li><strong>Graphics:</strong> Nvidia GeForce GTX 1060 (6 GB) or AMD Radeon RX 580 (8 GB)<br></li><li><strong>DirectX:</strong> Version 11<br></li><li><strong>Storage:</strong> 70 GB available space<br></li><li><strong>Additional Notes:</strong> Though not required, SSD for storage is recommended</li></ul>"
+                }
+            },
+            "screenshots": [
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1259420/ss_8d958e566d5315463d099b21eae729d0f462caad.1920x1080.jpg?t=1750947718",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1259420/ss_4a1a39d5559909424ed36414070477a96c91e92c.1920x1080.jpg?t=1750947718",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1259420/ss_364f3048399fcb95df5e878c708c94e934cd53d4.1920x1080.jpg?t=1750947718",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1259420/ss_80bbb5ea187cc422012f7a84e694f20f87a26862.1920x1080.jpg?t=1750947718",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1259420/ss_a947f551335679fbffcbe64a3ffcb939429ed533.1920x1080.jpg?t=1750947718",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1259420/ss_e7254729cc5f28ac6fc9622209812705b782fbb9.1920x1080.jpg?t=1750947718",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1259420/ss_124b3bf5c5cf3ebcd153db7ce4e08d04c2ac950c.1920x1080.jpg?t=1750947718",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1259420/ss_a5e5074c29e427c96fcb73118111e1806b77b4e0.1920x1080.jpg?t=1750947718",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1259420/ss_5f3029e6beb9b5662f9d5599407f359c69486e90.1920x1080.jpg?t=1750947718",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1259420/ss_843983586becf445a10b6a181c29e71fbefd4b32.1920x1080.jpg?t=1750947718",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1259420/ss_a33f0f74faa1781f9d91f1d1d996c2f474cebd23.1920x1080.jpg?t=1750947718",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1259420/ss_0aad6c9a76a9e22cc1b62daca2efb6f53e4a875a.1920x1080.jpg?t=1750947718",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1259420/ss_7b63c1b0d9bd6e3951a1358f374ecd473e0f10b0.1920x1080.jpg?t=1750947718",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1259420/ss_51bba26ea4b2e6db912e722198f8349c51df5f49.1920x1080.jpg?t=1750947718"
+            ],
+            "steamAppId": "1259420",
+            "steamCategories": [
+                "Single-player",
+                "Steam Achievements",
+                "Full controller support",
+                "Adjustable Text Size",
+                "Camera Comfort",
+                "Color Alternatives",
+                "Custom Volume Controls",
+                "Adjustable Difficulty",
+                "Gamepad Recommended",
+                "Narrated Game Menus",
+                "Playable without Timed Input",
+                "DualShock Controller Support",
+                "DualSense Controller Support",
+                "Save Anytime",
+                "Steam Input API Support",
+                "Stereo Sound",
+                "Subtitle Options",
+                "Surround Sound",
+                "Steam Cloud",
+                "Family Sharing"
+            ],
+            "steamDbUrl": "https://steamdb.info/app/1259420/",
+            "steamMinPrices": {
+                "EG": 13.19,
+                "IN": 9.75,
+                "UA": 9.52
+            },
+            "steamUrl": "https://store.steampowered.com/app/1259420/"
+        },
+        {
+            "appId": "1422450",
+            "colorA": "#ffc81e",
+            "colorB": "#151515",
+            "description": "Deadlock is a multiplayer game in early development.",
+            "genres": [
+                "Action"
+            ],
+            "hidden": false,
+            "id": 21,
+            "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1422450/aa249c5e8cc8f90941bd1dbdc311773cd1afe065/header.jpg?t=1790716179",
+            "images": [
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1422450/fa25560cf85debe669f5d4acd76cf81b0943019b/ss_fa25560cf85debe669f5d4acd76cf81b0943019b.1920x1080.jpg?t=1790716179",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1422450/1a5a68e51d6aff5e2910410f84854c4c39af68cc/ss_1a5a68e51d6aff5e2910410f84854c4c39af68cc.1920x1080.jpg?t=1790716179",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1422450/52159118573367c304c43fc9ed85588c0c518a19/ss_52159118573367c304c43fc9ed85588c0c518a19.1920x1080.jpg?t=1790716179",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1422450/ac02851ede518092df55746dbc98a199c91d7411/ss_ac02851ede518092df55746dbc98a199c91d7411.1920x1080.jpg?t=1790716179",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1422450/caaf254176430d69244b99e565d3d56559f1743b/ss_caaf254176430d69244b99e565d3d56559f1743b.1920x1080.jpg?t=1790716179"
+            ],
+            "name": "Deadlock",
+            "oldPrice": 2.0,
+            "price": 1.0,
+            "regionalPrices": {},
+            "releaseDate": "To be announced",
+            "requirements": {
+                "pc": {
+                    "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS:</strong> TBD<br></li><li><strong>Processor:</strong> TBD<br></li><li><strong>Graphics:</strong> TBD<br></li><li><strong>Sound Card:</strong> TBD</li></ul>",
+                    "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system</li></ul>"
+                }
+            },
+            "screenshots": [
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1422450/fa25560cf85debe669f5d4acd76cf81b0943019b/ss_fa25560cf85debe669f5d4acd76cf81b0943019b.1920x1080.jpg?t=1790716179",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1422450/1a5a68e51d6aff5e2910410f84854c4c39af68cc/ss_1a5a68e51d6aff5e2910410f84854c4c39af68cc.1920x1080.jpg?t=1790716179",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1422450/52159118573367c304c43fc9ed85588c0c518a19/ss_52159118573367c304c43fc9ed85588c0c518a19.1920x1080.jpg?t=1790716179",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1422450/ac02851ede518092df55746dbc98a199c91d7411/ss_ac02851ede518092df55746dbc98a199c91d7411.1920x1080.jpg?t=1790716179",
+                "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1422450/caaf254176430d69244b99e565d3d56559f1743b/ss_caaf254176430d69244b99e565d3d56559f1743b.1920x1080.jpg?t=1790716179"
+            ],
+            "steamAppId": "1422450",
+            "steamCategories": [
+                "Multi-player"
+            ],
+            "steamDbUrl": "https://steamdb.info/app/1422450/",
+            "steamMinPrices": {},
+            "steamUrl": "https://store.steampowered.com/app/1422450/"
+        }
+    ]
+}

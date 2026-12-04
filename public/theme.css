@@ -1,0 +1,163 @@
+
+/* SHADOW MARK STORE — unified theme system */
+:root {
+  color-scheme: dark;
+  --sm-page: #090a0d;
+  --sm-surface: #14171d;
+  --sm-surface-2: #1b2028;
+  --sm-surface-3: #222a35;
+  --sm-ink: #f3f5f8;
+  --sm-muted: #a7b0bd;
+  --sm-line: #343d49;
+  --sm-field: #10141a;
+  --sm-accent: #ffc928;
+  --sm-accent-ink: #17130a;
+  --sm-shadow: 0 12px 34px rgba(0,0,0,.22);
+}
+:root[data-sm-theme="light"] {
+  color-scheme: light;
+  --sm-page: #f3f5f8;
+  --sm-surface: #ffffff;
+  --sm-surface-2: #f8fafc;
+  --sm-surface-3: #edf1f6;
+  --sm-ink: #182230;
+  --sm-muted: #596779;
+  --sm-line: #d9e0e8;
+  --sm-field: #ffffff;
+  --sm-accent: #e8ad00;
+  --sm-accent-ink: #17130a;
+  --sm-shadow: 0 10px 28px rgba(25,40,60,.08);
+}
+html { color-scheme: dark; }
+html[data-sm-theme="light"] { color-scheme: light; }
+html, body { background-color: var(--sm-page); color: var(--sm-ink); }
+body { transition: background-color .18s ease, color .18s ease; }
+html[data-sm-theme="light"] body {
+  background-color: var(--sm-page) !important;
+  background-image: none !important;
+  color: var(--sm-ink) !important;
+}
+html[data-sm-theme="light"] header,
+html[data-sm-theme="light"] .top,
+html[data-sm-theme="light"] .bar,
+html[data-sm-theme="light"] .nav,
+html[data-sm-theme="light"] .shell,
+html[data-sm-theme="light"] main,
+html[data-sm-theme="light"] .layout,
+html[data-sm-theme="light"] .content,
+html[data-sm-theme="light"] .container {
+  color: var(--sm-ink);
+}
+html[data-sm-theme="light"] .panel,
+html[data-sm-theme="light"] .support-panel,
+html[data-sm-theme="light"] .support-info,
+html[data-sm-theme="light"] .support-faq,
+html[data-sm-theme="light"] .gc-card,
+html[data-sm-theme="light"] .gc-hero,
+html[data-sm-theme="light"] .hero-card,
+html[data-sm-theme="light"] .thanks-card,
+html[data-sm-theme="light"] .info-panel,
+html[data-sm-theme="light"] .info,
+html[data-sm-theme="light"] .tracker-box,
+html[data-sm-theme="light"] .total-box,
+html[data-sm-theme="light"] .receipt-box,
+html[data-sm-theme="light"] .order-card,
+html[data-sm-theme="light"] .box,
+html[data-sm-theme="light"] .item,
+html[data-sm-theme="light"] .keybox,
+html[data-sm-theme="light"] .import-panel,
+html[data-sm-theme="light"] .spec-card,
+html[data-sm-theme="light"] .related-card,
+html[data-sm-theme="light"] .game-card,
+html[data-sm-theme="light"] .product-card,
+html[data-sm-theme="light"] .cart-panel,
+html[data-sm-theme="light"] .panel-body,
+html[data-sm-theme="light"] .panel-head {
+  background-color: var(--sm-surface) !important;
+  color: var(--sm-ink) !important;
+  border-color: var(--sm-line) !important;
+  box-shadow: var(--sm-shadow);
+}
+html[data-sm-theme="light"] .hero,
+html[data-sm-theme="light"] .support-hero,
+html[data-sm-theme="light"] .brand-hero,
+html[data-sm-theme="light"] .spotlight,
+html[data-sm-theme="light"] .gc-hero {
+  background-color: var(--sm-surface-3) !important;
+  background-image: none !important;
+  color: var(--sm-ink) !important;
+}
+html[data-sm-theme="light"] input,
+html[data-sm-theme="light"] textarea,
+html[data-sm-theme="light"] select,
+html[data-sm-theme="light"] .support-field input,
+html[data-sm-theme="light"] .support-field textarea,
+html[data-sm-theme="light"] .support-field select,
+html[data-sm-theme="light"] .field input,
+html[data-sm-theme="light"] .field textarea,
+html[data-sm-theme="light"] .field select {
+  background: var(--sm-field) !important;
+  color: var(--sm-ink) !important;
+  border-color: var(--sm-line) !important;
+}
+html[data-sm-theme="light"] p,
+html[data-sm-theme="light"] small,
+html[data-sm-theme="light"] label,
+html[data-sm-theme="light"] li,
+html[data-sm-theme="light"] .muted,
+html[data-sm-theme="light"] .subtitle,
+html[data-sm-theme="light"] .sub,
+html[data-sm-theme="light"] .support-subtitle,
+html[data-sm-theme="light"] .support-intro,
+html[data-sm-theme="light"] .footer-note {
+  color: var(--sm-muted);
+}
+html[data-sm-theme="light"] h1,
+html[data-sm-theme="light"] h2,
+html[data-sm-theme="light"] h3,
+html[data-sm-theme="light"] h4,
+html[data-sm-theme="light"] strong,
+html[data-sm-theme="light"] .support-title,
+html[data-sm-theme="light"] .brand,
+html[data-sm-theme="light"] .logo {
+  color: var(--sm-ink);
+}
+html[data-sm-theme="light"] a:not(.button):not(.btn) { color: inherit; }
+html[data-sm-theme="light"] hr { border-color: var(--sm-line); }
+html[data-sm-theme="light"] .main-nav-link,
+html[data-sm-theme="light"] .actions a,
+html[data-sm-theme="light"] .top-actions a {
+  color: var(--sm-ink);
+}
+#smThemeToggle {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 36px;
+  padding: 8px 12px;
+  margin-inline-start: 10px;
+  border: 1px solid var(--sm-accent);
+  border-radius: 8px;
+  background: transparent;
+  color: var(--sm-accent);
+  font: 800 11px/1.1 Barlow, Arial, sans-serif;
+  letter-spacing: .7px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background .18s ease, color .18s ease, border-color .18s ease;
+}
+#smThemeToggle:hover { background: var(--sm-accent); color: var(--sm-accent-ink); }
+html[data-sm-theme="light"] #smThemeToggle {
+  background: var(--sm-surface);
+  color: #765500;
+  border-color: #d4a000;
+}
+#smThemeToggle:focus-visible { outline: 3px solid rgba(255,201,40,.35); outline-offset: 2px; }
+@media (max-width: 760px) {
+  #smThemeToggle { min-height: 32px; padding: 7px 9px; font-size: 10px; margin-inline-start: 4px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  body, #smThemeToggle { transition: none !important; }
+}

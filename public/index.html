@@ -1,0 +1,572 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>/* ENGLISH-ONLY: to bring Arabic back, delete this line and the "English only" block at the end of pro.css */try{localStorage.setItem("shadow_mark_lang_v1","en")}catch(e){}</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <meta name="description" content="Shadow Mark Store — discover your next game.">
+  <title>SHADOW MARK STORE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&family=Barlow+Condensed:wght@700;800;900&family=Cairo:wght@500;700;800;900&family=Permanent+Marker&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css?v=43">
+  <style id="shadow-music-styles">
+    /* SHADOW MARK STORE — homepage-only music control */
+    #shadowMusicControls {
+      position: fixed;
+      right: max(18px, env(safe-area-inset-right));
+      bottom: max(18px, env(safe-area-inset-bottom));
+      z-index: 110;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    #shadowMusicToggle,
+    #shadowMusicMute {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      min-width: 104px;
+      height: 42px;
+      padding: 0 16px;
+      border: 1px solid rgba(255, 200, 30, .72);
+      border-radius: 7px;
+      background: rgba(12, 12, 12, .94);
+      color: #ffc81e;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, .42), 0 0 16px rgba(255, 200, 30, .10);
+      font: 800 13px "Barlow Condensed", sans-serif;
+      letter-spacing: 1.5px;
+      cursor: pointer;
+      isolation: isolate;
+      transition: background .2s ease, color .2s ease, border-color .2s ease,
+                  transform .2s ease, box-shadow .2s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+    /* Music controls: black when OFF, yellow when active */
+    #shadowMusicToggle.is-playing,
+    #shadowMusicMute.is-muted {
+      background: #ffc81e;
+      color: #080808;
+      border-color: #ffe17a;
+      box-shadow: 0 0 18px rgba(255, 200, 30, .28);
+    }
+    #shadowMusicToggle:not(.is-playing),
+    #shadowMusicMute:not(.is-muted) {
+      background: rgba(12, 12, 12, .96);
+      color: #ffc81e;
+    }
+    #shadowMusicToggle:hover,
+    #shadowMusicMute:hover {
+      transform: translateY(-2px);
+      border-color: #ffe17a;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, .5), 0 0 20px rgba(255, 200, 30, .22);
+    }
+    #shadowMusicToggle.is-playing:hover,
+    #shadowMusicMute.is-muted:hover {
+      background: #ffe17a;
+      color: #080808;
+    }
+    #shadowMusicMute {
+      min-width: 62px;
+      height: 42px;
+      padding: 0 11px;
+      border: 1px solid rgba(255, 200, 30, .55);
+      border-radius: 7px;
+      background: rgba(12, 12, 12, .94);
+      color: #ffc81e;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, .42);
+      font: 800 12px "Cairo", sans-serif;
+      cursor: pointer;
+      transition: background .2s ease, color .2s ease, transform .2s ease;
+    }
+    #shadowMusicToggle .music-symbol {
+      display: inline-block;
+      font-size: 17px;
+      line-height: 1;
+      transform-origin: center;
+    }
+    #shadowMusicToggle.is-playing .music-symbol {
+      animation: shadowMusicPulse 1.25s ease-in-out infinite;
+    }
+    #shadowMusicToggle.is-muted .music-symbol,
+    #shadowMusicToggle.is-blocked .music-symbol {
+      animation: none;
+      opacity: .72;
+    }
+    @keyframes shadowMusicPulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.18); }
+    }
+    @media (max-width: 520px) {
+      #shadowMusicControls {
+        right: max(12px, env(safe-area-inset-right));
+        bottom: max(12px, env(safe-area-inset-bottom));
+        gap: 6px;
+      }
+      #shadowMusicToggle {
+        min-width: 94px;
+        height: 39px;
+        padding: 0 13px;
+      }
+      #shadowMusicMute { min-width: 56px; height: 39px; padding: 0 8px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      #shadowMusicToggle,
+      #shadowMusicMute,
+      #shadowMusicToggle .music-symbol {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+  <link rel="stylesheet" href="/theme.css?v=2">
+  <link rel="stylesheet" href="/pro.css?v=20">
+
+  <script>try{if(localStorage.getItem("shadow_mark_theme_v2")==="light")document.documentElement.setAttribute("data-sm-theme","light")}catch(e){}</script>
+  <style id="shadow-connected-intro-styles">
+    #shadowConnectedIntro{--bg:#07080b;--ink:#f5f5f5;--dim:rgba(255,255,255,.11);--dimY:rgba(255,200,30,.16);--y:#ffc81e;--mut:rgba(255,255,255,.55);--track:rgba(255,255,255,.12);--grid:rgba(255,200,30,.07);--p:0%;
+      position:fixed;inset:0;z-index:99999;display:grid;place-items:center;overflow:hidden;background:var(--bg);color:var(--ink);opacity:1;visibility:visible;transition:opacity .55s ease,visibility .55s ease;font-family:"Barlow",Arial,sans-serif}
+    html[data-sm-theme="light"] #shadowConnectedIntro{--bg:#f3f5f8;--ink:#182230;--dim:rgba(24,34,48,.09);--dimY:rgba(176,125,0,.16);--y:#b07d00;--mut:#596779;--track:rgba(24,34,48,.12);--grid:rgba(24,34,48,.06)}
+    #shadowConnectedIntro.is-leaving{opacity:0;visibility:hidden;pointer-events:none}
+    #shadowConnectedIntro[hidden]{display:none!important}
+    #shadowConnectedIntro .sm-intro-grid{position:absolute;inset:-50%;background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:46px 46px;transform:perspective(420px) rotateX(58deg) scale(1.4);transform-origin:center 65%;animation:smGridDrift 3.5s linear infinite;-webkit-mask-image:linear-gradient(transparent 4%,#000 45%,transparent 90%);mask-image:linear-gradient(transparent 4%,#000 45%,transparent 90%)}
+    #shadowConnectedIntro .sm-intro-glow{position:absolute;width:min(70vw,650px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(255,196,25,.2),rgba(255,196,25,.04) 40%,transparent 70%);filter:blur(12px);animation:smGlowPulse 2s ease-in-out infinite}
+    #shadowConnectedIntro .sm-intro-content{position:relative;z-index:2;width:min(88vw,440px);display:flex;flex-direction:column;align-items:center;gap:44px;animation:smIntroRise .65s cubic-bezier(.2,.8,.2,1) both}
+    #shadowConnectedIntro .sm-logo-wrap{display:grid;transform:rotate(-4deg);font-family:"Permanent Marker",cursive;font-weight:400;font-size:clamp(64px,19vw,118px);line-height:.85}
+    #shadowConnectedIntro .sm-logo{grid-area:1/1;display:flex;flex-direction:column}
+    #shadowConnectedIntro .sm-logo .sm-b{margin-left:.55em}
+    #shadowConnectedIntro .sm-logo.sm-off{color:var(--dim)}
+    #shadowConnectedIntro .sm-logo.sm-off .sm-b{color:var(--dimY)}
+    #shadowConnectedIntro .sm-logo.sm-on{color:var(--ink);clip-path:inset(0 calc(100% - var(--p)) 0 0)}
+    #shadowConnectedIntro .sm-logo.sm-on .sm-b{color:var(--y)}
+    #shadowConnectedIntro .sm-load{width:100%}
+    #shadowConnectedIntro .sm-load-top{display:flex;justify-content:space-between;margin-bottom:10px;font:700 13px/1 "Barlow",Arial,sans-serif;letter-spacing:.06em;color:var(--mut)}
+    #shadowConnectedIntro .sm-load-top b{color:var(--ink);font-weight:800}
+    #shadowConnectedIntro .sm-track{height:5px;border-radius:99px;background:var(--track);overflow:hidden}
+    #shadowConnectedIntro .sm-fill{height:100%;width:0;border-radius:99px;background:var(--y);box-shadow:0 0 14px rgba(255,200,30,.55)}
+    @keyframes smGridDrift{to{background-position:0 46px,46px 0}}
+    @keyframes smGlowPulse{50%{transform:scale(1.14);opacity:.65}}
+    @keyframes smIntroRise{from{opacity:0;transform:translateY(14px) scale(.98)}to{opacity:1;transform:none}}
+    @media (prefers-reduced-motion:reduce){#shadowConnectedIntro *,#shadowConnectedIntro *:before,#shadowConnectedIntro *:after{animation:none!important;transition:none!important}}
+  </style>
+
+</head>
+<body>
+
+  <div id="shadowConnectedIntro" role="status" aria-label="Shadow Mark Store is loading">
+    <div class="sm-intro-grid" aria-hidden="true"></div>
+    <div class="sm-intro-glow" aria-hidden="true"></div>
+    <div class="sm-intro-content">
+      <div class="sm-logo-wrap" aria-hidden="true">
+        <div class="sm-logo sm-off"><span>SHADOW</span><span class="sm-b">MARK</span></div>
+        <div class="sm-logo sm-on"><span>SHADOW</span><span class="sm-b">MARK</span></div>
+      </div>
+      <div class="sm-load" aria-hidden="true">
+        <div class="sm-load-top"><span id="smIntroLabel">Loading</span><b id="smIntroPct">0%</b></div>
+        <div class="sm-track"><div class="sm-fill" id="smIntroFill"></div></div>
+      </div>
+    </div>
+  </div>
+
+<div class="announce">Hand-delivered by our team<span>•</span>Vodafone Cash &amp; InstaPay accepted</div>
+  <header>
+    <div class="wrap bar">
+      <a class="logo m" href="/" aria-label="Shadow Mark Store">SHADOW <b>MARK</b></a>
+
+      <nav class="main-nav" aria-label="Main navigation"><a class="main-nav-link active" href="/"><span>Home</span></a><a class="main-nav-link" href="/#games"><span>Games</span></a><a class="main-nav-link" href="/gift-cards.html"><span>Gift Cards</span></a><a class="main-nav-link" href="/#sale"><span>Sale</span></a><a class="main-nav-link" href="/support.html"><span>Support</span></a></nav>
+
+      <label class="search" aria-label="Search games">
+        <input id="q" type="search" placeholder="Search games..." autocomplete="off">
+      </label>
+
+      <div class="header-actions">
+        <button class="header-icon lang-toggle-btn" id="langToggleBtn" type="button" aria-label="Switch language" title="Switch language">عربي</button>
+        <button class="header-icon marked-icon" id="markedBtn" type="button" aria-label="Favorites" title="Favorites">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 8.8c0 5.2-8.8 11-8.8 11s-8.8-5.8-8.8-11A4.8 4.8 0 0 1 12 6.1a4.8 4.8 0 0 1 8.8 2.7Z"/></svg>
+          <span class="icon-count" id="markedCount" aria-hidden="true">0</span>
+          <span class="sr-only">Marked (0)</span>
+        </button>
+        <a class="header-icon cart-icon" id="cartBtn" href="/cart.html" aria-label="Cart" title="Cart">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.2 11.1a2 2 0 0 0 2 1.6h8.9a2 2 0 0 0 1.9-1.4L22 8H6"/><circle cx="10" cy="20" r="1.2"/><circle cx="18" cy="20" r="1.2"/></svg>
+          <span class="icon-count cart-count" id="cartCount" aria-hidden="true">0</span>
+          <span class="sr-only">Cart (0)</span>
+        </a>
+        <a class="header-icon account-icon" href="/account.html" aria-label="Account" title="Account">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"></circle><path d="M4.8 20c.7-3.5 3.2-5.2 7.2-5.2s6.5 1.7 7.2 5.2"></path></svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="heroSection" aria-label="Shadow Mark Store introduction">
+      <div class="layer dark">
+        <h1 class="m"><span class="a">SHADOW</span><span class="b">MARK</span></h1>
+        <p class="tagline">Find your next world. Enter the dark.</p>
+        <a class="cta c" href="#games">EXPLORE GAMES</a>
+      </div>
+      <div class="layer lit" aria-hidden="true">
+        <h1 class="m"><span class="a">SHADOW</span><span class="b">MARK</span></h1>
+        <p class="tagline">Find your next world. Enter the dark.</p>
+        <a class="cta c" href="#games" tabindex="-1">EXPLORE GAMES</a>
+      </div>
+      <div class="hint" id="hint">MOVE YOUR POINTER TO REVEAL THE LIGHT</div>
+    </section>
+
+    <div class="tick"><div id="tickTxt"></div></div>
+
+    <div class="trust"><ul>
+      <li>Hand-delivered by our team</li><li>Official game keys</li><li>Secure checkout</li><li>Support when you need it</li></ul></div>
+    <section class="wrap promo-sec" aria-label="Gaming offer"><div class="promo"><div class="promo-copy"><h2>Level up your gaming experience</h2><p>Steam keys, gift cards &amp; premium games at the best prices.</p><a class="promo-cta" href="#games">Shop now</a><div class="promo-brands" aria-hidden="true"><img src="/img/cyberware.png" alt="" style="height:24px"><img src="/img/ncpd.png" alt="" style="height:20px"><img src="/img/markx24.png" alt="" style="height:28px"></div></div><div class="promo-art"><img class="promo-logo" src="/img/cp-white.png" alt="Cyberpunk 2077" width="800" height="196"><img class="promo-flag" src="/img/flag.png" alt="" aria-hidden="true"></div></div></section>
+    <section class="wrap home-sec" id="offers" aria-labelledby="offersT"><div class="home-sec-head"><h2 class="m" id="offersT">Offers &amp; Discounts</h2><a href="/#sale">View all deals →</a></div><div class="grid" id="offersGrid"></div></section>
+    <section class="wrap home-sec" id="featured" aria-labelledby="featuredT"><div class="home-sec-head"><h2 class="m" id="featuredT">Featured Games</h2><a href="#games">Browse all games →</a></div><div class="grid" id="featuredGrid"></div></section>
+    <section class="wrap home-sec" id="recent" aria-labelledby="recentT"><div class="home-sec-head"><h2 class="m" id="recentT">Recently Added</h2><a href="#games">Browse all games →</a></div><div class="grid" id="recentGrid"></div></section>
+    <section class="wrap" id="games">
+      <!-- FEATURE #9: FEATURED SPOTLIGHT CAROUSEL -->
+      <div class="spotlight-section" id="spotlightSection" hidden>
+        <div class="spotlight-box" id="spotlightBox">
+          <img class="spotlight-bg" id="spotlightBg" alt="">
+          <div class="spotlight-overlay">
+            <div class="spotlight-top">
+              <div class="spotlight-badges-left">
+                <span class="spotlight-tag" id="spotlightTag">★ FEATURED SPOTLIGHT DEAL</span>
+                <div class="flash-timer" id="flashTimer" aria-label="Flash sale countdown">
+                  <span class="ft-label" id="ftLabel">ENDS IN</span>
+                  <span class="ft-unit"><strong id="ftDays">02</strong>D</span>
+                  <span class="ft-sep">:</span>
+                  <span class="ft-unit"><strong id="ftHours">14</strong>H</span>
+                  <span class="ft-sep">:</span>
+                  <span class="ft-unit"><strong id="ftMins">35</strong>M</span>
+                  <span class="ft-sep">:</span>
+                  <span class="ft-unit"><strong id="ftSecs">00</strong>S</span>
+                </div>
+              </div>
+              <div class="spotlight-nav">
+                <button class="spotlight-arrow" id="spotlightPrev" type="button" aria-label="Previous featured game">‹</button>
+                <button class="spotlight-arrow" id="spotlightNext" type="button" aria-label="Next featured game">›</button>
+              </div>
+            </div>
+            <div class="spotlight-main">
+              <h3 class="spotlight-title" id="spotlightTitle">FEATURED GAME</h3>
+              <p class="spotlight-desc" id="spotlightDesc"></p>
+              <div class="spotlight-actions" id="spotlightActions"></div>
+            </div>
+            <div class="spotlight-dots" id="spotlightDots"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- FEATURE #3: RECENTLY VIEWED STRIP -->
+      <div class="recent-strip" id="recentStrip" hidden>
+        <div class="recent-head">
+          <span class="recent-title" id="recentTitle"><span>↺</span> RECENTLY VIEWED</span>
+          <button class="recent-clear" id="clearRecentBtn" type="button">CLEAR HISTORY</button>
+        </div>
+        <div class="recent-list" id="recentList"></div>
+      </div>
+
+      <div class="collection-head">
+        <div>
+          <h2 class="m" id="collectionHeading">THE COLLECTION</h2>
+          <p class="sub" id="collectionSub">Choose your next adventure.</p>
+        </div>
+        <div class="collection-controls">
+          <span class="results-count" id="resultsCount"></span>
+          <div class="view-toggle" role="group" aria-label="View layout">
+            <button class="view-btn on" id="gridViewBtn" type="button" title="Grid View" aria-label="Grid View">⊞</button>
+            <button class="view-btn" id="listViewBtn" type="button" title="Compact List View" aria-label="Compact List View">☰</button>
+          </div>
+          <label class="sort-wrap" for="sortSelect">
+            <span class="sort-label" id="sortLabel">SORT BY</span>
+            <select id="sortSelect" aria-label="Sort games">
+              <option value="default">Featured</option>
+              <option value="discount">Highest Discount</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="name-asc">Name: A – Z</option>
+            </select>
+          </label>
+        </div>
+      </div>
+
+      <div class="collection-toolbar">
+        <nav class="chips" id="chips" aria-label="Game categories"></nav>
+
+      <!-- FEATURE #5: QUICK PRICE & DISCOUNT FILTERS (FAR LEFT) -->
+      <div class="quick-filters" id="quickFilters" aria-label="Quick price and discount filters">
+        <span class="qf-label" id="qfLabel">QUICK DEALS:</span>
+        <button class="qf-pill on" type="button" data-qf="all">ALL DEALS</button>
+        <button class="qf-pill" type="button" data-qf="under10">UNDER $10</button>
+        <button class="qf-pill" type="button" data-qf="under20">UNDER $20</button>
+        <button class="qf-pill" type="button" data-qf="disc50">50%+ OFF</button>
+        <button class="qf-pill" type="button" data-qf="free">FREE TO PLAY</button>
+      </div>
+      </div>
+
+      <div class="grid" id="grid" aria-live="polite">
+        <p class="empty">Loading games...</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- GAME DETAILS MODAL WITH AMBIENT BLURRED GAME BACKDROP -->
+  <section class="game-modal" id="gameModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="game-modal-backdrop" data-close-modal>
+      <img class="modal-ambient-bg" id="modalAmbientBg" alt="" aria-hidden="true">
+      <div class="modal-ambient-vignette"></div>
+    </div>
+
+    <article class="game-modal-panel" id="modalPanel">
+      <button class="modal-close" type="button" data-close-modal aria-label="Close details">×</button>
+
+      <!-- HERO ARTWORK + TRANSPARENT STEAM LOGO + TRAILER PLAYER ON TOP -->
+      <div class="modal-hero" id="modalHero">
+        <div class="modal-hero-art" id="modalHeroArt"></div>
+        <div class="modal-trailer-stage" id="modalTrailerStage" hidden></div>
+        <div class="modal-hero-overlay">
+          <img class="modal-steam-logo" id="modalSteamLogo" alt="" hidden>
+        </div>
+      </div>
+
+      <div class="modal-content">
+        <div class="modal-top-bar">
+          <p class="modal-kicker" id="modalKicker">STEAM DATABASE OVERVIEW</p>
+          <button class="trailer-toggle-btn" id="trailerToggleBtn" type="button" hidden>
+            <span class="trailer-play-icon">▶</span>
+            <span id="trailerBtnLabel">WATCH TRAILER</span>
+          </button>
+        </div>
+
+        <h2 class="m" id="modalTitle">GAME DETAILS</h2>
+
+        <!-- 3 GENRES + LIVE PLAYERS + USER REVIEWS + METACRITIC + ARABIC SUPPORT -->
+        <div class="modal-badges-row">
+          <div class="modal-genres" id="modalGenres"></div>
+          <div class="modal-ratings" id="modalRatings">
+            <span class="steam-live-pills" id="modalLiveStats"></span>
+          </div>
+        </div>
+
+        <!-- DEVELOPER / PUBLISHER / RELEASE DATE / PLATFORMS / CONTROLLER / STORAGE -->
+        <div class="steam-meta-grid" id="modalMetaGrid"></div>
+
+        <p class="modal-description" id="modalDescription"></p>
+        <button class="description-toggle" id="descriptionToggle" type="button" hidden>READ MORE +</button>
+
+        <!-- 4 PHOTOS IN GLASSMORPHIC RECTANGLES -->
+        <section class="store-gallery" id="storeGallery" aria-label="Photo from game">
+          <div class="gallery-topline">
+            <span id="galleryTitle">PHOTO FROM GAME</span>
+            <span id="galleryCounter">0 / 4</span>
+          </div>
+          <div class="gallery-grid" id="modalScreenshots">
+            <p class="gallery-empty">PHOTOS NOT AVAILABLE</p>
+          </div>
+        </section>
+
+        <!-- MODERN PURCHASE BAR + STEAMDB HISTORICAL LOW -->
+        <div class="modal-purchase" id="modalPurchase"></div>
+
+        <!-- DLCS & EDITIONS (IF AVAILABLE) -->
+        <section class="dlc-section" id="modalDlcSection" hidden>
+          <div class="spec-heading">
+            <span class="spec-pulse"></span>
+            <h3 class="c" id="dlcSectionTitle">AVAILABLE DLCS &amp; EXPANSIONS</h3>
+          </div>
+          <div class="dlc-list" id="modalDlcList"></div>
+        </section>
+
+        <!-- SYSTEM REQUIREMENTS -->
+        <section class="spec-section">
+          <div class="spec-heading">
+            <span class="spec-pulse"></span>
+            <h3 class="c" id="specSectionTitle">SYSTEM REQUIREMENTS</h3>
+          </div>
+          <div class="spec-grid" id="modalSpecs"></div>
+        </section>
+
+        <!-- FEATURE #2: SIMILAR / RELATED GAMES -->
+        <section class="related-section" id="modalRelatedSection" hidden>
+          <div class="spec-heading">
+            <span class="spec-pulse"></span>
+            <h3 class="c" id="relatedSectionTitle">SIMILAR GAMES YOU MAY LIKE</h3>
+          </div>
+          <div class="related-grid" id="modalRelatedGrid"></div>
+        </section>
+      </div>
+    </article>
+  </section>
+
+  <!-- FULLSCREEN PHOTO LIGHTBOX -->
+  <section class="screenshot-viewer" id="screenshotViewer" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Photo viewer">
+    <button class="screenshot-viewer-close" type="button" aria-label="Close">×</button>
+    <button class="screenshot-viewer-arrow prev" type="button" aria-label="Previous photo">‹</button>
+    <img id="screenshotViewerImage" alt="Photo from game">
+    <button class="screenshot-viewer-arrow next" type="button" aria-label="Next photo">›</button>
+    <span class="screenshot-viewer-count" id="screenshotViewerCount"></span>
+  </section>
+
+  <!-- FEATURE #1: COMPARE GAMES FLOATING DOCK & MODAL -->
+  <div class="compare-dock" id="compareDock" aria-live="polite">
+    <div class="compare-dock-items" id="compareDockItems"></div>
+    <button class="compare-now-btn" id="openCompareBtn" type="button" disabled>COMPARE (0/3)</button>
+    <button class="compare-clear-btn" id="clearCompareBtn" type="button">CLEAR</button>
+  </div>
+
+  <section class="compare-modal" id="compareModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="compareTitle">
+    <div class="compare-panel">
+      <button class="modal-close" type="button" id="closeCompareModal" aria-label="Close comparison">×</button>
+      <p class="modal-kicker" id="compareKicker">HEAD-TO-HEAD SPECS &amp; PRICING</p>
+      <h2 class="m" id="compareTitle" style="margin-top:4px">COMPARE GAMES</h2>
+      <div class="compare-table-wrap" id="compareTableWrap"></div>
+    </div>
+  </section>
+
+  <!-- TOAST NOTIFICATION STACK -->
+  <div class="toast-stack" id="toastStack" aria-live="polite" aria-atomic="true"></div>
+
+  <section class="how wrap" id="how" aria-labelledby="howTitle">
+    <h2 class="m" id="howTitle"><span class="en">How it works</span><span class="ar">إزاي تطلب</span></h2>
+    <p class="how-sub"><span class="en">Three simple steps. A real person handles every order.</span><span class="ar">3 خطوات بسيطة، وكل طلب بيتنفذ بإيد فريقنا.</span></p>
+    <ol class="how-steps">
+      <li><b>1</b><h3><span class="en">Choose your game</span><span class="ar">اختار لعبتك</span></h3><p><span class="en">Add it to the cart and enter your name and contact.</span><span class="ar">ضيفها للسلة واكتب اسمك ووسيلة التواصل.</span></p></li>
+      <li><b>2</b><h3><span class="en">Pay and confirm</span><span class="ar">ادفع وأكّد</span></h3><p><span class="en">Pay with Vodafone Cash or InstaPay. We verify your payment.</span><span class="ar">ادفع بفودافون كاش أو إنستاباي وإحنا بنتأكد من الدفع.</span></p></li>
+      <li><b>3</b><h3><span class="en">Get your key</span><span class="ar">استلم الكود</span></h3><p><span class="en">We send it to you personally, usually within 4 hours.</span><span class="ar">بنبعتهولك بنفسنا، غالبًا خلال 4 ساعات.</span></p></li>
+    </ol>
+    <p class="how-help"><span class="en">Questions? <a href="/support.html">Talk to support</a></span><span class="ar">عندك سؤال؟ <a href="/support.html">كلّم الدعم</a></span></p>
+  </section>
+  <footer>
+    <div class="ft-inner">
+      <div class="ft-brand">
+        <a class="ft-logo" href="/">SHADOW <b>MARK</b></a>
+        <p>Digital game keys and Steam gift cards, handled and delivered personally by our team.</p>
+        <div class="ft-pay" aria-label="Payment methods"><span>Vodafone Cash</span><span>InstaPay</span><span>Steam Gift Cards</span></div>
+        <a class="ft-cta" href="/support.html">Suggestions &amp; Support</a>
+      </div>
+      <nav class="ft-links" aria-label="Store"><b>STORE</b><a href="/#games">Games</a><a href="/gift-cards.html">Gift Cards</a><a href="/account.html">My Account</a><a href="/order-history.html">My Orders</a></nav>
+      <nav class="ft-links" aria-label="Help"><b>HELP</b><a href="/support.html">Support</a><a href="/#how">How it works</a><a href="/refund.html">Refund Policy</a></nav>
+      <nav class="ft-links" aria-label="Legal"><b>LEGAL</b><a href="/terms.html">Terms of Service</a><a href="/privacy.html">Privacy Policy</a><a class="ft-top" href="#">↑ Back to top</a></nav>
+      <div class="ft-legal">
+        <div class="ft-note"><span id="footerCopy">© 2026 Shadow Mark. All rights reserved.</span><br>Shadow Mark is an independent retailer and is not affiliated with Valve, Steam, Epic Games, Microsoft, or any game publisher. All trademarks and artwork belong to their respective owners.</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/app.js?v=99" defer></script>
+
+  <!-- Homepage-only background music -->
+  <audio id="shadowStoreMusic" src="/music.mp3" loop="loop" preload="none"></audio>
+  <div id="shadowMusicControls">
+    <button id="shadowMusicToggle" type="button" aria-label="Play or pause music">
+      <span class="music-symbol" aria-hidden="true">♫</span>
+      <span>MUSIC</span>
+    </button>
+    <button id="shadowMusicMute" type="button" aria-label="Mute music" aria-pressed="false">كتم</button>
+  </div>
+
+  <script>
+    (() => {
+      const audio = document.getElementById("shadowStoreMusic");
+      const playButton = document.getElementById("shadowMusicToggle");
+      const muteButton = document.getElementById("shadowMusicMute");
+      if (!audio || !playButton || !muteButton) return;
+
+      const MUTE_KEY = "shadow_mark_music_muted_v1";
+      const LANG_KEY = "shadow_mark_lang_v1";
+      let mutedByUser = localStorage.getItem(MUTE_KEY) === "1";
+      audio.muted = mutedByUser;
+
+      const paintLanguage = () => {
+        const lang = document.documentElement.lang ||
+          localStorage.getItem(LANG_KEY) || "en";
+        const isArabic = lang.toLowerCase().startsWith("ar");
+        playButton.querySelector("span:last-child").textContent = isArabic ? "موسيقى" : "MUSIC";
+        muteButton.textContent = isArabic ? "كتم" : "MUTE";
+        muteButton.setAttribute("aria-label", isArabic ? "كتم الموسيقى" : "Mute music");
+        playButton.setAttribute("aria-label", isArabic ? "تشغيل أو إيقاف الموسيقى" : "Play or pause music");
+      };
+
+      const paint = () => {
+        playButton.classList.toggle("is-playing", !audio.paused);
+        playButton.classList.toggle("is-muted", audio.muted);
+        muteButton.classList.toggle("is-muted", audio.muted);
+        muteButton.setAttribute("aria-pressed", String(audio.muted));
+        playButton.setAttribute("aria-pressed", String(!audio.paused));
+        paintLanguage();
+      };
+      // Paint the saved language once. Do not observe lang here: this function writes lang.
+      paintLanguage();
+
+      // Music starts only when the visitor presses the MUSIC button.
+
+      playButton.addEventListener("click", async () => {
+        if (audio.paused) {
+          try { await audio.play(); } catch (_) { /* autoplay may still be restricted */ }
+        } else {
+          audio.pause();
+        }
+        paint();
+      });
+
+      muteButton.addEventListener("click", () => {
+        audio.muted = !audio.muted;
+        mutedByUser = audio.muted;
+        localStorage.setItem(MUTE_KEY, mutedByUser ? "1" : "0");
+        paint();
+      });
+
+      audio.addEventListener("play", paint);
+      audio.addEventListener("pause", paint);
+      audio.addEventListener("volumechange", paint);
+      audio.addEventListener("error", () => {
+        playButton.title = "Music file not found: /music.mp3";
+        paint();
+      });
+      paint();
+    })();
+  </script>
+  <script src="/theme.js?v=3" defer></script>
+<script>(function(){var els=document.querySelectorAll(".how-steps li");els.forEach(function(e,i){e.classList.add("how-reveal");e.style.transitionDelay=(i*90)+"ms"});if(!("IntersectionObserver"in window)){els.forEach(function(e){e.classList.add("in")});return}var o=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");o.unobserve(x.target)}})},{threshold:.2});els.forEach(function(e){o.observe(e)})})();</script>
+<script>(function(){function go(){if(location.hash!=="#sale")return;var b=[].slice.call(document.querySelectorAll("button")).find(function(x){return /50%/.test(x.textContent)});if(b)b.click();var g=document.getElementById("games");if(g)g.scrollIntoView()}window.addEventListener("hashchange",go);window.addEventListener("load",function(){setTimeout(go,900)})})();</script>
+
+  <script id="shadow-connected-intro-script">
+    (() => {
+      const KEY = "shadow_mark_intro_seen_v1";
+      const intro = document.getElementById("shadowConnectedIntro");
+      if (!intro) return;
+      let seen = false;
+      try { seen = sessionStorage.getItem(KEY) === "1"; } catch (_) {}
+      if (seen) { intro.hidden = true; return; }
+      try { sessionStorage.setItem(KEY, "1"); } catch (_) {}
+      const reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      const files = ["index.html", "style.css", "pro.css", "app.js", "products.json", "music.mp3"];
+      const fill = document.getElementById("smIntroFill");
+      const pct = document.getElementById("smIntroPct");
+      const label = document.getElementById("smIntroLabel");
+      const total = reduced ? 450 : 2900;
+      const t0 = performance.now();
+      let left = false;
+      function leave() {
+        if (left) return; left = true;
+        intro.classList.add("is-leaving");
+        window.setTimeout(() => { intro.hidden = true; }, reduced ? 0 : 600);
+      }
+      function step(now) {
+        const p = Math.min(1, (now - t0) / total);
+        const v = Math.round(p * 100);
+        intro.style.setProperty("--p", v + "%");
+        fill.style.width = v + "%";
+        pct.textContent = v + "%";
+        label.textContent = p < 1 ? "Loading " + files[Math.min(files.length - 1, Math.floor(p * files.length))] : "Ready";
+        if (p < 1) { requestAnimationFrame(step); }
+        else { window.setTimeout(leave, 350); }
+      }
+      requestAnimationFrame(step);
+      window.setTimeout(leave, total + 2000);
+    })();
+  </script>
+
+</body>
+</html>
